@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TRG Aquatic Bioactive and Bioproduct Research Group Unhas</title>
-<meta name="claude:search" content="Situs penelitian Thematic Research Group Aquatic Bioactive and Bioproduct Research Group, Universitas Hasanuddin 2026 tentang kajian transkriptomik kualitas karaginan pada rumput laut Kappaphycus di Takalar. Pengunjung membaca ringkasan, desain sampel interaktif, alur metode RNA-Seq dan microRNA, peta jalan, jadwal, anggaran, profil tim, luaran, glosarium, dan pustaka. Tampilan merah marun dan emas khas Unhas dengan panorama tali budidaya rumput laut. Mirip laman proyek riset universitas atau microsite laboratorium.">
-<meta name="description" content="Aquatic Bioactive and Bioproduct Research Group, Thematic Research Group Universitas Hasanuddin. Penelitian 2026: Kajian Transkriptomik terhadap Kualitas Karaginan selama Siklus Budidaya Kappaphycus sp. di Perairan Kabupaten Takalar.">
+<meta name="claude:search" content="Situs kelompok riset tematik Universitas Hasanuddin tentang senyawa bioaktif dan bioproduk dari sumber daya perairan tropis. Pengunjung membaca mandat dan fokus riset, portofolio proyek dengan detail kajian transkriptomik rumput laut Kappaphycus, peta jalan, rekam jejak anggota, tim, mitra, fasilitas, dan kabar. Tampilan merah marun dan emas khas Unhas dengan panorama tali budidaya rumput laut. Mirip situs research group universitas atau laman laboratorium.">
+<meta name="description" content="Aquatic Bioactive and Bioproduct Research Group, Thematic Research Group Universitas Hasanuddin: riset senyawa bioaktif dan bioproduk dari sumber daya perairan tropis, beserta proyek, tim, mitra, dan rekam jejaknya.">
 <meta name="theme-color" content="#5E0914">
 <link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
-/* VOICE: formal and confident, a university research group that is proud of its sea
-   IDEA: one cultivation cycle read as a time series; six sampling points recur as a six-cell heat strip
-   PICTURE: panoramic longline in a maroon sea, six Kappaphycus clumps growing T1 to T6, candidate expression curves ending in an open question
+/* VOICE: formal and confident, a university research group that is proud of its sea and keeps adding to its record
+   IDEA: a research group as a living portfolio; every project, member and record is a row of data that the page renders
+   PICTURE: panoramic longline in a maroon sea, Kappaphycus clumps above a drift of gold bioactive molecules
    COLOUR and TYPE: Unhas maroon leads, gold accents, sea green only for living things; Plus Jakarta Sans 800 and 400, mono only for tool names
    LAYOUT: full-bleed hero with panorama and figures, alternating bands, sticky section nav above 900px, everything stacks below 600px */
 :root{color-scheme:light dark;
@@ -366,6 +366,126 @@ footer a{color:#FFE7C2}
 @media(max-width:600px){body{font-size:16px}.g2,.g4,.must,.f2l,.calc,.outs{grid-template-columns:minmax(0,1fr)}.pill{font-size:12.5px;padding:5px 10px}.btab .c2,.btab .c3{display:none}td small.vu{display:block}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stat,.stat+.stat{padding:16px 10px 18px 0;border-left:0}.stat:nth-child(even){padding-left:14px;border-left:1px solid rgba(255,255,255,.1)}.stat:last-child{grid-column:1/-1}
 .mini{width:92px;height:92px}.cells{grid-template-columns:48px repeat(6,minmax(0,1fr));gap:4px}.cell{height:30px}.refs li{grid-template-columns:minmax(0,1fr)}.refs li::before{display:none}.refs .cp{justify-self:start;min-height:36px}.facts{grid-template-columns:minmax(0,1fr)}.facts dd{margin-bottom:6px}
 table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--ink2);font-weight:600}.stack td:empty{display:none}.stack tr.grp td,.stack tr.tot td{padding-inline-start:0}.stack tr.grp td::before,.stack tr.tot td::before{display:none}}
+
+/* ===== TRG umum ===== */
+.mol{animation:drift 7s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translateY(0)}to{transform:translateY(-9px)}}
+@media(prefers-reduced-motion:reduce){.mol{animation:none}}
+.kw{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.kw li{font-size:12.5px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--soft);color:var(--ink2);border:1px solid var(--line)}
+.avs{display:flex;align-items:center;padding-left:8px}
+.avs .av{width:34px;height:34px;font-size:11.5px;margin-left:-8px;box-shadow:0 0 0 2px var(--card)}
+.avs .av.ph{width:34px;height:34px}
+.st{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:800;padding:3px 10px;border-radius:999px;white-space:nowrap}
+.st::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.st.run{background:light-dark(#E3F4EF,#0F2E29);color:var(--stx)}
+.st.plan{background:light-dark(#FFF4D6,#2A1C08);color:var(--gtx)}
+.st.done{background:var(--soft);color:var(--acc)}
+/* tentang */
+.about{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(22px,4vw,52px);align-items:start}
+.about h3.sub{margin:clamp(22px,3vw,30px) 0 12px}
+.mand{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px;counter-reset:m}
+.mand li{position:relative;padding-left:40px;font-size:15px}
+.mand li::before{counter-increment:m;content:counter(m);position:absolute;left:0;top:-1px;width:28px;height:28px;border-radius:9px;display:grid;place-items:center;font-weight:800;font-size:13px;color:#fff;background:linear-gradient(135deg,var(--m4),var(--m7))}
+.sk{position:relative;overflow:hidden;padding:clamp(20px,2.6vw,30px);border-radius:22px;color:#FFF3EE;background:radial-gradient(520px 260px at 100% 0%,rgba(242,183,5,.24),transparent 62%),linear-gradient(155deg,#7E0C18,#3D0610 70%,#24030A);box-shadow:var(--sh)}
+.sk .strip{display:block;margin-bottom:14px}
+.sk h3{color:#fff;font-size:20px}
+.sk .no{display:inline-block;margin:10px 0 4px;font-family:"JetBrains Mono",ui-monospace,monospace;font-size:14px;color:#FFD45C;padding:4px 10px;border-radius:8px;background:rgba(255,212,92,.12)}
+.sk dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 16px;margin:16px 0 0;font-size:14.5px}
+.sk dt{color:rgba(255,225,215,.72);font-weight:600}.sk dd{margin:0;font-weight:700}
+.sk blockquote{margin:18px 0 0;padding:14px 16px;border-left:3px solid #FFD45C;border-radius:0 12px 12px 0;background:rgba(255,255,255,.06);font-size:15px;line-height:1.55;color:rgba(255,240,235,.92)}
+.sdg{margin-top:clamp(26px,3.5vw,40px)}
+/* fokus */
+.pils{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media(max-width:1180px){.pils{grid-template-columns:repeat(6,minmax(0,1fr))}.pils>*{grid-column:span 2}.pils>:nth-child(n+4){grid-column:span 3}}
+@media(max-width:760px){.pils{grid-template-columns:minmax(0,1fr)}.pils>*,.pils>:nth-child(n+4){grid-column:auto}}
+.pil{display:flex;flex-direction:column;gap:10px}
+.pil h3{font-size:17.5px}.pil p{margin:0}
+.pil .pf{margin-top:auto;padding-top:12px;border-top:1px dashed var(--line);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.go{white-space:nowrap;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:transparent;font-weight:700;font-size:13.5px;color:var(--acc)}
+.go .ico{width:16px;height:16px}.go:hover{background:var(--soft)}
+/* proyek */
+.pj{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:18px}
+.pcard{display:flex;flex-direction:column;gap:12px}
+.pcard.feat{grid-column:span 3;border:2px solid transparent;background:linear-gradient(var(--card),var(--card)) padding-box,linear-gradient(135deg,#F2B705,#C8202D 55%,#5E0914) border-box;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);column-gap:clamp(18px,3vw,40px);align-items:start}
+.pcard.feat>*{grid-column:1}.pcard.feat>.side{grid-column:2;grid-row:1/span 4}
+.ptop{display:flex;align-items:center;gap:10px}.ptop .yr{font-weight:800;color:var(--acc)}
+.pcard h3{font-size:clamp(17.5px,1.6vw,21px);line-height:1.3}
+.pcard p{margin:0}
+.pdl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 14px;margin:0;font-size:14px}
+.pdl dt{color:var(--ink2);font-weight:600}.pdl dd{margin:0;font-weight:700}
+.pcard .btn,.pcard .more{margin-top:auto;align-self:flex-start}
+.pcard .more{min-height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:transparent;font-weight:700;font-size:14.5px;color:var(--acc);display:inline-flex;align-items:center;gap:8px}.pcard .more .ico{width:18px;height:18px}.pcard .more:hover{background:var(--soft)}
+.pcard .btn .ico{width:18px;height:18px}
+.side{display:grid;gap:14px}
+.side .btn{justify-self:start}
+/* detail proyek */
+.phead{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(18px,3vw,44px);align-items:end}
+.phead h2{max-width:34ch;font-size:clamp(24px,2.6vw,36px);line-height:1.15}
+.phead .lab{gap:12px}
+.pfacts{margin:0;padding:18px;border-radius:16px;background:var(--card);border:1px solid var(--line);display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 14px;font-size:14px}
+.pfacts dt{color:var(--ink2);font-weight:600}.pfacts dd{margin:0;font-weight:700}
+.ptim{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:16px;font-size:14px;color:var(--ink2)}
+.ptabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:thin;padding:6px;border-radius:16px;background:var(--card);border:1px solid var(--line);margin-top:22px;box-shadow:var(--sh)}
+.ptabs button{flex:none;min-height:44px;padding:0 16px;border-radius:11px;border:0;background:transparent;font-weight:700;font-size:14.5px;color:var(--ink2)}
+.ptabs button:hover{background:var(--soft)}
+.ptabs button[aria-selected=true]{background:linear-gradient(135deg,var(--m4),var(--m7));color:#fff}
+.ppanel{padding:clamp(30px,4vw,52px) max(5vw,16px) 0}
+.ppanel>.psub+.psub{margin-top:clamp(48px,6vw,80px)}
+.pnote{max-width:1240px;margin:0 auto 18px;font-size:13.5px;color:var(--ink2)}
+/* rekam */
+.rkbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:12px}
+.rkbar .gs{margin:0;flex:1 1 280px}
+.rkline{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin:6px 0 14px}
+.rkp{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 12px;border-radius:10px;border:1px solid var(--acc);background:var(--soft);font-weight:700;font-size:14px;color:var(--acc)}
+.rkp .ico{width:16px;height:16px}
+.rk{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.rk li{display:grid;grid-template-columns:62px minmax(0,1fr);gap:16px;padding:14px 18px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.rk .y{font-weight:800;font-size:19px;color:var(--acc);font-variant-numeric:tabular-nums;line-height:1.3}
+.rk .ty{display:inline-block;font-size:12.5px;font-weight:800;padding:2px 10px;border-radius:999px;margin:0 6px 0 0;color:#fff;background:linear-gradient(135deg,var(--m4),var(--m7))}
+.rk .ty.HKI{background:linear-gradient(135deg,#F2B705,#E8742A);color:#3D0610}.rk .ty.Penelitian{background:linear-gradient(135deg,#2FB59C,#0F6B5F)}
+.rk .ty.Buku,.rk .ty.Presentasi{background:var(--soft);color:var(--acc)}
+.rk .fk{font-size:12.5px;color:var(--ink2);font-weight:600}
+.rk h4{font-size:15.5px;font-weight:700;line-height:1.4;margin:6px 0 4px}
+.rk p{margin:0;font-size:14px;color:var(--ink2)}
+.rk p b{color:var(--ink);font-weight:700}
+.rkm{margin-top:16px;min-height:44px;padding:0 18px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-weight:700;color:var(--acc)}
+/* tim */
+.mtags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.pbadge{font-size:12.5px;font-weight:800;padding:3px 10px;border-radius:999px;background:linear-gradient(135deg,#FFD45C,#F2B705);color:#3D0610}
+.rkc{font-size:12.5px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--soft);color:var(--ink2)}
+.db .chips{margin-top:4px}
+.db .rkgo{margin-top:16px;min-height:42px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--soft);font-weight:700;color:var(--acc);display:inline-flex;align-items:center;gap:8px}
+.db .rkgo .ico{width:16px;height:16px}
+/* mitra */
+.mtr{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(18px,2.5vw,26px)}
+.prt{display:flex;flex-direction:column;gap:10px}
+.prt h3{font-size:18px}.prt .plc{display:flex;align-items:center;gap:6px;margin:0;font-size:14px;color:var(--ink2)}.prt .plc .ico{width:16px;height:16px}
+.pp{list-style:none;margin:4px 0 6px;padding:0;display:grid;gap:10px}
+.pp li{display:flex;align-items:center;gap:12px}
+.pp .av{width:40px;height:40px;font-size:13px}
+.pp b{display:block;font-size:14.5px}.pp small{display:block;font-size:13px;color:var(--ink2)}
+/* kabar */
+.kb{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2vw,22px)}
+.kb li{display:flex;flex-direction:column;gap:8px}
+.kb time{font-weight:800;font-size:14px;color:var(--acc)}
+.kb .kl{align-self:flex-start;font-size:12.5px;font-weight:800;padding:3px 10px;border-radius:999px;background:var(--soft);color:var(--ink2)}
+.kb h3{font-size:17px}.kb p{margin:0;font-size:14.5px;color:var(--ink2)}
+.kb a{margin-top:auto;font-weight:700;font-size:14.5px;text-decoration:none}
+/* kolaborasi */
+.cta{border-radius:26px;padding:clamp(26px,4.5vw,56px);color:#FFF3EE;background:radial-gradient(700px 340px at 100% 0%,rgba(242,183,5,.26),transparent 62%),radial-gradient(600px 400px at 0% 100%,rgba(200,32,45,.5),transparent 60%),linear-gradient(140deg,#A3111E,#5E0914 55%,#24030A);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(22px,4vw,52px);align-items:center;box-shadow:var(--sh)}
+.cta h2{color:#fff}.cta .lab{color:#FFD45C}
+.cta p{color:rgba(255,240,235,.86);font-size:17px;margin:14px 0 0;max-width:56ch}
+.cta .ctas{align-items:center}
+.cta .ct{font-size:14.5px;color:rgba(255,232,224,.85)}
+.ways{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.ways li{padding:16px 18px;border-radius:16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16)}
+.ways b{display:block;color:#FFD45C;font-size:15.5px}.ways span{display:block;font-size:14.5px;color:rgba(255,240,235,.85);margin-top:4px}
+.fg3{grid-template-columns:minmax(0,1.3fr) minmax(0,.8fr) minmax(0,1fr)}
+@media(max-width:900px){html{scroll-padding-top:12px}}
+@media(max-width:1000px){.pj{grid-template-columns:repeat(2,minmax(0,1fr))}.pcard.feat{grid-column:1/-1}.kb{grid-template-columns:repeat(2,minmax(0,1fr))}.mtr{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.about,.phead,.cta,.fg3{grid-template-columns:minmax(0,1fr)}.pcard.feat{grid-template-columns:minmax(0,1fr)}.pcard.feat>.side{grid-column:1;grid-row:auto}}
+@media(max-width:600px){.pj,.kb{grid-template-columns:minmax(0,1fr)}.rk li{grid-template-columns:minmax(0,1fr);gap:4px}.sk dl,.pfacts,.pdl{grid-template-columns:minmax(0,1fr);gap:2px}.sk dd,.pfacts dd,.pdl dd{margin-bottom:8px}.ptabs button{padding:0 12px;font-size:14px}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -411,13 +531,17 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
 <symbol id="i-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol>
 <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16zM13.5 6.5l4 4"/></symbol>
 <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3 2.5 9 2.5 12 0v-5M22 9v6"/></symbol>
+<symbol id="i-mol" viewBox="0 0 24 24"><path d="M7 4.5l4 2.3v4.6l-4 2.3-4-2.3V6.8zM17 10.5l4 2.3v4.6l-4 2.3-4-2.3v-4.6zM11 11.4l2 1.2"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6l8.5 7 8.5-7"/></symbol>
+<symbol id="i-news" viewBox="0 0 24 24"><path d="M5 4h12v16H6a2 2 0 0 1-2-2V5a1 1 0 0 1 1-1zM17 8h3v10a2 2 0 0 1-2 2M8 8h6M8 12h6M8 16h4"/></symbol>
+<symbol id="i-hand" viewBox="0 0 24 24"><path d="M3 12l4-4 4 2 3-2 7 5-4 4M7 8l-4 4 5 5 2-1 2 2 2-1 1 1 3-3M10 10l3 3"/></symbol>
 </svg>
 
 <header class="top" id="atas">
  <div class="in">
-  <a class="brand" href="#atas"><img src="data:image/webp;base64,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" alt="Logo Universitas Hasanuddin" id="logo"><span><b>Aquatic Bioactive and Bioproduct Research Group</b><small>TRG Universitas Hasanuddin · 2026</small></span></a>
+  <a class="brand" href="#atas"><img src="data:image/webp;base64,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" alt="Logo Universitas Hasanuddin" id="logo"><span><b>Aquatic Bioactive and Bioproduct Research Group</b><small>TRG Universitas Hasanuddin</small></span></a>
   <nav class="scroll" id="nav" aria-label="Bagian halaman">
-   <a href="#ringkasan">Ringkasan</a><a href="#latar">Latar</a><a href="#karaginan">Karaginan</a><a href="#tujuan">Tujuan</a><a href="#desain">Desain</a><a href="#metode">Metode</a><a href="#roadmap">Roadmap</a><a href="#jadwal">Jadwal</a><a href="#anggaran">Anggaran</a><a href="#tim">Tim</a><a href="#fasilitas">Fasilitas</a><a href="#luaran">Luaran</a><a href="#glosarium">Glosarium</a><a href="#pustaka">Pustaka</a>
+   <a href="#tentang">Tentang</a><a href="#fokus">Fokus</a><a href="#proyek">Proyek</a><a href="#p2026">Proyek 2026</a><a href="#roadmap">Peta jalan</a><a href="#rekam">Rekam jejak</a><a href="#tim">Tim</a><a href="#mitra">Mitra</a><a href="#fasilitas">Fasilitas</a><a href="#kabar">Kabar</a><a href="#glosarium">Glosarium</a><a href="#gabung">Kontak</a>
   </nav>
  </div>
  <span class="prog" id="prog"></span>
@@ -427,34 +551,91 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
 <section class="hero">
  <div class="wrap hg">
   <div class="ht">
-   <div class="pills"><span class="pill">Thematic Research Group Universitas Hasanuddin</span><span class="pill">Kemaritiman, Kelautan, dan Perikanan</span><span class="pill">Bioteknologi Tropis</span></div>
+   <div class="pills"><span class="pill">Thematic Research Group Universitas Hasanuddin</span><span class="pill">Program IMPACT</span><span class="pill">Bioteknologi Kelautan Tropis</span></div>
    <h1>Aquatic Bioactive and Bioproduct Research Group</h1>
-   <p class="rt"><span>Penelitian 2026</span>Kajian Transkriptomik terhadap Kualitas Karaginan selama Siklus Budidaya <i class="sp">Kappaphycus</i> sp. di Perairan Kabupaten Takalar</p>
+   <p class="rt"><span>Ditetapkan 2026</span>Dari gen dan senyawa di perairan tropis, menuju bioproduk yang bernilai bagi industri dan masyarakat pesisir.</p>
   </div>
   <div class="hb2">
-   <p class="lead">Tiga line rumput laut di tiga lokasi budidaya Takalar dicuplik setiap 10 hari sepanjang siklus ±50–60 hari, lalu transkriptom dan microRNA-nya dibaca. Pertanyaannya mudah diucapkan dan sulit dijawab: kapan, dan lewat gen yang mana, karaginan bermutu tinggi terbentuk.</p>
-   <div class="ctas"><a class="btn gold" href="#desain">Lihat desain sampel <svg class="ico"><use href="#i-arr"/></svg></a><a class="btn ghost" href="#tim">Kenali tim peneliti</a></div>
+   <p class="lead">Ditetapkan Rektor Universitas Hasanuddin pada 19 Februari 2026, TRG ini menghimpun peneliti budidaya perairan, ekologi laut, genetika, farmasi, kedokteran, teknologi pertanian, MIPA, dan peternakan bersama mitra nasional dan Australia. Proyek pertamanya membaca transkriptom rumput laut <i class="sp">Kappaphycus</i> untuk memahami asal mutu karaginan.</p>
+   <div class="ctas"><a class="btn gold" href="#proyek">Jelajahi proyek riset <svg class="ico"><use href="#i-arr"/></svg></a><a class="btn ghost" href="#tim">Kenali tim</a></div>
   </div>
   <dl class="meta">
-    <div><dt>Ketua TRG dan ketua peneliti</dt><dd class="kp"><img src="img/asmi-citra-malina.jpg" alt="Foto Asmi Citra Malina" width="52" height="52"><span>Asmi Citra Malina, S.Pi., M.Agr., Ph.D.</span></dd></div>
-    <div><dt>Penetapan TRG</dt><dd>SK Rektor Unhas No. 03670/UN4.1/KEP/2026</dd></div>
-    <div><dt>Unit pelaksana</dt><dd>Fakultas Ilmu Kelautan dan Perikanan, Universitas Hasanuddin</dd></div>
+    <div><dt>Ketua TRG</dt><dd class="kp"><img src="img/asmi-citra-malina.jpg" alt="Foto Asmi Citra Malina" width="52" height="52"><span>Asmi Citra Malina, S.Pi., M.Agr., Ph.D.</span></dd></div>
+    <div><dt>Penetapan</dt><dd>SK Rektor No. 03670/UN4.1/KEP/2026, 19 Februari 2026</dd></div>
+    <div><dt>Basis</dt><dd>Fakultas Ilmu Kelautan dan Perikanan, Universitas Hasanuddin</dd></div>
     <div><dt>Mitra internasional</dt><dd>University of the Sunshine Coast, Queensland, Australia</dd></div>
-    <div><dt>Periode pelaksanaan</dt><dd>Maret – Desember 2026</dd></div>
    </dl>
-  <figure class="pano" id="pano" role="img" aria-label="Ilustrasi tali budidaya rumput laut dengan enam rumpun Kappaphycus yang makin besar dari titik cuplik T1 sampai T6, dan beberapa kemungkinan kurva ekspresi gen yang puncaknya belum diketahui."><svg id="panosvg"></svg></figure>
-  <p class="cap">Ilustrasi: enam titik cuplik pada satu tali budidaya. Garis putus-putus adalah kemungkinan pola ekspresi gen pembentuk karaginan; pola mana yang benar adalah pertanyaan inti penelitian ini.</p>
-  <div class="stats">
-   <div class="stat"><b>54</b><span>sampel transkriptom</span><small>6 waktu × 3 lokasi × 3 line</small></div>
-   <div class="stat"><b>10 hari</b><span>interval pencuplikan</span><small>enam titik dalam satu siklus</small></div>
-   <div class="stat"><b>2 lapis</b><span>data molekuler</span><small>RNA-Seq dan small RNA-seq</small></div>
-   <div class="stat"><b>Rp60 jt</b><span>anggaran 2026</span><small>skema TRG Unhas</small></div>
-   <div class="stat"><b>19</b><span>anggota TRG</span><small>Unhas, mitra nasional, dan USC</small></div>
+  <figure class="pano" id="pano" role="img" aria-label="Ilustrasi tali budidaya rumput laut dengan rumpun Kappaphycus yang tumbuh di laut merah marun, dan molekul bioaktif berwarna emas yang melayang di bawahnya."><svg id="panosvg"></svg></figure>
+  <p class="cap">Ilustrasi: tali budidaya rumput laut tropis dan molekul bioaktif di dalamnya, dua titik berangkat riset TRG.</p>
+  <div class="stats" id="stats">
+   <div class="stat"><b>19</b><span>anggota TRG</span><small>dosen, mahasiswa, dan mitra</small></div>
+   <div class="stat"><b>5</b><span>fakultas Unhas</span><small>dalam satu kelompok riset</small></div>
+   <div class="stat"><b>3</b><span>institusi mitra</span><small>nasional dan internasional</small></div>
+   <div class="stat"><b>5</b><span>fokus riset</span><small>dari gen sampai pasar</small></div>
+   <div class="stat"><b>34</b><span>rekam jejak</span><small>relevan dari anggota</small></div>
   </div>
  </div>
 </section>
 
-<section class="band" id="ringkasan">
+<section class="band" id="tentang">
+ <div class="wrap">
+  <div class="head"><div class="lab">Tentang TRG</div><h2>Satu kelompok riset, banyak pintu masuk ke laut tropis</h2><p class="intro">Thematic Research Group adalah bagian dari program IMPACT (Integrated Multi Program for Academic Triumph) yang dikembangkan Universitas Hasanuddin untuk meningkatkan produktivitas dan reputasi universitas. TRG ini menekuni senyawa bioaktif dan bioproduk dari sumber daya perairan, dan terus bertambah proyeknya dari tahun ke tahun.</p></div>
+  <div class="about">
+   <div>
+    <div class="grid g2">
+     <div class="card"><span class="badge"><svg class="ico"><use href="#i-target"/></svg></span><h3>Mandat dari SK penetapan</h3>
+      <ol class="mand"><li>Mengembangkan kerja sama penelitian dengan mitra nasional dan internasional.</li><li>Mengembangkan kerja sama pendidikan.</li><li>Mengembangkan kerja sama publikasi ilmiah.</li></ol>
+      <p class="note">Semuanya untuk mendukung target kinerja dan reputasi Universitas Hasanuddin.</p></div>
+     <div class="card"><span class="badge"><svg class="ico"><use href="#i-mol"/></svg></span><h3>Cara TRG bekerja</h3>
+      <ol class="mand"><li>Lintas disiplin: dari genetika molekuler sampai sosial ekonomi.</li><li>Bertahap mengikuti peta jalan, setiap tahap menjadi proyek.</li><li>Berjejaring: mitra Australia dan perguruan tinggi di Sulawesi Selatan.</li></ol></div>
+    </div>
+    <h3 class="sub">Selaras dengan Renstra Penelitian Unhas</h3>
+    <ul class="chips"><li class="chip"><svg class="ico"><use href="#i-gel"/></svg>Biomaterial berbasis sumber daya laut</li><li class="chip"><svg class="ico"><use href="#i-dna"/></svg>Marine biotechnology</li><li class="chip"><svg class="ico"><use href="#i-pin"/></svg>Pengelolaan pesisir berbasis inovasi</li><li class="chip"><svg class="ico"><use href="#i-globe"/></svg>International research network</li><li class="chip"><svg class="ico"><use href="#i-doc"/></svg>Publikasi internasional bereputasi</li></ul>
+    <h3 class="sub">Bidang ilmu yang terlibat</h3>
+    <ul class="chips"><li class="chip">Budidaya perairan</li><li class="chip">Bioteknologi kelautan</li><li class="chip">Genetika molekuler</li><li class="chip">Bioinformatika</li><li class="chip">Ekologi pesisir</li><li class="chip">Pengolahan hasil perikanan</li><li class="chip">Kedokteran dan biomedis</li><li class="chip">Teknologi pascapanen</li><li class="chip">Kimia fisika</li><li class="chip">Ilmu produksi ternak</li></ul>
+   </div>
+   <aside class="sk">
+    <span class="strip"></span>
+    <h3>Dasar penetapan</h3>
+    <span class="no">03670/UN4.1/KEP/2026</span>
+    <dl><dt>Jenis</dt><dd>Keputusan Rektor Universitas Hasanuddin</dd><dt>Tanggal</dt><dd>19 Februari 2026, di Makassar</dd><dt>Nama TRG</dt><dd>Aquatic Bioactive and Bioproduct Research Group</dd><dt>Ketua</dt><dd>Asmi Citra Malina, S.Pi., M.Agr., Ph.D.</dd><dt>Pembiayaan</dt><dd>DPAU PTN-BH Universitas Hasanuddin dan/atau sumber lain</dd></dl>
+    <blockquote>Tugas TRG adalah mengembangkan kerja sama penelitian, pendidikan, dan publikasi ilmiah dengan mitra, nasional dan internasional, untuk mendukung target kinerja dan reputasi Universitas Hasanuddin.</blockquote>
+   </aside>
+  </div>
+  <div class="grid g3 sdg" aria-label="Kontribusi pada Sustainable Development Goals">
+   <div class="sd" style="background:linear-gradient(150deg,#0A97D9,#06628E)"><b>14</b><h4>Life Below Water</h4><p>Pengelolaan sumber daya laut secara berkelanjutan.</p></div>
+   <div class="sd" style="background:linear-gradient(150deg,#A21942,#6B0F2B)"><b>8</b><h4>Decent Work and Economic Growth</h4><p>Nilai ekonomi rumput laut dan komoditas perairan bagi masyarakat pesisir.</p></div>
+   <div class="sd" style="background:linear-gradient(150deg,#FD6925,#B8420E)"><b>9</b><h4>Industry, Innovation and Infrastructure</h4><p>Inovasi bioteknologi kelautan dan hilirisasi bioproduk.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="fokus">
+ <div class="wrap">
+  <div class="head"><div class="lab">Fokus riset</div><h2>Lima jalur riset, dari perairan sampai pasar</h2><p class="intro">Fokus ini disusun dari bidang kepakaran anggota dan rekam jejak riset mereka. Tombol karya pada setiap fokus membuka rekam jejak yang berkaitan.</p></div>
+  <div class="grid pils" id="pils"></div>
+ </div>
+</section>
+
+<section class="band" id="proyek">
+ <div class="wrap">
+  <div class="head"><div class="lab">Proyek riset</div><h2>Portofolio yang terus bertambah</h2><p class="intro">Setiap proyek TRG tercatat di sini, dari yang sedang berjalan sampai tahap peta jalan yang sudah direncanakan. Proyek berikutnya masuk ke daftar yang sama.</p></div>
+  <div class="tgs" id="pfil" role="group" aria-label="Saring proyek menurut status"></div>
+  <div class="grid pj" id="pj"></div>
+ </div>
+</section>
+
+<section class="band alt" id="p2026">
+ <div class="wrap">
+  <div class="phead">
+   <div><div class="lab">Proyek 2026 <span class="st run">Berjalan</span></div><h2>Kajian Transkriptomik terhadap Kualitas Karaginan selama Siklus Budidaya <i class="sp">Kappaphycus</i> sp. di Perairan Kabupaten Takalar</h2>
+    <div class="ptim" id="ptim"></div></div>
+   <dl class="pfacts"><dt>Skema</dt><dd>Hibah TRG Unhas 2026</dd><dt>Periode</dt><dd>Maret – November 2026</dd><dt>Ketua</dt><dd>Asmi Citra Malina, S.Pi., M.Agr., Ph.D.</dd><dt>Lokasi</dt><dd>Kabupaten Takalar dan pesisir Sulawesi Selatan</dd><dt>Bidang fokus</dt><dd>Kemaritiman, Kelautan, dan Perikanan / Bioteknologi Tropis</dd><dt>Dana</dt><dd class="num">Rp60.000.000</dd></dl>
+  </div>
+  <div class="ptabs" id="ptabs" role="tablist" aria-label="Bagian proyek 2026"><button role="tab" id="t-pr-ring" aria-controls="pr-ring" aria-selected="true" tabindex="0" data-p="pr-ring">Ringkasan dan tujuan</button><button role="tab" id="t-pr-latar" aria-controls="pr-latar" aria-selected="false" tabindex="-1" data-p="pr-latar">Latar dan objek kajian</button><button role="tab" id="t-pr-desain" aria-controls="pr-desain" aria-selected="false" tabindex="-1" data-p="pr-desain">Desain sampel</button><button role="tab" id="t-pr-metode" aria-controls="pr-metode" aria-selected="false" tabindex="-1" data-p="pr-metode">Metode</button><button role="tab" id="t-pr-jadwal" aria-controls="pr-jadwal" aria-selected="false" tabindex="-1" data-p="pr-jadwal">Jadwal dan anggaran</button><button role="tab" id="t-pr-luaran" aria-controls="pr-luaran" aria-selected="false" tabindex="-1" data-p="pr-luaran">Luaran dan pustaka</button></div>
+ </div>
+<div class="ppanel" id="pr-ring" role="tabpanel" aria-labelledby="t-pr-ring">
+  <div class="psub" id="ringkasan">
  <div class="wrap sum">
   <div class="txt">
    <div class="lab">Ringkasan</div>
@@ -468,8 +649,6 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
    <h3>Letak kebaruannya</h3>
    <p class="muted">Integrasi <em>time-series transcriptomics</em> dan analisis microRNA sepanjang siklus budidaya rumput laut tropis Indonesia. Kajian sebelumnya umumnya hanya memotret satu fase pertumbuhan, sehingga perubahan aktivitas gen dari waktu ke waktu tidak terekam.</p>
    <dl class="facts">
-    <dt>Nama TRG</dt><dd>Aquatic Bioactive and Bioproduct Research Group</dd>
-    <dt>Penetapan</dt><dd>SK Rektor Unhas No. 03670/UN4.1/KEP/2026, 19 Februari 2026</dd>
     <dt>Skema</dt><dd>Thematic Research Group (TRG) Unhas 2026</dd>
     <dt>Bidang fokus</dt><dd>Kemaritiman, Kelautan, dan Perikanan / Bioteknologi Tropis</dd>
     <dt>Lokasi lapangan</dt><dd>Kabupaten Takalar dan pesisir Sulawesi Selatan</dd>
@@ -477,9 +656,21 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
    </dl>
   </aside>
  </div>
-</section>
-
-<section class="band alt" id="latar">
+  </div>
+  <div class="psub" id="tujuan">
+ <div class="wrap">
+  <div class="head"><div class="lab">Tujuan penelitian</div><h2>Empat hal yang ingin dijawab</h2><p class="intro">Tujuan umumnya mengkaji dinamika ekspresi gen yang berkaitan dengan kualitas karaginan selama siklus budidaya, lewat <em>time-series transcriptomics</em> dan analisis microRNA.</p></div>
+  <div class="grid g4 obj">
+   <div class="card"><span class="badge"><svg class="ico"><use href="#i-dna"/></svg></span><h3>Pola ekspresi gen</h3><p>Mengidentifikasi pola ekspresi gen selama siklus budidaya <i class="sp">Kappaphycus</i> sp.</p><div class="out"><b>Bentuk jawaban</b>Profil transkriptom per titik waktu</div></div>
+   <div class="card"><span class="badge"><svg class="ico"><use href="#i-clock"/></svg></span><h3>Fase aktif</h3><p>Menentukan fase aktif gen-gen yang berkaitan dengan pembentukan karaginan berkualitas tinggi.</p><div class="out"><b>Bentuk jawaban</b>Fase pertumbuhan optimum pembentukan karaginan</div></div>
+   <div class="card"><span class="badge"><svg class="ico"><use href="#i-link"/></svg></span><h3>Gen dan mutu</h3><p>Menganalisis hubungan antara ekspresi gen dan kualitas karaginan yang dihasilkan.</p><div class="out"><b>Bentuk jawaban</b>Korelasi ekspresi gen dengan parameter mutu</div></div>
+   <div class="card"><span class="badge"><svg class="ico"><use href="#i-target"/></svg></span><h3>Biomarker</h3><p>Mengidentifikasi kandidat gen dan microRNA yang berpotensi menjadi biomarker molekuler untuk <em>precision seaweed aquaculture</em>.</p><div class="out"><b>Bentuk jawaban</b>Kandidat gen dan microRNA biomarker</div></div>
+  </div>
+ </div>
+  </div>
+</div>
+<div class="ppanel" id="pr-latar" role="tabpanel" aria-labelledby="t-pr-latar" hidden>
+  <div class="psub" id="latar">
  <div class="wrap">
   <div class="head"><div class="lab">Latar belakang</div><h2>Mutu karaginan masih naik turun, dan waktu panen masih ditentukan kalender</h2><p class="intro">Kabupaten Takalar menopang produksi <i class="sp">Kappaphycus</i> nasional dengan produktivitas yang relatif tinggi. Persoalannya bukan jumlah panen, melainkan mutu yang belum bisa dikendalikan.</p></div>
   <div class="grid g3 prob">
@@ -501,9 +692,8 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
    </div>
   </div>
  </div>
-</section>
-
-<section class="band" id="karaginan">
+  </div>
+  <div class="psub" id="karaginan">
  <div class="wrap">
   <div class="head"><div class="lab">Objek kajian</div><h2><i class="sp">Kappaphycus</i> dan karaginan yang dihasilkannya</h2><p class="intro">Karaginan dipakai sebagai pembentuk gel, pengental, penstabil, dan pengemulsi. Mutunya dipengaruhi kondisi perairan, umur panen, kualitas bibit, serta regulasi fisiologis dan metabolisme selama pertumbuhan.</p></div>
   <div class="kap">
@@ -532,21 +722,10 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
    <ul class="chips"><li class="chip"><svg class="ico"><use href="#i-food"/></svg>Pangan</li><li class="chip"><svg class="ico"><use href="#i-pill"/></svg>Farmasi</li><li class="chip"><svg class="ico"><use href="#i-spark"/></svg>Kosmetik</li><li class="chip"><svg class="ico"><use href="#i-shirt"/></svg>Tekstil</li><li class="chip"><svg class="ico"><use href="#i-gel"/></svg>Biomaterial</li><li class="chip"><svg class="ico"><use href="#i-cell"/></svg>Bioteknologi</li></ul>
   </div>
  </div>
-</section>
-
-<section class="band alt" id="tujuan">
- <div class="wrap">
-  <div class="head"><div class="lab">Tujuan penelitian</div><h2>Empat hal yang ingin dijawab</h2><p class="intro">Tujuan umumnya mengkaji dinamika ekspresi gen yang berkaitan dengan kualitas karaginan selama siklus budidaya, lewat <em>time-series transcriptomics</em> dan analisis microRNA.</p></div>
-  <div class="grid g4 obj">
-   <div class="card"><span class="badge"><svg class="ico"><use href="#i-dna"/></svg></span><h3>Pola ekspresi gen</h3><p>Mengidentifikasi pola ekspresi gen selama siklus budidaya <i class="sp">Kappaphycus</i> sp.</p><div class="out"><b>Bentuk jawaban</b>Profil transkriptom per titik waktu</div></div>
-   <div class="card"><span class="badge"><svg class="ico"><use href="#i-clock"/></svg></span><h3>Fase aktif</h3><p>Menentukan fase aktif gen-gen yang berkaitan dengan pembentukan karaginan berkualitas tinggi.</p><div class="out"><b>Bentuk jawaban</b>Fase pertumbuhan optimum pembentukan karaginan</div></div>
-   <div class="card"><span class="badge"><svg class="ico"><use href="#i-link"/></svg></span><h3>Gen dan mutu</h3><p>Menganalisis hubungan antara ekspresi gen dan kualitas karaginan yang dihasilkan.</p><div class="out"><b>Bentuk jawaban</b>Korelasi ekspresi gen dengan parameter mutu</div></div>
-   <div class="card"><span class="badge"><svg class="ico"><use href="#i-target"/></svg></span><h3>Biomarker</h3><p>Mengidentifikasi kandidat gen dan microRNA yang berpotensi menjadi biomarker molekuler untuk <em>precision seaweed aquaculture</em>.</p><div class="out"><b>Bentuk jawaban</b>Kandidat gen dan microRNA biomarker</div></div>
   </div>
- </div>
-</section>
-
-<section class="band" id="desain">
+</div>
+<div class="ppanel" id="pr-desain" role="tabpanel" aria-labelledby="t-pr-desain" hidden>
+  <div class="psub" id="desain">
  <div class="wrap">
   <div class="head"><div class="lab">Desain penelitian</div><h2>54 sampel dari enam titik waktu, tiga lokasi, dan tiga line</h2><p class="intro">Sampel diambil setiap 10 hari selama siklus budidaya ±50–60 hari. Pilih kombinasi lokasi, line, dan waktu untuk melihat bagian matriks sampel yang terlibat; ketuk satu sel untuk melihat posisinya.</p></div>
   <div class="mx">
@@ -570,9 +749,10 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
     <p class="note">Alat: termometer digital, refraktometer, pH meter, DO meter.</p></div>
   </div>
  </div>
-</section>
-
-<section class="band alt" id="metode">
+  </div>
+</div>
+<div class="ppanel" id="pr-metode" role="tabpanel" aria-labelledby="t-pr-metode" hidden>
+  <div class="psub" id="metode">
  <div class="wrap">
   <div class="head"><div class="lab">Metode</div><h2>Dari tali budidaya ke tabel ekspresi gen</h2><p class="intro">Sembilan tahap kerja, dari lapangan di Takalar sampai analisis statistik. Pilih satu tahap untuk melihat rinciannya.</p></div>
   <div class="stp">
@@ -607,41 +787,18 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
    </div>
   </div>
  </div>
-</section>
-
-<section class="band dark" id="roadmap">
- <div class="wrap">
-  <div class="head"><div class="lab">Peta jalan 2026–2030</div><h2>Tahap pertama menuju precision seaweed aquaculture</h2><p class="intro">Peta jalan disusun bertahap: dari penguatan riset dasar, ke pengembangan biomarker molekuler, sampai hilirisasi budidaya berbasis <em>molecular profiling</em>.</p></div>
-  <div class="road">
-   <div class="stage now"><span class="now-tag">Usulan ini</span><div class="yr">Tahap 1 · 2026</div><h3>Profiling transkriptom dan microRNA</h3>
-    <ul><li>Pola ekspresi gen selama siklus pertumbuhan</li><li>Kandidat gen pembentuk karaginan berkualitas tinggi</li><li>Hubungan ekspresi gen dan kualitas karaginan</li><li>Kandidat microRNA regulator</li><li>Database awal transkriptom <i class="sp">Kappaphycus</i> sp.</li><li>Kandidat biomarker molekuler kualitas karaginan</li></ul>
-    <div class="res2">Luaran: publikasi Scopus minimal Q2, database transkriptom awal, jejaring kolaborasi internasional.</div></div>
-   <div class="stage"><div class="yr">Tahap 2 · 2027–2028</div><h3>Validasi molekuler dan molecular marker</h3>
-    <ul><li>Validasi kandidat gen dengan qPCR</li><li>Molecular marker kualitas karaginan</li><li>Hubungan ekspresi gen dan faktor lingkungan budidaya</li><li>Model <em>molecular-based cultivation management</em></li><li>Database <em>molecular profiling</em> rumput laut tropis</li></ul>
-    <div class="res2">Harapan: biomarker untuk memprediksi kualitas karaginan dan menentukan fase panen optimum secara lebih presisi.</div></div>
-   <div class="stage"><div class="yr">Tahap 3 · 2029–2030</div><h3>Molecular breeding dan precision seaweed aquaculture</h3>
-    <ul><li>Strain unggul berbasis <em>molecular selection</em></li><li>Optimasi waktu panen berbasis biomarker</li><li>Integrasi data molekuler dan lingkungan budidaya</li><li>Precision seaweed aquaculture</li><li>Hilirisasi inovasi molecular marine biotechnology</li></ul>
-    <div class="res2">Harapan: sistem budidaya berbasis <em>molecular profiling</em> yang meningkatkan kualitas dan produktivitas karaginan secara berkelanjutan.</div></div>
   </div>
-  <div class="grid g2 align">
-   <div><h3 style="color:#fff;margin-bottom:12px">Selaras dengan Renstra Penelitian Unhas</h3>
-    <ul class="chips"><li class="chip"><svg class="ico"><use href="#i-gel"/></svg>Biomaterial berbasis sumber daya laut</li><li class="chip"><svg class="ico"><use href="#i-dna"/></svg>Marine biotechnology</li><li class="chip"><svg class="ico"><use href="#i-pin"/></svg>Pengelolaan pesisir berbasis inovasi</li><li class="chip"><svg class="ico"><use href="#i-globe"/></svg>International research network</li><li class="chip"><svg class="ico"><use href="#i-doc"/></svg>Publikasi internasional bereputasi</li></ul></div>
-   <div><h3 style="color:#fff;margin-bottom:12px">Bidang yang dilibatkan</h3>
-    <ul class="chips"><li class="chip">Budidaya perairan</li><li class="chip">Bioteknologi kelautan</li><li class="chip">Genetika molekuler</li><li class="chip">Bioinformatika</li><li class="chip">Ekologi pesisir</li><li class="chip">Pengolahan hasil perikanan</li><li class="chip">Kedokteran dan biomedis</li><li class="chip">Teknologi pascapanen</li><li class="chip">Kimia fisika</li><li class="chip">Ilmu produksi ternak</li></ul></div>
-  </div>
- </div>
-</section>
-
-<section class="band" id="jadwal">
+</div>
+<div class="ppanel" id="pr-jadwal" role="tabpanel" aria-labelledby="t-pr-jadwal" hidden>
+  <div class="psub" id="jadwal">
  <div class="wrap">
-  <div class="head"><div class="lab">Jadwal</div><h2>Pekerjaan lapangan dan laboratorium dalam satu tahun anggaran</h2><p class="intro">Penelitian berjalan Maret hingga Desember 2026. Bagan berikut menyalin jadwal kegiatan pada dokumen usulan, dihitung per bulan pelaksanaan.</p></div>
+  <div class="head"><div class="lab">Jadwal</div><h2>Pekerjaan lapangan dan laboratorium dalam satu tahun anggaran</h2><p class="intro">Penelitian berjalan Maret hingga November 2026. Bagan berikut menyalin jadwal kegiatan pada dokumen usulan, dihitung per bulan pelaksanaan.</p></div>
   <div class="scroll"><div class="gantt" id="gantt"></div></div>
   <div class="card next"><h3 style="margin-bottom:10px">Tahap sesudahnya dalam periode yang sama</h3>
    <ul class="chips"><li class="chip"><svg class="ico"><use href="#i-dna"/></svg>Preparasi pustaka dan sekuensing</li><li class="chip"><svg class="ico"><use href="#i-chip"/></svg>Analisis bioinformatika dan microRNA</li><li class="chip"><svg class="ico"><use href="#i-check"/></svg>Validasi kandidat gen dengan qPCR</li><li class="chip"><svg class="ico"><use href="#i-pen"/></svg>Penyusunan publikasi ilmiah</li></ul></div>
  </div>
-</section>
-
-<section class="band alt" id="anggaran">
+  </div>
+  <div class="psub" id="anggaran">
  <div class="wrap">
   <div class="head"><div class="lab">Anggaran</div><h2>Hampir tiga perempat dana mengalir ke pekerjaan laboratorium</h2><p class="intro">Anggaran mengacu pada PMK tentang Standar Biaya Masukan dan Standar Biaya Unhas. Ringkasan berikut menampilkan alokasi dana per kelompok belanja.</p></div>
   <div class="card bud">
@@ -657,50 +814,12 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
    </div>
   </div>
  </div>
-</section>
-
-<section class="band" id="tim">
+  </div>
+</div>
+<div class="ppanel" id="pr-luaran" role="tabpanel" aria-labelledby="t-pr-luaran" hidden>
+  <div class="psub" id="luaran">
  <div class="wrap">
-  <div class="head"><div class="lab">Tim peneliti</div><h2>Tim lintas disiplin Unhas, bersama mitra nasional dan Australia</h2><p class="intro">Dua belas peneliti Unhas dari budidaya perairan, ekologi laut, genetika, farmasi, kedokteran, ilmu kelautan, teknologi pertanian, MIPA, dan peternakan, dua mahasiswa magister, dua mitra nasional, serta tiga mitra dari University of the Sunshine Coast.</p></div>
-  <div class="tf">
-   <div class="tgs" id="tfil" role="group" aria-label="Saring anggota tim"></div>
-   <div class="hours">Alokasi waktu tercatat: <b class="num" id="hrs">115 jam</b> per minggu</div>
-  </div>
-  <div class="grid team" id="team"></div>
-  <div class="collab card">
-   <div class="arc" id="arc" role="img" aria-label="Garis kolaborasi antara Makassar, Indonesia dan Sunshine Coast, Queensland, Australia"><svg id="arcsvg"></svg></div>
-   <div>
-    <h3 style="margin-bottom:10px">Kolaborasi dengan University of the Sunshine Coast</h3>
-    <ul class="chips"><li class="chip"><svg class="ico"><use href="#i-pin"/></svg>Perencanaan kerja lapangan dan desain eksperimen</li><li class="chip"><svg class="ico"><use href="#i-flask"/></svg>Workshop daring ekstraksi dan pemrosesan RNA</li><li class="chip"><svg class="ico"><use href="#i-dna"/></svg>Workshop daring transkriptomik</li><li class="chip"><svg class="ico"><use href="#i-chip"/></svg>Pengolahan data bioinformatika dan konsultasi analisis molekuler</li><li class="chip"><svg class="ico"><use href="#i-doc"/></svg>Joint publication</li></ul>
-    <p class="note">Bila fasilitas sekuensing belum tersedia penuh di Unhas, sekuensing dilakukan melalui laboratorium mitra atau jasa sekuensing profesional berfasilitas NGS.</p>
-   </div>
-  </div>
- </div>
-</section>
-
-<dialog id="dlg" aria-labelledby="dlgName"><div class="dh"><div class="av" id="dlgAv"></div><div><h3 id="dlgName"></h3><p id="dlgRole"></p></div><button class="x" id="dlgX" aria-label="Tutup profil"><svg class="ico"><use href="#i-x"/></svg></button></div><div class="db" id="dlgBody"></div></dialog>
-
-<section class="band alt" id="fasilitas">
- <div class="wrap">
-  <div class="head"><div class="lab">Fasilitas dan lokasi</div><h2>Lapangan di Takalar, laboratorium di Tamalanrea</h2><p class="intro">Pekerjaan lapangan bergantung pada akses ke lokasi budidaya untuk pencuplikan berkala. Pekerjaan molekuler bertumpu pada laboratorium FIKP, dengan dukungan mitra untuk sekuensing.</p></div>
-  <div class="f2l">
-   <div class="card"><span class="badge"><svg class="ico"><use href="#i-pin"/></svg></span><h3>Lokasi budidaya</h3><p>Tiga lokasi budidaya <i class="sp">Kappaphycus</i> di Kabupaten Takalar dan pesisir Sulawesi Selatan.</p></div>
-   <div class="card"><span class="badge"><svg class="ico"><use href="#i-wave"/></svg></span><h3>Perjalanan sampel</h3><p>20 perjalanan pulang pergi Makassar–Takalar untuk pemeliharaan dan pencuplikan berkala.</p></div>
-   <div class="card"><span class="badge"><svg class="ico"><use href="#i-lab"/></svg></span><h3>Laboratorium FIKP</h3><p>Lab. Bioteknologi Kelautan dan Lab. Molekuler, Kampus Unhas Tamalanrea, Makassar.</p></div>
-   <div class="card"><span class="badge"><svg class="ico"><use href="#i-chip"/></svg></span><h3>Sekuensing dan analisis</h3><p>NGS melalui mitra, lalu analisis bioinformatika dengan perangkat lunak open-source.</p></div>
-  </div>
-  <div class="grid g2 eq">
-   <div class="card"><h3 style="margin-bottom:12px">Peralatan laboratorium</h3>
-    <ul class="chips"><li class="chip">PCR thermal cycler</li><li class="chip">Mini centrifuge</li><li class="chip">Microcentrifuge</li><li class="chip">Vortex mixer</li><li class="chip">Micropipette set</li><li class="chip">Refrigerator dan freezer sampel</li><li class="chip">Electrophoresis system</li><li class="chip">Gel documentation system</li><li class="chip">Water bath</li><li class="chip">Analytical balance</li><li class="chip">Spektrofotometer NanoDrop</li><li class="chip">Komputer bioinformatika</li></ul></div>
-   <div class="card"><h3 style="margin-bottom:12px">Alasan pemilihan lokasi</h3>
-    <ol class="steps"><li>Aktivitas budidaya <i class="sp">Kappaphycus</i> sp. yang tinggi.</li><li>Mewakili kondisi budidaya rumput laut tropis.</li><li>Mudah diakses untuk pencuplikan berkala.</li><li>Berpotensi untuk pengembangan riset marine biotechnology.</li></ol></div>
-  </div>
- </div>
-</section>
-
-<section class="band" id="luaran">
- <div class="wrap">
-  <div class="head"><div class="lab">Luaran</div><h2>Yang ditinggalkan penelitian ini</h2><p class="intro">Satu luaran wajib, satu luaran tambahan berupa kekayaan intelektual, dan sederet hasil yang menjadi bekal tahap kedua peta jalan.</p></div>
+  <div class="head"><div class="lab">Luaran proyek</div><h2>Yang ditinggalkan proyek ini</h2><p class="intro">Satu luaran wajib, satu luaran tambahan berupa kekayaan intelektual, dan sederet hasil yang menjadi bekal tahap kedua peta jalan.</p></div>
   <div class="must">
    <div class="card"><span class="kind">Luaran wajib</span><h3>Artikel ilmiah di jurnal internasional bereputasi terindeks Scopus minimal Q2</h3><p>Ketua peneliti sebagai penulis utama, dengan melibatkan kolaborator internasional.</p></div>
    <div class="card"><span class="kind t">Luaran tambahan</span><h3>Hak Cipta: Dokumen Peta Profil Transkriptomik Dinamis <i class="sp">Kappaphycus</i></h3><p>Kekayaan intelektual atas peta perubahan profil transkriptom sepanjang siklus budidaya.</p></div>
@@ -715,41 +834,135 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
    <div class="card"><svg class="ico"><use href="#i-leaf"/></svg><span>Dasar molecular breeding rumput laut tropis</span></div>
    <div class="card"><svg class="ico"><use href="#i-users"/></svg><span>Kapasitas riset omics marine biotechnology di Unhas</span></div>
   </div>
-  <div class="grid g3 sdg">
-   <div class="sd" style="background:linear-gradient(150deg,#0A97D9,#06628E)"><b>14</b><h4>Life Below Water</h4><p>Pengelolaan sumber daya laut secara berkelanjutan.</p></div>
-   <div class="sd" style="background:linear-gradient(150deg,#A21942,#6B0F2B)"><b>8</b><h4>Decent Work and Economic Growth</h4><p>Peningkatan produktivitas dan nilai ekonomi rumput laut.</p></div>
-   <div class="sd" style="background:linear-gradient(150deg,#FD6925,#B8420E)"><b>9</b><h4>Industry, Innovation and Infrastructure</h4><p>Inovasi bioteknologi kelautan berbasis molecular science.</p></div>
+ </div>
   </div>
+  <div class="psub" id="pustaka">
+ <div class="wrap">
+  <div class="head"><div class="lab">Daftar pustaka</div><h2>Rujukan utama usulan</h2><p class="intro">Sepuluh rujukan yang menjadi dasar tinjauan pustaka. Tombol Salin menyalin satu rujukan utuh.</p></div>
+  <ol class="refs" id="refs"></ol>
+ </div>
+  </div>
+</div>
+</section>
+
+<section class="band dark" id="roadmap">
+ <div class="wrap">
+  <div class="head"><div class="lab">Peta jalan riset unggulan 2026–2030</div><h2>Dari profil transkriptom menuju precision seaweed aquaculture</h2><p class="intro">Program riset unggulan pertama TRG, <em>molecular seaweed biotechnology</em>, disusun bertahap: riset dasar, biomarker molekuler, lalu hilirisasi budidaya berbasis <em>molecular profiling</em>. Setiap tahap tercatat sebagai proyek di portofolio.</p></div>
+  <div class="road">
+   <div class="stage now"><span class="now-tag">Berjalan</span><div class="yr">Tahap 1 · 2026</div><h3>Profiling transkriptom dan microRNA</h3>
+    <ul><li>Pola ekspresi gen selama siklus pertumbuhan</li><li>Kandidat gen pembentuk karaginan berkualitas tinggi</li><li>Hubungan ekspresi gen dan kualitas karaginan</li><li>Kandidat microRNA regulator</li><li>Database awal transkriptom <i class="sp">Kappaphycus</i> sp.</li><li>Kandidat biomarker molekuler kualitas karaginan</li></ul>
+    <div class="res2">Luaran: publikasi Scopus minimal Q2, database transkriptom awal, jejaring kolaborasi internasional.</div></div>
+   <div class="stage"><div class="yr">Tahap 2 · 2027–2028</div><h3>Validasi molekuler dan molecular marker</h3>
+    <ul><li>Validasi kandidat gen dengan qPCR</li><li>Molecular marker kualitas karaginan</li><li>Hubungan ekspresi gen dan faktor lingkungan budidaya</li><li>Model <em>molecular-based cultivation management</em></li><li>Database <em>molecular profiling</em> rumput laut tropis</li></ul>
+    <div class="res2">Harapan: biomarker untuk memprediksi kualitas karaginan dan menentukan fase panen optimum secara lebih presisi.</div></div>
+   <div class="stage"><div class="yr">Tahap 3 · 2029–2030</div><h3>Molecular breeding dan precision seaweed aquaculture</h3>
+    <ul><li>Strain unggul berbasis <em>molecular selection</em></li><li>Optimasi waktu panen berbasis biomarker</li><li>Integrasi data molekuler dan lingkungan budidaya</li><li>Precision seaweed aquaculture</li><li>Hilirisasi inovasi molecular marine biotechnology</li></ul>
+    <div class="res2">Harapan: sistem budidaya berbasis <em>molecular profiling</em> yang meningkatkan kualitas dan produktivitas karaginan secara berkelanjutan.</div></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="rekam">
+ <div class="wrap">
+  <div class="head"><div class="lab">Rekam jejak anggota</div><h2>Fondasi yang dibawa anggota ke TRG</h2><p class="intro">Penelitian, publikasi, buku, presentasi, dan kekayaan intelektual anggota yang relevan dengan bioaktif dan bioproduk perairan, dihimpun dari biodata usulan TRG 2026 dan CV anggota. Daftar ini bukan luaran TRG; luaran TRG dicatat pada setiap proyek.</p></div>
+  <div class="rkbar"><div class="tgs" id="rkF" role="group" aria-label="Saring menurut fokus"></div></div>
+  <div class="rkbar"><div class="tgs" id="rkT" role="group" aria-label="Saring menurut jenis"></div><label class="gs"><svg class="ico"><use href="#i-search"/></svg><input type="search" id="rkq" placeholder="Cari judul, anggota, atau jurnal" aria-label="Cari rekam jejak"></label></div>
+  <div class="rkline"><p class="muted small" id="rkn" aria-live="polite" style="margin:0"></p><span id="rkpw"></span></div>
+  <ol class="rk" id="rk"></ol>
+  <button class="rkm" id="rkm" hidden></button>
+ </div>
+</section>
+
+<section class="band alt" id="tim">
+ <div class="wrap">
+  <div class="head"><div class="lab">Tim</div><h2>Tim lintas disiplin, terbuka untuk kolaborator baru</h2><p class="intro" id="timintro">Peneliti Unhas, mahasiswa magister, mitra nasional, dan mitra internasional. Ketuk satu kartu untuk melihat profil, peran di proyek, dan rekam jejaknya.</p></div>
+  <div class="tf"><div class="tgs" id="tfil" role="group" aria-label="Saring anggota tim"></div></div>
+  <div class="grid team" id="team"></div>
+ </div>
+</section>
+
+<dialog id="dlg" aria-labelledby="dlgName"><div class="dh"><div class="av" id="dlgAv"></div><div><h3 id="dlgName"></h3><p id="dlgRole"></p></div><button class="x" id="dlgX" aria-label="Tutup profil"><svg class="ico"><use href="#i-x"/></svg></button></div><div class="db" id="dlgBody"></div></dialog>
+<dialog id="pdlg" aria-labelledby="pdName"><div class="dh"><span class="badge" style="margin:0;flex:none"><svg class="ico"><use href="#i-target"/></svg></span><div><h3 id="pdName"></h3><p id="pdMeta"></p></div><button class="x" id="pdX" aria-label="Tutup rencana proyek"><svg class="ico"><use href="#i-x"/></svg></button></div><div class="db" id="pdBody"></div></dialog>
+
+<section class="band" id="mitra">
+ <div class="wrap">
+  <div class="head"><div class="lab">Mitra</div><h2>Jejaring dari Makassar ke Queensland</h2><p class="intro">Mitra nasional dan internasional memperkuat desain eksperimen, analisis molekuler, dan publikasi bersama, sesuai tugas TRG dalam SK penetapan.</p></div>
+  <div class="collab card">
+   <div class="arc" id="arc" role="img" aria-label="Garis kolaborasi antara Makassar, Indonesia dan Sunshine Coast, Queensland, Australia"><svg id="arcsvg"></svg></div>
+   <div>
+    <h3 style="margin-bottom:10px">Satu poros di Makassar, jejaring ke dua arah</h3><p class="muted" style="margin:0">Mitra di Sulawesi Selatan mendekatkan riset ke lapangan dan pendidikan vokasi, sedangkan mitra di Australia memperkuat analisis molekuler dan publikasi internasional. Kegiatan tiap mitra tercantum pada kartunya.</p>
+    <p class="note">Bila fasilitas sekuensing belum tersedia penuh di Unhas, sekuensing dilakukan melalui laboratorium mitra atau jasa sekuensing profesional berfasilitas NGS.</p>
+   </div>
+  </div>
+  <div class="grid mtr" id="mtr"></div>
+ </div>
+</section>
+
+<section class="band alt" id="fasilitas">
+ <div class="wrap">
+  <div class="head"><div class="lab">Fasilitas dan lokasi</div><h2>Laboratorium di Tamalanrea, lapangan di pesisir Sulawesi Selatan</h2><p class="intro">Pekerjaan molekuler bertumpu pada laboratorium Fakultas Ilmu Kelautan dan Perikanan, dengan dukungan mitra untuk sekuensing. Pekerjaan lapangan memanfaatkan akses ke sentra budidaya rumput laut.</p></div>
+  <div class="f2l">
+   <div class="card"><span class="badge"><svg class="ico"><use href="#i-pin"/></svg></span><h3>Lokasi lapangan</h3><p>Sentra budidaya <i class="sp">Kappaphycus</i> di Kabupaten Takalar dan pesisir Sulawesi Selatan.</p></div>
+   <div class="card"><span class="badge"><svg class="ico"><use href="#i-wave"/></svg></span><h3>Pengukuran lingkungan</h3><p>Termometer digital, refraktometer, pH meter, dan DO meter untuk memantau perairan budidaya.</p></div>
+   <div class="card"><span class="badge"><svg class="ico"><use href="#i-lab"/></svg></span><h3>Laboratorium FIKP</h3><p>Laboratorium Bioteknologi Kelautan dan Laboratorium Molekuler, Kampus Unhas Tamalanrea, Makassar.</p></div>
+   <div class="card"><span class="badge"><svg class="ico"><use href="#i-chip"/></svg></span><h3>Sekuensing dan analisis</h3><p>NGS melalui laboratorium mitra atau jasa sekuensing profesional, lalu analisis dengan perangkat lunak open-source.</p></div>
+  </div>
+  <div class="grid g2 eq">
+   <div class="card"><h3 style="margin-bottom:12px">Peralatan laboratorium</h3>
+    <ul class="chips"><li class="chip">PCR thermal cycler</li><li class="chip">Mini centrifuge</li><li class="chip">Microcentrifuge</li><li class="chip">Vortex mixer</li><li class="chip">Micropipette set</li><li class="chip">Refrigerator dan freezer sampel</li><li class="chip">Electrophoresis system</li><li class="chip">Gel documentation system</li><li class="chip">Water bath</li><li class="chip">Analytical balance</li><li class="chip">Spektrofotometer NanoDrop</li><li class="chip">Komputer bioinformatika</li></ul></div>
+   <div class="card"><h3 style="margin-bottom:12px">Mengapa pesisir Takalar</h3>
+    <ol class="steps"><li>Aktivitas budidaya <i class="sp">Kappaphycus</i> sp. yang tinggi.</li><li>Mewakili kondisi budidaya rumput laut tropis.</li><li>Mudah diakses untuk pencuplikan berkala.</li><li>Berpotensi untuk pengembangan riset marine biotechnology.</li></ol></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="kabar">
+ <div class="wrap">
+  <div class="head"><div class="lab">Kabar dan agenda</div><h2>Catatan perjalanan TRG</h2><p class="intro">Penetapan, proyek baru, dan kegiatan TRG dicatat di sini, dari yang terbaru.</p></div>
+  <ol class="kb" id="kb"></ol>
  </div>
 </section>
 
 <section class="band alt" id="glosarium">
  <div class="wrap">
-  <div class="head"><div class="lab">Glosarium</div><h2>Istilah yang sering muncul di halaman ini</h2><p class="intro">Penjelasan singkat untuk pembaca di luar biologi molekuler. Ketik kata kunci untuk menyaring daftar.</p></div>
+  <div class="head"><div class="lab">Glosarium</div><h2>Istilah yang sering muncul di halaman ini</h2><p class="intro">Penjelasan singkat untuk pembaca di luar biologi molekuler dan bioteknologi kelautan. Ketik kata kunci untuk menyaring daftar.</p></div>
   <label class="gs"><svg class="ico"><use href="#i-search"/></svg><input type="search" id="gq" placeholder="Cari istilah, misalnya qPCR" aria-label="Cari istilah"></label>
   <div class="grid gl" id="gl"></div>
  </div>
 </section>
 
-<section class="band" id="pustaka">
+<section class="band" id="gabung">
  <div class="wrap">
-  <div class="head"><div class="lab">Daftar pustaka</div><h2>Rujukan utama usulan</h2><p class="intro">Sepuluh rujukan yang menjadi dasar tinjauan pustaka. Tombol Salin menyalin satu rujukan utuh.</p></div>
-  <ol class="refs" id="refs"></ol>
+  <div class="cta">
+   <div>
+    <div class="lab">Berkolaborasi</div>
+    <h2>Punya bahan, data, atau pertanyaan dari perairan tropis?</h2>
+    <p>TRG terbuka untuk peneliti, mahasiswa, industri, dan pemerintah daerah yang ingin bekerja sama dalam riset bioaktif dan bioproduk perairan. Hubungi ketua TRG untuk membicarakan peluangnya.</p>
+    <div class="ctas"><a class="btn gold" href="mailto:citra@unhas.ac.id"><svg class="ico"><use href="#i-mail"/></svg>Surel ketua TRG</a><span class="ct">citra@unhas.ac.id · <span class="num">+62-811-412-480</span></span></div>
+   </div>
+   <ul class="ways">
+    <li><b>Peneliti dan dosen</b><span>Usulan riset bersama, berbagi data dan fasilitas, serta publikasi bersama.</span></li>
+    <li><b>Mahasiswa</b><span>Topik skripsi, tesis, dan disertasi yang terkait dengan proyek TRG.</span></li>
+    <li><b>Industri dan pemerintah daerah</b><span>Kajian bahan baku, pengembangan bioproduk, dan hilirisasi hasil riset.</span></li>
+   </ul>
+  </div>
  </div>
 </section>
 </main>
 
 <footer id="kontak">
  <div class="wrap">
-  <div class="fg">
-   <div class="fb"><img src="data:image/webp;base64,UklGRjIdAABXRUJQVlA4WAoAAAAQAAAAXwAAcgAAQUxQSKMHAAABoHZtu2m7ndLzzrnWCco4tW2nI6pt27Zt23ZT27ZtG0EZc6853/f5sL32jIgJQLk9Fr3w0CkfzL/bOoAgwR6zvcUpHHM3w1YLdReXFvGZl7m+ZFR+/J3yla+OBSQlAgBbvk+jcexUsxfe/3eePpCEYN7dD9j6Phasqbzt+fE7v9sXkgo383EzSDKy2mh68S8jD7ND4VOB3huuteKQi/6lVZG0sTrpD7szIcCsq21910RjPVY/ByepcH65R0c98Sm1lpFkRR9ChpT2wkL/mFVZfG5yDDN4YlKcQxeuYqyKvOsUkm/3FkkIIB5rUquME+bf6ab9e0OQFjfL9bWo3B4ABGnNsRcL1oy8wXV5QXL2YN3IV5wTpFYw8+mvmFUp/5wPLjnwwAjGKmrYCllyPOZ5lcaagZfDJ8BleZ7nvpbDYt9QWVtt9JziAEiW53nupROcF9R2AkCk1xcsWD/yUnjAoa73Ui7JBMDCux519NGHDQIc4HEdp7O+2VgeAefRe69jjjnyyLV7A8h8ecQDssyx7/7D6okP9IcTzHfppcHqKb/bdr+ZBHv/xuppP92/xWxA5tonIuI90H2rB6aR1BBCIN/s7ZzMOu+XbMAsLIsu7E6GapL86sxlAcmciEgbIA5A/0PfJS2qsdoqPAJZhrMY2WDkPuIG/sSC1aZRyX9HDHaAOLReZh3opdeQi0aTMRjrB70CmWRvWBN7AMuOpdWo1oIMLx6wcI6ZBrpWiMtyzLHnxS98TFKjsdHCLkQXFhtFbex4YPH/VBsgLRo58pV7Tx4mPvcidcQ5570D0H3JI/8gNRgbV+pwdMNaVGvsLsn9fQwNkYyB5KNr9wMA8VnmUF/m2uicl6fTQjQ2qxNPguSyF0MT7yCThd+nNUFqjOQ3t+yzcp8MNbstusLwdU64/Z3fC9KisfnIp5HnXbiDgQ1rsR16YpVo1gxJjSTH/fzBXffde9ys0vt51rYiGltpNuMAAJtMNmvM+P/GWOBtU7ZUQyA59cPHNhdB/70f/GpSJaqx1Ua797SzfqGxSeXLF/zK9v5w1xAIHOY96px32F5jay2SsWXGsV9/+cQZC3uBuEWv/fyXb/6ltSPGoC2gBWXr9Lfn33hkOXjUXP22V0e2pVNHHdfPSVXetdzlD33HlBpHXnbw2hlqSgZ0rXr+L5aWCa+esmIPIBM4YIlTf2KSvzhyIcCh90X/kKaWGNNI8o8Te2C+98igTLIW5HN932ahTLZWeB/VmHDl5GMrFtMVOX577DTDLFXK8esgw04hWJpUJ6+LXDKcypgkC7o3ckAyeYUxRZEj0AUAHstON0uPcfx8kCp43MSQnsiz4FEzw+apsEbM4mCp4/x9oQGLQa1TzEK0OgzxSnF13CMsQoiqIShJpXWGMZKMIahqCAVvgq8jiz7J+pNeOX73yWqdoPb3Vue8NY31RwxwrhYEfvApFz/38fPnnrvVwj2BExg6IXIPYJZFdz7/rFe/fOzS41cFBPWdoNE86/YetXyRTyLP0KgTNCrOexHnvXcCj7WtfGbTloWDeO+9iHjv0EZx2fOMZQu8Ew6lzd2+DCWzaFuLL49gpbFm5VL+uSC6lcVh+FGzf0stV+Snvc9fAa4cOY7n5d/Tyvb+XdwGWTm8u9XYgUa9uCRO5vnHYgew4Ne9xJXB4zgGdmTkrvAlEOk/yqwzlF/2dCXIcAUjOzTySGRt8xg8MVqnqI5ZHL5N4mb6iJEdG/msb1eGyxnZwYGHw7clw+aVYJ1kYfwgZG1wmOcPKjs68pNeIi0Tnz3NwA4PvBm+ZRlOYMGOD9wVWYs8Bk1S7TzVkQuJb4m47u8yMoGBj8C1xON4RiYxcjf4FnhZ4D/VNKj9MMC5FuAKBiYy8BhkTTnMN1YtFWq/9oU043EcA5MZuYv4Zpx/zzQh9hiacVjiP1o6jL/1F2nMY8PplpSJg+Aby3E8CybEKhs1d2JSGLkHsmZOSYvaDs1k2NdiQoxThsE35jF4Mi0lY5dvxmGukSlRftPToUmPZy2mI9pt8E3JXtR0KDdpTtB/lGkqlF/PCmkGGc5gSEWw/ZChaef6/WKaBuWHs3ppDh7bsUiCxcpwOLTS4yoWKQg8FhlaKr7rMc7ovApvd5m0BoKZn2CwztLIu7wIWu1k5hFk6KSCvLLLObRegGMmMmqnROU/e8MJ2ukcBr1IMqiVzWJB8uEl4QRt9ui+7VszyBiimlkZzExjUHLq8xs7eLTfA9k6N3/H0n923WBAHMooXoA51z75zu/+/OZva5+N/PbPr289bkgfwHlBWX2G6v4Hfk5rl9nbO/VCdeZRapd5bPkeS/raesi9oOTi86uM0cqgynA0PMrucSZjZEmDcT/4knksOkGVpQ3221ziyrYzI8trkUPhy7YVQ6ls9bI5mfN3FuUp+H4vkXLBY9MpjEHVzDQWQc3MQqGkFtHMTEOIajSLQTluKDzK7rD+lySpypqVSqVCMkaSMyqVCqtNlSTfXgUO5c8wy54PffEPOf3nj+46f9d1119v/SPvH0P+NuKgdddfb729L77v01EV8r/P79m+Cxk60QEYuNR66w9aoA/qL37JaQuhfr/FBm+03jIDAHFoIwBWUDggaBUAAHBHAJ0BKmAAcwA+ORaIQyIhIRpdrtAgA4S2AGh/48Sv4TzQKt/ff69+pPY53ZdKeVd0J/z/Pf6ifzt/x/cA/WD/bdRDzD/sf+zvvA/7P9qvcv6AH9Y/x/WM/uZ7AH7Kemz+5nwU/2n/lft78BX7P///2APQA4RT+V/g14Cf038ffNn8S+V/sH5K/172tf4rwz9AeaX8d+yX4r+w/3n/ef3f2q71fgb/gfkl8AX45/KP71+WXtg+89iZnP9+/2PqBet3zv/Kf3X91P856XGpN3e/zfuAfyj+Zf5L+z/uP/h///9Pf4b/geNd9v/uf/A/sXwAfyL+i/6b/DfkT9Iv8b/xf8h+U/s4/L/7L/xP8r/mv2Y+wP+Rf0P/Qf3P/I/+H/H////nfdP7Ff2R9j/9dHeLKkcieUR7k515+SH5X9M11LErw3YkGVVmtJv8HR66ZsY9VE2WBvuOiw3+TytAVvS1Nqkmxl50QMjkvzsIhaMUjR9/U9WbGjgmsEgWcTcMgb11KuNhCCQQZce9fp+yLfN5fi6z8RTLJJwR8FQeXF1JrFKCTH40D6q3YT5ZcUQbWG9ccNt3ASC/Z2wMvIy1AStY2XT9Bd9YI+FAW294QOYq30LOTr7J/xTvr9Hr7/FCiOFIoEayLGPGwBd/kNhX6w9/SIxanWnCUJYfWR7InZMxOrHdpFyIVvoIujUSZgPc1p2AnZjn/oU8arAmTnRIY33wJM8ZoL9fviM/zjpp6vMYrdXarYN3NqI/eO6J1udadPpEDwAA/v9gGdDINeFcznyuDLHJCYWdWIv+90sctJerbMs/W8XKE03Q6kPwARLd3aQ6PelHUEXgJw3h2nCEdeGNdWE+i2mRjiWcHuoOFjYPN/BYesjrPWZqNT8Tt4Toovtye8wPGYJo50yks9oOLXkRHWDNuGuvSwuCAk3gd0dwPRmaieQfXjyOG8oj/gNG+3t3TebrI2OFjDIntLgQ6odyOU8n21lde4D1O74EVt+xv2XOEMeLMtIF3+sI8FnF8oRggS+Va4aUv/aJTH2ojhEbkFr9Fl6GTlIT90qNeJ+oqf6GtYUrVAuyrAm/ZKFLFMLOaVqM2ay7ira0Y7Y6NEIIm8jvHUf0i4bMronax2EEj2SIjdNRW5Bzsmdkr3TR9QJ9+GlXtQfEVL8BvxEcaVc/AA8Y5fsJKnXb5IKrB6pCT87WBB4w6Psb0pzEF8Y999b+2NOdLoe+lYJV4kbxKQz8m1oiXDb4K38sg2gPi+b9gKGeXK02zEZ+6faRdbbaPUhxu1LMXBE4shlv6xBpxg998ksx5zcY9LXBbUjKbSU5bXVnCDxFZ8BkFccBQE+UZAWs9f4tJS7GphwKgdM9rIGh/9X9678mUb9TphPqtrNF7lpazZZ9QZ026agzZZ6URwr/ZDwnbOLZkyvKvXTghOMUn4oec5ZZLEBLv0SxCrg2NRujoU4St9ZoHraxWBnQ8W9mUEMtUB2s8mVSNaja5lkVDoCeMk/ra4Kid4Aw21F/igmeZaHUOKCTfVUPQpke7sOp4CFZF3Q2SG6CWaDM54eOOILlDgi3+IiAAVTyHy1LJ8Xz/fgTndv2Xhz5ofK3koqpMli8E7Xuf/5Fn9FS+RYy1Tc8jMbWAmHCzgqApr18wyGKXCye6WY/Jt+o9PlF1kW0dKZPVToUDngTGgp1L+IlP7dyYfiQ1X8HclxhRckOBR/dKE4JZt4Vrg/Xup2VdTzn++qqEc/X0j0jPidimDfCOoexilylCep1vYPtO5ub6A8t5oeM0yvtbfmUmWT8Pc5/xZWCh3yGHFzRxvbTjLqZBrmP/+37+knXghjEPoyvH4q0g+ONFwV/kqu7fcJwyzsfn2w8UPBYisHchREUyXYtqP4O2yN9JWgowN/iJJlqPikbmne4iaLeNP834oVmHEG+NBsj4Lx40QR2gC+mVBiD782y3JwzSSgsXrjqWDFXWavguaLJNGxPtgOKFf8uWRFO92L/bcXQKBInII4rE5Bx7AYI10CzBF2WfwTKxiTJuvQ7bf9kKb2ywZC2rAOBVCcrwl9zKlRTRWXLLdqME+k1pakGcnvx6/nFw4+i2HX91mhTBHyqmlqw9S3e3rloK7bo7ofq2Hpxewvlmf+rRE+2H+41RQoBt7XtebKJmyOY3NuY1h8xaqB7i5/KZ3lUXlfh2mu4d0yNyumdqDN+W8TixeVPaBV+AhtbYQazo+55SQQqzVMYSRNZC64s2TFnJvwW/6IxJH8atbDD/32lB0H9fagcl84aV7bi99Ew/3PGJqF7jvpWcagd28NiGER+jT1qY0UKFv/o8G1HGRzQcb78Ebl8mweshvkKc/14WgPPxbyp1YBaQhFb7ssFn1SRowRPYmC+tnqFjQvbZ+EfXIIzdkCbv5Ot2iWQxXDPtq9kiNMrBP2qX+S8hD0t/22Xc7R387074CN3AVa9/TLOWETPIKOJ+Cm7grgEcrCoFU5nmyucNujEMrkLh2YDzL1RQeJKmjsOvWNfyyYfue+pViDdzdHLU5b8WltrvpfmHvn+lkZJYIEhibQfIHr4f9V6OiQkY/NC9x7nE5rQuV9eRbF8wWHTaAYjrT7b/nBzVXPQbFVR9xARiEU6ntj9Q/8Bnz4o0gyDgz1TPYxO29IhKhtnvXQwNI80tjJl1JPHYO5DMPFckaLsUeKKOnXEm+kWrYtkpipZda0fCUja2/MxLEnR6g/j/MApUvyDsRXGxDRTzCJOU6xvTUNBlFfahcEA6x922XsNWT7JhTZOX2K4i+ejCUb14+6IhpJwFR8TfqkcaPKQ54VnRo1tTsfL/VkvhzVE4lW2gG5ExK978vPjCzE9iVctgBLf34i3Wk3Kse4EezjfiPb9ZTH9eyHMBGeTt1KL4evcqCmLdXJrg/nb3GtsozPNq6wlrnj8JHwhTwQ04t5n43FmNnDhHwb2Y42q73YrT7W+6YDk1ECjp6nlP+4cUFjow/J/PoZPl2ESSgWsiX4GCBnZoPMwqIYQ0C3ZLSoaaIjoQK2R1c3s/k0Pmult2sOReeU1vpbkFgaK4NopJBmQcRqYgIDoEy552k59dx0f8dbj76xCNlNFRZczU5zUgDqNcd309v8lfwBtswJYJ3cyhYuJsHg5QkMrH5F0zoh2UwVLrsOrnnaXvH3DKhmiC4iI1Oo0tTpW8wtZTG/zheeo1PtHp+RoM/Cb2BuVwY60/dLjdNg5XaUHn2/N0uFzOufz1fdPS5x6RPf7OW3ADh56bjmmZ+l2HslwKjjqvzbUIzuCPHUWVGvERmOhqOPVfk8v9QPJG8hy2toHgb9B6XrT6nANNX1Y2hTGGemWgG4JpfQ/hkl/Dzz0NUQJU3RCYYGUflO/y8CxeHYuHOAjTIeCIrnnJcYb5igIOcKzXfmYJsl0Z0VsSXsEhSP58t4VgJDqLxdc//sEeyogn42P6C4ngq/Mg/+Dz5ad0vepwedw+Z/Sgo0AkUUi0pZKAbvlmAJnuEV9p8Eins+PIxFFwOCk+h+e9jnHb/L7gA7PArkr+Cc8MrRTorO7+3WqO6tVjkBUYCU+NHJdZ1z8TLHXT78pibPNeswmhsePUe3i4wGuHrYEprwhPg+onfXtyJPApXwN3KRz4Qw2UFuh1zC4iShKdJXf3ogztVBchYN4ICTVBgi6s/3WQ20+aZMiCxJP9mkdyC24Vf68FKg2hsaK228CrTTTkSTkQ2rD0c5p3+r0Zsl/QtIOoM5wS5PCLT9akAGml79D74FCVij/XWx094xDWBKbtXF+4YZBmsflRVUN06DOC8nYIvojwEgiiFpboT+ToaSpp/WPSTjuMnDnhJp1tOR0ZsHiMd8lHLY0y9Aexinx6UiCRKcwlAlRiRIjB1cQPpun5QUCu6FbcX6bg70VfHhe7o12aN7X/L+bfMzNI+C9nhVHRIMRJAyxlchcO3hxVLJwL8m/FeayUUDZE/S6FUZDMYMor1yo7VKHGZCzeqzP4NFbz+1VNrfimdyPHViIiW1Ri3ja0V9TFLgk/NVdkVZnEwO0hptj9ABmh9ERJ3tHYzah4gNB6Ykpa84RsNx134K03IiXCjy+dcf6o7X6ui0GNa+F+XdUYLhVF6zFz/iEtlJQ53SKotFBgGJzeIvkWSKEhfIFyo9qp06uBMNC43ZazojRoUwXcQXX2WDBgmZ7/IctDU7B3umQith7W452by4RaYXqT3wCVQp0lahojfy5MWyguGQNzuj6YF1nOC+2DoCGn5/FeTqCABCRT4P+N37UswDSc3H0UAX87D5SO3rcQPrZ74ymIn0S19WD8ai9iQecKrnh5gkynwZoyq0HyAeDBGsdK0r3WCe4HuWoemFL+cn6inAJDQAKi6SY6ZiI/ACJ29uaZEkqT/IaSZh0JWxTRaxlnhNuF1rDZ9KpzBBeOI6z5RZ2zbgXWNhmGkhXSnTakkF+6dPIiBKQTyuttWkcf5oC4k7Nxlhh49ojrAFoiAgwp9bDTn93O+xzaM2is8VY156Lfm9vu4P8gbVqMfIffAKI+Ca9zLLWEVMuLOjmpTnAKHoG0sWUZ8xuQUriITV998WCvl7yXBJxyPdZOBzp3ibbG4P4z4Aj9W8wSrhOj49b0RJx6deWQQg6fkPsFM0oBSiRtPs+hb3o04rc8K7l8F422ChdPjH/LhjfdFDdH8T/YhlOEnuS4OGUrK4UIe9bPOd45EYgSYzGA5GNsXQFzPCQ4JiQWZop1olqo3COc/8ABvovMyfyy6ojtuXbedb+Tyha2+HbZd98arHg7VKvyRxozU2sAUo3T5I0H7hlZqBGxYcqbGwcgAMe5aF1B8iUuJXL7gjQiwC/f+WlFuwjB4vy7Bmzo+9D89hBaj6E+qXT0bbDtShgYrF+9wtXUN6W9FNOxivoN1AD4toPU/E2RkB9LQIoC8cn3gp6o4il5QPfIkA4vdygXnd+oBTPzs14XPl2v9UyL8x7WKvGa779owr8ERTGGko5d/pBT3J432hQYGVOVrnppMvJrtlo5jYy+7jtv5muX49rDk+xAKd7TjDcRje5MpwNPWOFL04wK2mZoA4g7ENuTKu5K6Zu0BNdRGL+h6dUmG24JrSg2UOqawNo/kLgDA2P/6NaOGsJyct2nOG88ahgs4dgsc1DjJnxqNI/IvEqQ1cDbRK4OFBTH835gvnkqTkB3kWrA2lOb77rv5bwr+q/CjF+Kvxj5lJoVwhFolCHOr31AYYQ0dG6JvqAB+85szlDnGscruGJTGmANVG8UOuZgO1Bc/X5YZmLpDJD4b149yJLz4RbMVHnzjRp9HXd17poJFylf8oDnHMntNDyZUQEXSmXRr4KyoN5pTd6I2FC4e8vcFEAqHs30HtnCpfHOSa/60CgxYae1t/1tWcOlS08mS000K+aOcGti9quw8ioaiR5g11qpRJuqpdEVytZtVXRuob0qyGgBQavaq/tLfS+rGWz3xOQ9b60k0LgZZrVxAUV+mWPj+baqo2WDdvrf4XDKVO9oVF0/H8/ybXl8UH2frTmtXRzfi8pTXVas83cJgw/XIg7U59viBF7LMWFYYM1ZlR9jeDg5G2NZCEjcKwe51ROAJCnjN6G5RMvxgr61wwyiiEoUk6wnvtPC4F9b5xHvNEXK/1UxijdGOgrw3DVEm6YpvUQ/xtFxz1k/Qfu090NmjWyrng366N4m1gpWiLjraG9uecTakXabf4NLjLyEBjgZgLF6CDm8pquY4dMyIJ43GSIwYa6Y4ysexO6XdCvXg4QGwYR+CmF186hT9YVNJ2QfoJXqpr2De0PMQF3cR6u4h+DGKzPhQi8c6P+Lw+6kn/qtMw1MKcINuB5tf1GyO89KtKqLzj5RYbZ+p+9P3ic/xFr/3HNEGsDNkfm+flLtbJc6+vuVVk3Bw5WP7Q4fVEHhSdRPpF5AlPlmoJzSL7mmvix0XZxYbwvvlmUKrpd+gY8JrIe+Ah1dxnYJ0uCWLwAKSHjxjpCm4bMJGKr2JS+XFuebpnq44AK9sjJsWBQMnVEAoMU9r5RmImvrwNtfcsKFSyzPakYH2MbooI37pe62P5DX3eH1hlQHmMYkz+mKaQT/2DRFxgtfr5HMUSoIRVYa+7z5/vzjM0gTCVeMn1preiHxclKeJICs+x+g41qHMm/3x6Sh3oS+jzP0KEuFCScGTfMjN2eQVIOKYl4oC0ICvElzH16OlFX5b8G2NXaVBV1G3WxXlMRlLeedX9ZaLeCuZP2u0+qSTcmhCiJ6oeofgIEsc3/7T6v5oeBU5iLEcZeLkprl2U7cEe+CKd3LK58tKxf/uFpdn1HOVR0JJbmzeuNVB1c3xnqlhkrYeaqNi7qse0Vujd+m8zIlRmVfzfJH6Wq4lnv6aFSNdBVb/5LjGdlGNCaQG60TrIwacHDDz4IGy05w2G5BAqGL1Ss9hQIbxAxx67h+IqbYmvtFuMm9q/v+Qqs/gLq/Q0gTzCMUbxeARvfvkdNMjdJNMhg7+hv7Rk/vSuzNmoWtjUbcNO/obGlOCiluZnjoL9UHrIhX3yd/b3OFL4SUJUCMZYc5tarlqP2vZDNBjqVGs95EL1Hf+OxGxRv360Sg1MPReZ7eMBajHacGfP5KzjZZnJvIXsRu7XDt0PO1n7GdWXxvZCGAY5crQxnM3x51/e3GxrTba4TV7W7oJpI0kkI5kqHQ5KwVf0H3pF42xEv6WA8AURtjGU3rcNK3w/Nd4YVCzBUsM7/ze+PyIcaoSAnCjlZxFcFH2E5kutmaaZkQ0228IcdrZy1+X5JudgK9B/ZKGCDcQZb9TvnQ70236xmYsl6OXnTMfx3sz0CeT8Md1eluqP0YcSFXqZmqHv4LLX+jy2Sumf2PRh6KXe4cXriyXezTFrKTw8BLIl9LmasCvU49qWWp1HcOgqnUdnQjFp2i6smkAt0HtZ1KB63gzl6pcFgFK/DuxYL/iRC1tKKe+Ie4v+uHgJ/Vf6Y0x1KKILE53B3NBOk2Zzww54V4SF3eP/gZGNzURl7ge8CmjJHdfCKxFlPxCtMW/ueM5CfMoZoKM64IMzrcKMLhCLWsGS7rAzIlof9gn1AJRvdhQz3CExmbtNo2/w2QeIbwbew6MWlqDdgBloS5HeSxI+CvAFIAkaLIdXjvnUsRaCpCb8VaKS3jZPY4PyVonQ1WnmvcLKlbnpOv6khwarG9FfVuW5f3C7F0zBbPChQ7+5rziRhlOv0Ngus0gbfzNWAzz07x/U5v8nqNebJP2b8EYGsBK18UwlUBwx8QZVCytVcAKN/GhiPFU965OAluZhOezBiJ1lgaAZmIsPa9SryjXPMUvoYd78JFDl95oAAAAAA" alt="" id="flogo"><div><b>Aquatic Bioactive and Bioproduct Research Group</b><p style="margin:6px 0 0">Fakultas Ilmu Kelautan dan Perikanan<br>Universitas Hasanuddin</p></div></div>
+  <div class="fg fg3">
+   <div class="fb"><img src="data:image/webp;base64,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" alt="" id="flogo"><div><b>Aquatic Bioactive and Bioproduct Research Group</b><p style="margin:6px 0 0">Thematic Research Group<br>Fakultas Ilmu Kelautan dan Perikanan, Universitas Hasanuddin</p></div></div>
+   <div><h4>Jelajahi</h4><ul><li><a href="#tentang">Tentang TRG</a></li><li><a href="#proyek">Proyek riset</a></li><li><a href="#rekam">Rekam jejak</a></li><li><a href="#tim">Tim</a></li><li><a href="#mitra">Mitra</a></li><li><a href="#kabar">Kabar</a></li></ul></div>
    <div><h4>Kontak</h4><ul><li>Jl. Perintis Kemerdekaan Km. 10, Tamalanrea, Makassar 90245</li><li>Telepon <a class="num" href="tel:+62811412480">+62-811-412-480</a></li><li>Surel <a href="mailto:citra@unhas.ac.id">citra@unhas.ac.id</a></li><li><a href="https://www.unhas.ac.id" rel="noopener">www.unhas.ac.id</a></li></ul></div>
   </div>
-  <div class="fend"><span>© 2026 TRG Aquatic Bioactive and Bioproduct Research Group, Universitas Hasanuddin</span><span>Mitra: University of the Sunshine Coast, Queensland, Australia</span></div>
+  <div class="fend"><span>© 2026 TRG Aquatic Bioactive and Bioproduct Research Group, Universitas Hasanuddin</span><span>Ditetapkan dengan SK Rektor No. 03670/UN4.1/KEP/2026</span></div>
  </div>
 </footer>
 <button class="totop" id="totop" aria-label="Kembali ke atas"><svg class="ico"><use href="#i-up"/></svg></button>
 
+<script src="data.js"></script>
 <script>
 {
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
@@ -818,14 +1031,11 @@ function drawPano(){
  xs.forEach(x=>{s+=`<circle cx="${f(x)}" cy="${f(rope)}" r="3" fill="#E9C88A" stroke="#3D0610" stroke-width="1"/>`});
  const fl=[xs[0]-sp/2,...xs.map(x=>x+sp/2)];
  fl.forEach(x=>{if(x<8||x>W-8)return;s+=`<rect x="${f(x-9)}" y="${f(rope-8)}" width="18" height="10" rx="5" fill="#F5ECE4" stroke="#2A0208" stroke-opacity=".35"/><rect x="${f(x-6)}" y="${f(rope-6.5)}" width="7" height="2.4" rx="1.2" fill="#fff" opacity=".9"/>`});
- /* candidate expression curves */
- const A=axis-12-bandTop,t2x=t=>xs[0]+t*sp;
- [2,3,4].forEach((pk,j)=>{let d='';for(let k=0;k<=60;k++){const t=k/60*5,y=axis-12-A*Math.exp(-((t-pk)**2)/(2*1.05**2));d+=(k?'L':'M')+f(t2x(t))+' '+f(y)}
-  s+=`<path d="${d}" fill="none" stroke="url(#cv)" stroke-width="${narrow?1.6:2}" stroke-dasharray="5 6" opacity="${[.55,.8,.55][j]}"/>`});
- const qx=t2x(3),qy=bandTop-4,qr=narrow?10:12;
- s+=`<circle cx="${f(qx)}" cy="${f(qy)}" r="${qr}" fill="#3D0610" stroke="#FFD45C" stroke-width="1.6"/><text x="${f(qx)}" y="${f(qy+ (narrow?4.5:5.2))}" text-anchor="middle" font-size="${narrow?13:15}" font-weight="800" fill="#FFD45C" font-family="Plus Jakarta Sans,system-ui,sans-serif">?</text>`;
- s+=`<path d="M${f(xs[0]-16)} ${f(axis)}H${f(xs[5]+16)}" stroke="#FFDCCF" stroke-opacity=".35" stroke-width="1.2"/>`;
- xs.forEach((x,i)=>{s+=`<circle cx="${f(x)}" cy="${f(axis)}" r="5" fill="#FFD45C" stroke="#3D0610" stroke-width="2"/><text x="${f(x)}" y="${f(axis+19)}" text-anchor="middle" font-size="${narrow?11.5:12.5}" font-weight="700" fill="#FFEDE6" font-family="Plus Jakarta Sans,system-ui,sans-serif">T${i+1}</text>`});
+ /* bioactive molecules */
+ const MR=rng(11),nm=narrow?6:11,hx=(cx,cy,r)=>{let p='';for(let i=0;i<6;i++){const a=Math.PI/3*i+Math.PI/6;p+=(i?'L':'M')+f(cx+r*Math.cos(a))+' '+f(cy+r*Math.sin(a))}return p+'Z'};
+ for(let k=0;k<nm;k++){const cx=m*.5+(k+MR()*.8)/nm*(W-m),cy=bandTop+10+MR()*(H-bandTop-26),r=(narrow?6:8)+MR()*5,n=1+Math.floor(MR()*3),ang=(MR()-.5)*1.2;let g2='';
+  for(let j=0;j<n;j++){const ox=cx+Math.cos(ang)*j*r*1.74,oy=cy+Math.sin(ang)*j*r*1.74;g2+=`<path d="${hx(ox,oy,r)}" fill="rgba(255,212,92,.07)" stroke="#FFD45C" stroke-opacity="${f(.45+MR()*.4)}" stroke-width="1.4"/>`;if(MR()<.6)g2+=`<circle cx="${f(ox+r*.87)}" cy="${f(oy-r*.5)}" r="2.3" fill="#FFD45C"/>`}
+  s+=`<g class="mol" style="animation-delay:${(-MR()*7).toFixed(2)}s">${g2}</g>`}
  psvg.innerHTML=s;
  psvg.classList.toggle('anim',performance.now()-T0<1200);
 }
@@ -962,60 +1172,128 @@ $('#sbar').innerHTML=BUD.map(g=>`<i style="width:${g.sum/TOT*100}%;background:${
 $('#leg').innerHTML=BUD.map(g=>`<li><i style="background:${g.c}"></i><span>${g.k}</span><span class="num">${rp(g.sum)}</span><span class="p num">${pct(g.sum)}</span></li>`).join('');
 
 
-/* ---------- team ---------- */
-const TEAM=[
- {n:'Asmi Citra Malina, S.Pi., M.Agr., Ph.D.',i:'AC',p:'img/asmi-citra-malina.jpg',g:'u',r:'Ketua peneliti',f:'Biologi molekuler dan bioteknologi kelautan',u:'Prodi Budidaya Perairan, FIKP Unhas · Lektor Kepala',h:15,t:['Manajemen dan koordinasi','Analisis bioinformatika lanjutan','Validasi','Hilirisasi, publikasi, dan pelaporan'],
-  edu:['S1 Ilmu Perikanan, Universitas Hasanuddin (1996)','S2 Biologi dan Bioteknologi Umum, Miyazaki University, Jepang (2002)','S3 Budidaya Perairan, Kagoshima University, Jepang (2005)'],
-  hi:['Produksi biosugar dari <i class="sp">Kappaphycus alvarezii</i> melalui hidrolisis asam (2021) dan dengan fungi <i class="sp">Trichoderma harzianum</i> (2020)','Identifikasi potensi bakteri simbion pendegradasi karaginan pada alga merah <i class="sp">K. alvarezii</i> (2021)','Komponen alga hijau <i class="sp">Caulerpa racemosa</i> sebagai kandidat antivirus SARS-CoV-2 (2023)','Anggota kajian kemitraan Indonesia–Australia untuk peluang pertumbuhan industri rumput laut Indonesia (2023)','Tiga hak cipta nasional 2023, termasuk Masker Rumput Laut dan kajian senyawa bioaktif rumput laut terhadap protein VP26 virus WSSV']},
- {n:'Prof. Dr. Ir. Jamaluddin Jompa, M.Sc.',i:'JJ',g:'u',r:'Anggota peneliti',f:'Ekologi laut dan biologi kelautan',u:'FIKP Unhas · Guru Besar',h:10,t:['Identifikasi taksonomi','Karakterisasi ekologis','Justifikasi ilmiah','Supervisi senior'],
-  edu:['S1 Budidaya Laut, Universitas Hasanuddin','S2 Marine Ecology and Management, McMaster University (1996)','S3 Marine Biology, James Cook University (2003)'],
-  hi:['30 artikel jurnal dalam lima tahun terakhir, antara lain di PNAS, BioScience, Scientific Reports, Restoration Ecology, dan Biodiversity and Conservation','Sarwono Memorial Lecture, BRIN (2023)','Encouragement award, Hitachi Global Foundation Asia Innovation Award (2021)','Pew Fellowship Award (2019) dan Outstanding Alumni JCU Chancellor Award (2018)','Riset 4D Reef Consortium (Marie Skłodowska-Curie) dan konektivitas genetik terumbu karang Coral Triangle dengan e-DNA']},
- {n:'Dr. Irmawati, S.Pi., M.Si.',i:'IR',g:'u',r:'Anggota peneliti',f:'Genetika ikan dan bioteknologi',u:'FIKP Unhas · Lektor Kepala · Kapuslitbang Bioteknologi LPPM Unhas',h:10,t:['Pengolahan data transkriptomik','Analisis DGE temporal','Komputasi bioinformatika','Identifikasi gen kunci'],
-  edu:['S1 Biologi Perikanan, Institut Pertanian Bogor (1994)','S2 Genetika Ikan, Institut Pertanian Bogor (2003)','S3 Genetika Ikan, Institut Pertanian Bogor (2013)'],
-  hi:['Silver Winner Anugerah DIKTISAINTEK 2024, Prioritas Nasional Bidang Ekonomi Biru','Pelatihan RNA-Seq dan Microarray untuk analisis big data, INBIO (2025)','Presentasi RAPD primer screening dan analisis filogenetik strain karagenofit yang dibudidayakan di Sulawesi Selatan (2024)','Ketua riset karakteristik molekuler spesies Eucheumatoid di Teluk Bone dan Luwu Utara (2022–2023)','22 artikel dalam lima tahun terakhir dan 14 hak cipta; h-index Scopus 5']},
- {n:'Prof. Dr. apt. Gemini Alam, M.Si.',i:'GA',g:'u',r:'Anggota peneliti',f:'Farmasi bahan alam',u:'Fakultas Farmasi Unhas',h:10,t:['Ekstraksi bahan','Standardisasi mutu','Pengujian fisik','Integrasi data'],
-  edu:['S1 Farmasi, Universitas Hasanuddin (1989)','S2 Farmasi, Universitas Gadjah Mada (1996)','S3 Farmasi, Universitas Gadjah Mada (2005)'],
-  hi:['Optimasi ekstraksi karaginan dari <i class="sp">Kappaphycus alvarezii</i> dengan microwave assisted extraction (2023)','Paten granted komposisi obat mukolitik dari ekstrak tanaman (2018)','Indonesian Top 5.000 Scientist, AD Scientific Index (2022)','100 Apoteker Terbaik Indonesia, Ikatan Apoteker Indonesia (2021)','Terlibat dalam penyusunan Farmakope Herbal Indonesia, Kementerian Kesehatan RI (2013)']},
- {n:'Jamaluddin Fitrah Alam, S.Pi., M.Si., Ph.D.',i:'JF',g:'u',r:'Anggota peneliti',f:'Ekologi perairan dan pemodelan',u:'FIKP Unhas · Lektor',h:10,t:['Manajemen lapangan','Monitoring pertumbuhan','Sampling temporal','Logistik sampel'],
-  edu:['S1 Manajemen Sumber Daya Perairan, Universitas Hasanuddin (2012)','S2 Ilmu Perikanan, Universitas Hasanuddin dan Ehime University (2015)','S3 Environmental Dynamics and Management, Hiroshima University (2020)'],
-  hi:['Pemodelan dinamika nutrien di area budidaya rumput laut (2025)','Dampak program bantuan bibit rumput laut terhadap produktivitas dan kesejahteraan petani di Takalar (2023)','Potensi serapan karbon budidaya rumput laut di Kabupaten Takalar (International Journal of Agriculture and Biology, 2024)','Pupuk organik lepas lambat untuk <i class="sp">Kappaphycus alvarezii</i> di perairan rendah nutrien (2025)','Rantai nilai industri rumput laut Indonesia (2023)']},
- {n:'Dr. Alpiani, S.Pi., M.Si.',i:'AL',g:'u',r:'Anggota peneliti',f:'Sosial ekonomi perikanan; kajian komunitas dan dampak',u:'FIKP Unhas',h:10,t:['Pendekatan komunitas','Mitigasi risiko sosial','Formulasi komersialisasi','Analisis dampak'],edu:[],hi:[]},
- {n:'Andi Haerul, S.Kel., M.Si.',i:'AH',g:'u',r:'Anggota peneliti',f:'Ilmu kelautan dan genetika',u:'Prodi Manajemen Sumberdaya Perairan, FIKP Unhas',h:10,t:['Isolasi RNA total','Optimasi ekstraksi','Kontrol kualitas genomik','Standardisasi sampel'],
-  edu:['S1 Ilmu Kelautan, Universitas Hasanuddin (2011)','S2 Ilmu Kelautan, Institut Pertanian Bogor (2014)'],
-  hi:['Data transkriptom gonad tilapia tumbuh cepat dan lambat (Data in Brief, 2026)','Studi genetik dan genomik induk unggul tilapia, Riset Kolaborasi Indonesia (2025)','Buku Iktiologi dan Bioindustri Kelautan (2025)','Pengampu Genetika Populasi serta Ilmu Tumbuhan Air dan Makro Alga']},
- {n:'dr. Andi Bunga Aqilah Juniyazaki',i:'AB',p:'img/bunga-aqilah-juniyazaki.jpg',g:'u',r:'Anggota peneliti',f:'Kedokteran dan aplikasi biomedis karaginan',u:'Dokter umum · Alumni Fakultas Kedokteran Unhas',h:10,t:['Telaah keamanan dan relevansi kesehatan karaginan untuk produk pangan dan farmasi','Kajian literatur klinis pemanfaatan karaginan sebagai hidrogel, pembalut luka, dan bahan penghantaran obat','Penyusunan prosedur keselamatan dan kesehatan kerja (K3) untuk sampling lapangan dan kerja laboratorium, termasuk penanganan nitrogen cair dan bahan kimia','Masukan arah hilirisasi biomedis kandidat biomarker dan kontribusi pada pembahasan artikel'],
-  edu:['Pendidikan Dokter Umum, Fakultas Kedokteran Universitas Hasanuddin (2018–2022)','Profesi Dokter, Fakultas Kedokteran Universitas Hasanuddin (2022–2024)'],
-  hi:['Skripsi: evaluasi potensi ekstrak alga hijau <i class="sp">Caulerpa racemosa</i> sebagai kandidat antivirus SARS-CoV-2','Sertifikat Hiperkes, Kemnaker RI (2025), dan sertifikat ACLS, PERKI (2025–2028)','Surat Tanda Registrasi, Konsil Kedokteran Indonesia (2025)','Dokter internship di RSUD dr. HLM Baharuddin, M.Kes, Raha: pelayanan IGD dan rawat inap (2025)','Dokter internship di Puskesmas Batalaiworu, Raha: pelayanan primer serta program KIA, imunisasi, TB, HIV, dan gizi (2024–2025)']},
- {n:'Prof. Dr. Andi Dirpan, S.TP., M.Si.',i:'AD',g:'u',r:'Anggota TRG',f:'Teknologi pascapanen',u:'Fakultas Teknologi Pertanian Unhas',h:null,t:[],edu:[],hi:[]},
- {n:'Dr. Sulfahri, S.Si., M.Si.',i:'SU',g:'u',r:'Anggota TRG',f:'Biologi dan bioteknologi umum',u:'FMIPA Unhas',h:null,t:[],edu:[],hi:[]},
- {n:'Andi Muhammad Anshar, AN, S.Si., M.Si.',i:'AM',g:'u',r:'Anggota TRG',f:'Kimia fisika',u:'FMIPA Unhas',h:null,t:[],edu:[],hi:[]},
- {n:'Dr. Ir. Zulkharnaim, S.Pt., M.Si., IPM.',i:'ZU',g:'u',r:'Anggota TRG',f:'Ilmu produksi ternak',u:'Fakultas Peternakan Unhas',h:null,t:[],edu:[],hi:[]},
- {n:'Ulfi Karim',i:'UK',g:'m',r:'Mahasiswa S2',f:'Ilmu Perikanan',u:'Program Magister Ilmu Perikanan, FIKP Unhas',h:null,t:[],edu:[],hi:[]},
- {n:'Surya Hidayat',i:'SH',g:'m',r:'Mahasiswa S2',f:'Ilmu Perikanan',u:'Program Magister Ilmu Perikanan, FIKP Unhas',h:null,t:[],edu:[],hi:[]},
- {n:'Dr. St. Zaenab, S.Pi., M.Si.',i:'SZ',g:'n',r:'Mitra nasional',f:'Mitra kolaborasi TRG',u:'Universitas Cokroaminoto Makassar',h:null,t:[],edu:[],hi:[]},
- {n:'Prof. Dr. Arham Rusli, S.Pi., M.Si.',i:'AR',g:'n',r:'Mitra nasional',f:'Mitra kolaborasi TRG',u:'Politeknik Pertanian Negeri Pangkajene Kepulauan',h:null,t:[],edu:[],hi:[]},
- {n:'Prof. Nicholas Paul',i:'NP',g:'p',r:'Mitra internasional',f:'Perencanaan lapangan dan desain eksperimen',u:'University of the Sunshine Coast, Queensland, Australia',h:10,t:['Memimpin sesi perencanaan kerja lapangan dan desain eksperimen','Workshop daring ekstraksi dan pemrosesan RNA','Workshop daring transkriptomik'],edu:[],hi:[]},
- {n:'Dr. Andrew Eamens',i:'AE',g:'p',r:'Mitra internasional',f:'Transkriptomik',u:'University of the Sunshine Coast, Queensland, Australia',h:10,t:['Memimpin workshop daring transkriptomik','Workshop daring ekstraksi dan pemrosesan RNA','Uji lapangan dan desain eksperimen'],edu:[],hi:[]},
- {n:'Prof. Scott Cummins',i:'SC',g:'p',r:'Mitra internasional',f:'Ekstraksi dan pemrosesan RNA',u:'University of the Sunshine Coast, Queensland, Australia',h:10,t:['Memimpin workshop daring ekstraksi dan pemrosesan RNA','Workshop daring transkriptomik','Uji lapangan dan desain eksperimen'],edu:[],hi:[]}];
+/* ---------- TRG data (data.js) ---------- */
+const D=Object.assign({fokus:[],proyek:[],anggota:[],rekam:[],mitra:[],kabar:[]},window.TRG||{});
+const TEAM=D.anggota,BYID=Object.fromEntries(TEAM.map(m=>[m.id,m])),FOK=Object.fromEntries(D.fokus.map(x=>[x.id,x]));
 const AVC={u:'',p:' usc',m:' mhs',n:' nas'};
-const FIL=[['all','Semua'],['u','Peneliti Unhas'],['m','Mahasiswa'],['n','Mitra nasional'],['p','Mitra USC']];
-$('#tfil').innerHTML=FIL.map((x,i)=>`<button aria-pressed="${!i}" data-g="${x[0]}">${x[1]} <span class="muted">${x[0]==='all'?TEAM.length:TEAM.filter(t=>t.g===x[0]).length}</span></button>`).join('');
-function renderTeam(gr){const L=TEAM.map((t,i)=>({...t,ix:i})).filter(t=>gr==='all'||t.g===gr);
- $('#team').innerHTML=L.map(t=>`<article class="card mem${t.ix===0?' lead-c':''}"><div class="top2"><div class="av${AVC[t.g]}${t.p?' ph':''}">${t.p?`<img src="${t.p}" alt="Foto ${esc(t.n)}" loading="lazy">`:t.i}</div><div><div class="role">${t.r}</div><h3>${esc(t.n)}</h3></div></div><p class="fld">${t.f}<br><span class="small">${t.u}</span></p>${t.h?`<div class="hb"><span><i style="width:${t.h/15*100}%"></i></span><span class="num">${t.h} jam/minggu</span></div>`:`<p class="hb hn">Alokasi waktu belum dirinci</p>`}<button class="more" data-ix="${t.ix}">Lihat profil <svg class="ico" style="width:18px;height:18px"><use href="#i-arr"/></svg></button></article>`).join('');
- const hrs=L.reduce((a,t)=>a+(t.h||0),0);$('#hrs').textContent=hrs+' jam';}
+const avHTML=m=>`<span class="av${AVC[m.grup]||''}${m.foto?' ph':''}" title="${esc(m.nama)}">${m.foto?`<img src="${esc(m.foto)}" alt="">`:esc(m.inisial)}</span>`;
+const plain=s=>String(s).replace(/<[^>]+>/g,'');
+const arrow='<svg class="ico"><use href="#i-arr"/></svg>';
+
+/* stats */
+const fakU=new Set(TEAM.filter(m=>m.fakultas).map(m=>m.fakultas));
+const STATS=[[TEAM.length,'anggota TRG','dosen, mahasiswa, dan mitra'],[fakU.size,'fakultas Unhas','dalam satu kelompok riset'],[D.mitra.length,'institusi mitra','nasional dan internasional'],[D.fokus.length,'fokus riset','dari gen sampai pasar'],[D.rekam.length,'rekam jejak','relevan dari anggota']];
+$('#stats').innerHTML=STATS.map(s=>`<div class="stat"><b>${s[0]}</b><span>${s[1]}</span><small>${s[2]}</small></div>`).join('');
+
+/* ---------- rekam jejak ---------- */
+const rk={f:'all',t:'Semua',q:'',p:null,all:false};
+const RKT=['Semua',...new Set(D.rekam.map(r=>r.jenis))];
+$('#rkF').innerHTML=[['all','Semua fokus'],...D.fokus.map(x=>[x.id,x.judul])].map(x=>`<button aria-pressed="false" data-f="${x[0]}">${x[1]}</button>`).join('');
+$('#rkT').innerHTML=RKT.map(t=>`<button aria-pressed="false" data-t="${t}">${t} <span class="muted">${t==='Semua'?D.rekam.length:D.rekam.filter(r=>r.jenis===t).length}</span></button>`).join('');
+const RKS=D.rekam.map((r,i)=>({...r,ix:i,txt:(plain(r.judul)+' '+r.tempat+' '+r.oleh.map(id=>BYID[id]?BYID[id].nama:'').join(' ')+' '+r.th).toLowerCase()})).sort((a,b)=>b.th-a.th||a.ix-b.ix);
+function renderRk(){
+ $$('#rkF button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===rk.f));
+ $$('#rkT button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===rk.t));
+ const q=rk.q.trim().toLowerCase();
+ const L=RKS.filter(r=>(rk.f==='all'||r.fokus.includes(rk.f))&&(rk.t==='Semua'||r.jenis===rk.t)&&(!rk.p||r.oleh.includes(rk.p))&&(!q||r.txt.includes(q)));
+ const show=rk.all?L:L.slice(0,8);
+ $('#rk').innerHTML=show.length?show.map(r=>`<li><span class="y">${r.th}</span><div><span class="ty ${esc(r.jenis)}">${esc(r.jenis)}</span><span class="fk">${r.fokus.map(f=>FOK[f]?FOK[f].judul:'').join(' · ')}</span><h4>${r.judul}</h4><p><b>${r.oleh.map(id=>BYID[id]?esc(BYID[id].nama):esc(id)).join(', ')}</b> · ${esc(r.tempat)}</p></div></li>`).join(''):`<li><span></span><div class="empty" style="border:0;padding:4px 0">Belum ada rekam jejak yang cocok. Coba hapus salah satu saringan.</div></li>`;
+ $('#rkn').textContent=`Menampilkan ${show.length} dari ${L.length} catatan${L.length!==D.rekam.length?` (total ${D.rekam.length})`:''}`;
+ const m=$('#rkm');m.hidden=L.length<=8;m.textContent=rk.all?'Tampilkan lebih sedikit':`Tampilkan semua ${L.length} catatan`;
+ $('#rkpw').innerHTML=rk.p&&BYID[rk.p]?`<button class="rkp" id="rkpx">Anggota: ${esc(BYID[rk.p].nama)} <svg class="ico"><use href="#i-x"/></svg><span class="sr" style="position:absolute;left:-9999px">hapus saringan anggota</span></button>`:'';
+}
+$('#rkF').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;rk.f=b.dataset.f;rk.all=false;renderRk()});
+$('#rkT').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;rk.t=b.dataset.t;rk.all=false;renderRk()});
+$('#rkq').addEventListener('input',e=>{rk.q=e.target.value;renderRk()});
+$('#rkm').addEventListener('click',()=>{rk.all=!rk.all;renderRk()});
+$('#rkpw').addEventListener('click',e=>{if(e.target.closest('#rkpx')){rk.p=null;renderRk()}});
+renderRk();
+const goRekam=()=>$('#rekam').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+
+/* ---------- fokus riset ---------- */
+$('#pils').innerHTML=D.fokus.map(p=>{const n=D.rekam.filter(r=>r.fokus.includes(p.id)).length,ms=p.anggota.map(i=>BYID[i]).filter(Boolean);
+ return `<article class="card pil"><span class="badge"><svg class="ico"><use href="#${esc(p.ikon)}"/></svg></span><h3>${p.judul}</h3><p class="muted small">${p.ringkas}</p><ul class="kw">${p.kata.map(k=>`<li>${k}</li>`).join('')}</ul><div class="pf"><div class="avs" role="img" aria-label="Anggota terkait: ${esc(ms.map(m=>m.nama).join(', '))}">${ms.map(avHTML).join('')}</div><button class="go" data-f="${esc(p.id)}">${n} karya ${arrow}</button></div></article>`}).join('');
+$('#pils').addEventListener('click',e=>{const b=e.target.closest('.go');if(!b)return;rk.f=b.dataset.f;rk.t='Semua';rk.p=null;rk.q='';$('#rkq').value='';rk.all=false;renderRk();goRekam()});
+
+/* ---------- proyek ---------- */
+const STC={Berjalan:'run',Selesai:'done',Direncanakan:'plan'};
+const pf={s:'Semua'};
+const PSTAT=['Semua',...['Berjalan','Selesai','Direncanakan'].filter(s=>D.proyek.some(p=>p.status===s))];
+$('#pfil').innerHTML=PSTAT.map(s=>`<button aria-pressed="${s===pf.s}" data-s="${s}">${s} <span class="muted">${s==='Semua'?D.proyek.length:D.proyek.filter(p=>p.status===s).length}</span></button>`).join('');
+function renderPj(){
+ $$('#pfil button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===pf.s));
+ const L=D.proyek.filter(p=>pf.s==='Semua'||p.status===pf.s);
+ $('#pj').innerHTML=L.map(p=>{const lead=BYID[p.ketua];
+  const dl=`<dl class="pdl"><dt>Periode</dt><dd>${esc(p.periode||p.tahun)}</dd>${p.skema?`<dt>Skema</dt><dd>${esc(p.skema)}</dd>`:''}${lead?`<dt>Ketua</dt><dd>${esc(lead.nama)}</dd>`:''}${p.lokasi?`<dt>Lokasi</dt><dd>${esc(p.lokasi)}</dd>`:''}${p.dana?`<dt>Dana</dt><dd class="num">${esc(p.dana)}</dd>`:''}</dl>`;
+  const kw=`<ul class="kw">${p.fokus.map(f=>FOK[f]?`<li>${FOK[f].judul}</li>`:'').join('')}</ul>`;
+  const head=`<div class="ptop"><span class="st ${STC[p.status]||'plan'}">${esc(p.status)}</span><span class="yr">${esc(p.tahun)}</span></div><h3>${p.judul}</h3><p class="muted small">${p.ringkas}</p>`;
+  return p.detail?`<article class="card pcard feat">${head}${kw}<div class="side">${dl}<a class="btn gold" href="${esc(p.detail)}">Buka detail proyek ${arrow}</a></div></article>`
+   :`<article class="card pcard">${head}${dl}${kw}<button class="more" data-p="${esc(p.id)}">Lihat rencana ${arrow}</button></article>`}).join('')||'<div class="empty">Belum ada proyek dengan status ini.</div>';
+}
+$('#pfil').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;pf.s=b.dataset.s;renderPj()});
+renderPj();
+const pdlg=$('#pdlg');
+$('#pj').addEventListener('click',e=>{const b=e.target.closest('.more');if(!b)return;const p=D.proyek.find(x=>x.id===b.dataset.p);if(!p)return;
+ $('#pdName').innerHTML=p.judul;$('#pdMeta').textContent=`${p.status} · ${p.periode||p.tahun}`;
+ $('#pdBody').innerHTML=`<h4>Ringkasan</h4><p style="margin:0">${p.ringkas}</p>${p.luaran&&p.luaran.length?`<h4>Hasil yang diharapkan</h4><ul>${p.luaran.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}<h4>Fokus riset</h4><ul class="chips">${p.fokus.map(f=>FOK[f]?`<li class="chip">${FOK[f].judul}</li>`:'').join('')}</ul><p class="note">Rincian tim, jadwal, dan anggaran ditambahkan saat proyek ini dimulai.</p>`;
+ try{pdlg.showModal()}catch(err){pdlg.setAttribute('open','')}});
+$('#pdX').addEventListener('click',()=>pdlg.close());
+pdlg.addEventListener('click',e=>{if(e.target===pdlg)pdlg.close()});
+
+/* project 2026 team strip and tabs */
+{const T26=TEAM.filter(m=>m.proyek&&m.proyek.p2026),h=T26.reduce((a,m)=>a+(m.proyek.p2026.jam||0),0);
+ $('#ptim').innerHTML=`<div class="avs" role="img" aria-label="Tim proyek: ${esc(T26.map(m=>m.nama).join(', '))}">${T26.map(avHTML).join('')}</div><span><b style="color:var(--ink)">${T26.length} orang</b> di tim proyek · <span class="num">${h} jam</span> per minggu</span>`}
+const PTB=$$('#ptabs button');
+function setPT(id,focus){PTB.forEach(b=>{const on=b.dataset.p===id;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;$('#'+b.dataset.p).hidden=!on;if(on&&focus){b.focus();b.scrollIntoView({block:'nearest',inline:'nearest'})}})}
+$('#ptabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setPT(b.dataset.p)});
+$('#ptabs').addEventListener('keydown',e=>{const cur=PTB.findIndex(b=>b.getAttribute('aria-selected')==='true');let n=null;
+ if(e.key==='ArrowRight')n=(cur+1)%PTB.length;if(e.key==='ArrowLeft')n=(cur-1+PTB.length)%PTB.length;if(e.key==='Home')n=0;if(e.key==='End')n=PTB.length-1;
+ if(n!==null){e.preventDefault();setPT(PTB[n].dataset.p,true)}});
+/* a link to an anchor inside a hidden panel opens that panel first */
+const SUB2P={};$$('.ppanel').forEach(p=>$$('#'+p.id+' .psub').forEach(s=>SUB2P[s.id]=p.id));
+function openAnchor(id){if(SUB2P[id]){setPT(SUB2P[id]);const el=document.getElementById(id);if(el)el.scrollIntoView()}}
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const id=a.getAttribute('href').slice(1);if(SUB2P[id]){e.preventDefault();openAnchor(id)}});
+if(location.hash)openAnchor(location.hash.slice(1));
+addEventListener('hashchange',()=>openAnchor(location.hash.slice(1)));
+/* content above was rendered by script, so re-apply a direct section link once layout settles */
+if(location.hash&&!SUB2P[location.hash.slice(1)]){const el=document.getElementById(location.hash.slice(1));if(el)requestAnimationFrame(()=>el.scrollIntoView())}
+
+/* ---------- team ---------- */
+const FIL=[['all','Semua'],['u','Peneliti Unhas'],['m','Mahasiswa'],['n','Mitra nasional'],['p','Mitra internasional']].filter(x=>x[0]==='all'||TEAM.some(t=>t.grup===x[0]));
+$('#tfil').innerHTML=FIL.map((x,i)=>`<button aria-pressed="${!i}" data-g="${x[0]}">${x[1]} <span class="muted">${x[0]==='all'?TEAM.length:TEAM.filter(t=>t.grup===x[0]).length}</span></button>`).join('');
+const nRk=id=>D.rekam.filter(r=>r.oleh.includes(id)).length;
+function renderTeam(gr){const L=TEAM.map((t,i)=>({...t,ix:i})).filter(t=>gr==='all'||t.grup===gr);
+ $('#team').innerHTML=L.map(m=>{const n=nRk(m.id);return `<article class="card mem${m.ix===0?' lead-c':''}"><div class="top2">${avHTML(m)}<div><div class="role">${esc(m.peran)}</div><h3>${esc(m.nama)}</h3></div></div><p class="fld">${m.bidang}<br><span class="small">${m.unit}</span></p><div class="mtags">${m.proyek&&m.proyek.p2026?'<span class="pbadge">Tim proyek 2026</span>':''}${n?`<span class="rkc">${n} rekam jejak</span>`:''}</div><button class="more" data-id="${esc(m.id)}">Lihat profil ${arrow}</button></article>`}).join('')}
 $('#tfil').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$$('#tfil button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderTeam(b.dataset.g)});
 renderTeam('all');
 const dlg=$('#dlg');
-$('#team').addEventListener('click',e=>{const b=e.target.closest('.more');if(!b)return;const t=TEAM[+b.dataset.ix];
- const av=$('#dlgAv');av.className='av'+AVC[t.g]+(t.p?' ph':'');if(t.p)av.innerHTML=`<img src="${t.p}" alt="">`;else av.textContent=t.i;$('#dlgName').textContent=t.n;$('#dlgRole').textContent=`${t.r} · ${t.u}`;
- let h=t.t.length?`<h4>Peran dalam penelitian</h4><ul>${t.t.map(x=>`<li>${x}</li>`).join('')}</ul><p class="muted small" style="margin:10px 0 0">Alokasi waktu ${t.h} jam per minggu. Bidang: ${t.f}.</p>`:`<h4>Keanggotaan</h4><p style="margin:0">Terdaftar di Aquatic Bioactive and Bioproduct Research Group sebagai ${t.r.toLowerCase().replace('trg','TRG')}. Bidang: ${t.f}. Peran dan alokasi waktu dalam penelitian ini belum dirinci.</p>`;
- if(t.edu.length)h+=`<h4>Pendidikan</h4><ul>${t.edu.map(x=>`<li>${x}</li>`).join('')}</ul>`;
- if(t.hi.length)h+=`<h4>Rekam jejak terpilih</h4><ul>${t.hi.map(x=>`<li>${x}</li>`).join('')}</ul>`;
- else if(t.g!=='m')h+=`<p class="note">Profil lengkap akan ditambahkan.</p>`;
+$('#team').addEventListener('click',e=>{const b=e.target.closest('.more');if(!b)return;const m=BYID[b.dataset.id];if(!m)return;
+ const av=$('#dlgAv');av.className='av'+(AVC[m.grup]||'')+(m.foto?' ph':'');if(m.foto)av.innerHTML=`<img src="${esc(m.foto)}" alt="">`;else av.textContent=m.inisial;
+ $('#dlgName').textContent=m.nama;$('#dlgRole').textContent=`${m.peran} · ${plain(m.unit)}`;
+ const p26=m.proyek&&m.proyek.p2026;let h='';
+ h+=p26?`<h4>Peran pada proyek TRG 2026</h4><ul>${p26.tugas.map(x=>`<li>${x}</li>`).join('')}</ul><p class="muted small" style="margin:10px 0 0">Alokasi waktu ${p26.jam} jam per minggu. Bidang: ${m.bidang}.</p>`
+  :`<h4>Keanggotaan</h4><p style="margin:0">Terdaftar di TRG sebagai ${esc(m.peran.toLowerCase())}. Bidang: ${m.bidang}. Peran pada proyek dicantumkan saat proyeknya berjalan.</p>`;
+ const fk=D.fokus.filter(f=>f.anggota.includes(m.id));
+ if(fk.length)h+=`<h4>Fokus riset terkait</h4><ul class="chips">${fk.map(f=>`<li class="chip">${f.judul}</li>`).join('')}</ul>`;
+ if(m.pendidikan&&m.pendidikan.length)h+=`<h4>Pendidikan</h4><ul>${m.pendidikan.map(x=>`<li>${x}</li>`).join('')}</ul>`;
+ if(m.sorotan&&m.sorotan.length)h+=`<h4>Rekam jejak terpilih</h4><ul>${m.sorotan.map(x=>`<li>${x}</li>`).join('')}</ul>`;
+ else if(m.grup!=='m')h+=`<p class="note">Profil lengkap akan ditambahkan.</p>`;
+ const n=nRk(m.id);if(n)h+=`<button class="rkgo" data-id="${esc(m.id)}">Lihat ${n} catatan di rekam jejak ${arrow}</button>`;
  $('#dlgBody').innerHTML=h;
  try{dlg.showModal()}catch(err){dlg.setAttribute('open','')}});
+$('#dlgBody').addEventListener('click',e=>{const b=e.target.closest('.rkgo');if(!b)return;rk.p=b.dataset.id;rk.f='all';rk.t='Semua';rk.q='';$('#rkq').value='';rk.all=true;renderRk();dlg.close();goRekam()});
 $('#dlgX').addEventListener('click',()=>dlg.close());
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+
+/* ---------- mitra ---------- */
+$('#mtr').innerHTML=D.mitra.map(x=>{const ms=x.anggota.map(i=>BYID[i]).filter(Boolean);
+ return `<article class="card prt"><span class="st ${x.jenis==='Internasional'?'run':'plan'}" style="align-self:flex-start">${esc(x.jenis)}</span><h3>${esc(x.nama)}</h3><p class="plc"><svg class="ico"><use href="#i-pin"/></svg>${esc(x.tempat)}</p><ul class="pp">${ms.map(m=>`<li>${avHTML(m)}<span><b>${esc(m.nama)}</b><small>${m.bidang}</small></span></li>`).join('')}</ul>${x.kegiatan&&x.kegiatan.length?`<ul class="kw">${x.kegiatan.map(k=>`<li>${k}</li>`).join('')}</ul>`:''}</article>`}).join('');
+
+/* ---------- kabar ---------- */
+const BLN=['Januari','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember'];
+const fdate=s=>{const[y,m,d]=String(s).split('-').map(Number);return d?`${d} ${BLN[m-1]} ${y}`:m?`${BLN[m-1]} ${y}`:String(y)};
+$('#kb').innerHTML=[...D.kabar].sort((a,b)=>String(b.tgl).localeCompare(String(a.tgl))).map(k=>`<li class="card"><time datetime="${esc(k.tgl)}">${fdate(k.tgl)}</time><span class="kl">${esc(k.label)}</span><h3>${k.judul}</h3><p>${k.isi}</p>${k.link?`<a href="${esc(k.link)}">Selengkapnya ${arrow}</a>`:''}</li>`).join('');
+
 
 /* collaboration arc */
 const asvg=$('#arcsvg');
@@ -1024,12 +1302,17 @@ function drawArc(){const W=asvg.clientWidth,H=asvg.clientHeight;if(!W||!H)return
  asvg.innerHTML=`<defs><linearGradient id="ag" x1="0" x2="1"><stop offset="0" stop-color="#C8202D"/><stop offset=".5" stop-color="#F2B705"/><stop offset="1" stop-color="#2FB59C"/></linearGradient></defs>
  <path d="M${f(ax)} ${f(y)}Q${f(W/2)} ${f(top-H*.35)} ${f(bx)} ${f(y)}" fill="none" stroke="url(#ag)" stroke-width="3" stroke-dasharray="7 7"/>
  <circle cx="${f(ax)}" cy="${f(y)}" r="9" fill="#C8202D" stroke="${cs}" stroke-opacity=".2" stroke-width="5"/><circle cx="${f(bx)}" cy="${f(y)}" r="9" fill="#2FB59C" stroke="${cs}" stroke-opacity=".2" stroke-width="5"/>
- <text x="${f(ax)}" y="${f(y+28)}" text-anchor="middle" font-size="13.5" font-weight="800" fill="currentColor">Makassar</text><text x="${f(ax)}" y="${f(y+45)}" text-anchor="middle" font-size="12" fill="currentColor" fill-opacity=".7">Indonesia</text>
+ <text x="${f(ax)}" y="${f(y+28)}" text-anchor="middle" font-size="13.5" font-weight="800" fill="currentColor">Makassar</text><text x="${f(ax)}" y="${f(y+45)}" text-anchor="middle" font-size="12" fill="currentColor" fill-opacity=".7">Sulawesi Selatan</text>
  <text x="${f(bx)}" y="${f(y+28)}" text-anchor="middle" font-size="13.5" font-weight="800" fill="currentColor">Sunshine Coast</text><text x="${f(bx)}" y="${f(y+45)}" text-anchor="middle" font-size="12" fill="currentColor" fill-opacity=".7">Queensland</text>`}
 const roArc=new ResizeObserver(drawArc);roArc.observe(asvg);
 
 /* ---------- glossary ---------- */
 const GL=[
+ ['Thematic Research Group (TRG)','Kelompok riset tematik yang ditetapkan Rektor Universitas Hasanuddin dalam program IMPACT untuk mengembangkan kerja sama penelitian, pendidikan, dan publikasi dengan mitra.'],
+ ['Senyawa bioaktif','Senyawa dari makhluk hidup yang menimbulkan efek biologis, misalnya antivirus, antibakteri, atau antioksidan. Alga, spons, dan mikroba simbionnya adalah sumber yang kaya.'],
+ ['Bioproduk','Produk bernilai tambah yang dibuat dari bahan hayati, misalnya karaginan, biosugar, pangan fungsional, kemasan, dan biomaterial.'],
+ ['Hilirisasi','Proses membawa hasil riset menjadi produk, layanan, atau teknologi yang dipakai industri dan masyarakat.'],
+ ['Skrining in silico','Penyaringan kandidat senyawa dengan simulasi komputer, misalnya molecular docking, sebelum diuji di laboratorium.'],
  ['Transkriptomik','Kajian terhadap seluruh transkrip RNA yang diekspresikan organisme pada kondisi tertentu. Dari sini terlihat gen mana yang aktif dan seberapa kuat.'],
  ['Time-series transcriptomics','Pengukuran transkriptom berulang pada beberapa titik waktu, sehingga perubahan ekspresi gen dapat diikuti sepanjang pertumbuhan.'],
  ['Snapshot analysis','Analisis pada satu waktu cuplik saja. Hanya menggambarkan kondisi sesaat, tanpa arah perubahan.'],
