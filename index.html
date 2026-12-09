@@ -274,6 +274,8 @@ tr.tot td{font-weight:800;border-bottom:0}
 .av{width:54px;height:54px;flex:none;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:17px;color:#fff;background:linear-gradient(135deg,#C8202D,#5E0914);box-shadow:0 0 0 3px var(--card),0 0 0 5px #F2B705}
 .av.usc{background:linear-gradient(135deg,#2FB59C,#0F6B5F);box-shadow:0 0 0 3px var(--card),0 0 0 5px #2FB59C}
 .av.mhs{background:linear-gradient(135deg,#F2B705,#E8742A);color:#3D0610;box-shadow:0 0 0 3px var(--card),0 0 0 5px #E8742A}
+.av.nas{background:linear-gradient(135deg,#E8742A,#A3111E);box-shadow:0 0 0 3px var(--card),0 0 0 5px #E8742A}
+.hb.hn{display:block;margin:0;font-size:13.5px;color:var(--ink2);padding-top:6px;border-top:1px dashed var(--line)}
 .mem h3{font-size:16.5px}
 .mem .role{font-size:13.5px;font-weight:700;color:var(--acc)}
 .mem .fld{font-size:14px;color:var(--ink2);margin:0}
@@ -447,7 +449,7 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
    <div class="stat"><b>10 hari</b><span>interval pencuplikan</span><small>enam titik dalam satu siklus</small></div>
    <div class="stat"><b>2 lapis</b><span>data molekuler</span><small>RNA-Seq dan small RNA-seq</small></div>
    <div class="stat"><b>Rp60 jt</b><span>anggaran 2026</span><small>skema TRG Unhas</small></div>
-   <div class="stat"><b>11</b><span>personel</span><small>Unhas dan USC Australia</small></div>
+   <div class="stat"><b>19</b><span>anggota TRG</span><small>Unhas, mitra nasional, dan USC</small></div>
   </div>
  </div>
 </section>
@@ -625,7 +627,7 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
    <div><h3 style="color:#fff;margin-bottom:12px">Selaras dengan Renstra Penelitian Unhas</h3>
     <ul class="chips"><li class="chip"><svg class="ico"><use href="#i-gel"/></svg>Biomaterial berbasis sumber daya laut</li><li class="chip"><svg class="ico"><use href="#i-dna"/></svg>Marine biotechnology</li><li class="chip"><svg class="ico"><use href="#i-pin"/></svg>Pengelolaan pesisir berbasis inovasi</li><li class="chip"><svg class="ico"><use href="#i-globe"/></svg>International research network</li><li class="chip"><svg class="ico"><use href="#i-doc"/></svg>Publikasi internasional bereputasi</li></ul></div>
    <div><h3 style="color:#fff;margin-bottom:12px">Bidang yang dilibatkan</h3>
-    <ul class="chips"><li class="chip">Budidaya perairan</li><li class="chip">Bioteknologi kelautan</li><li class="chip">Genetika molekuler</li><li class="chip">Bioinformatika</li><li class="chip">Ekologi pesisir</li><li class="chip">Pengolahan hasil perikanan</li><li class="chip">Kedokteran dan biomedis</li></ul></div>
+    <ul class="chips"><li class="chip">Budidaya perairan</li><li class="chip">Bioteknologi kelautan</li><li class="chip">Genetika molekuler</li><li class="chip">Bioinformatika</li><li class="chip">Ekologi pesisir</li><li class="chip">Pengolahan hasil perikanan</li><li class="chip">Kedokteran dan biomedis</li><li class="chip">Teknologi pascapanen</li><li class="chip">Kimia fisika</li><li class="chip">Ilmu produksi ternak</li></ul></div>
   </div>
  </div>
 </section>
@@ -659,10 +661,10 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
 
 <section class="band" id="tim">
  <div class="wrap">
-  <div class="head"><div class="lab">Tim peneliti</div><h2>Tim lintas disiplin Unhas, bersama mitra dari Australia</h2><p class="intro">Delapan peneliti Unhas dari budidaya perairan, ekologi laut, genetika, farmasi, kedokteran, dan ilmu kelautan, bersama tiga mitra dari University of the Sunshine Coast.</p></div>
+  <div class="head"><div class="lab">Tim peneliti</div><h2>Tim lintas disiplin Unhas, bersama mitra nasional dan Australia</h2><p class="intro">Dua belas peneliti Unhas dari budidaya perairan, ekologi laut, genetika, farmasi, kedokteran, ilmu kelautan, teknologi pertanian, MIPA, dan peternakan, dua mahasiswa magister, dua mitra nasional, serta tiga mitra dari University of the Sunshine Coast.</p></div>
   <div class="tf">
    <div class="tgs" id="tfil" role="group" aria-label="Saring anggota tim"></div>
-   <div class="hours">Alokasi waktu tim: <b class="num" id="hrs">115 jam</b> per minggu</div>
+   <div class="hours">Alokasi waktu tercatat: <b class="num" id="hrs">115 jam</b> per minggu</div>
   </div>
   <div class="grid team" id="team"></div>
   <div class="collab card">
@@ -977,28 +979,36 @@ const TEAM=[
  {n:'Jamaluddin Fitrah Alam, S.Pi., M.Si., Ph.D.',i:'JF',g:'u',r:'Anggota peneliti',f:'Ekologi perairan dan pemodelan',u:'FIKP Unhas · Lektor',h:10,t:['Manajemen lapangan','Monitoring pertumbuhan','Sampling temporal','Logistik sampel'],
   edu:['S1 Manajemen Sumber Daya Perairan, Universitas Hasanuddin (2012)','S2 Ilmu Perikanan, Universitas Hasanuddin dan Ehime University (2015)','S3 Environmental Dynamics and Management, Hiroshima University (2020)'],
   hi:['Pemodelan dinamika nutrien di area budidaya rumput laut (2025)','Dampak program bantuan bibit rumput laut terhadap produktivitas dan kesejahteraan petani di Takalar (2023)','Potensi serapan karbon budidaya rumput laut di Kabupaten Takalar (International Journal of Agriculture and Biology, 2024)','Pupuk organik lepas lambat untuk <i class="sp">Kappaphycus alvarezii</i> di perairan rendah nutrien (2025)','Rantai nilai industri rumput laut Indonesia (2023)']},
- {n:'Dr. Alpiani, S.Pi., M.Si.',i:'AL',g:'u',r:'Anggota peneliti',f:'Kajian komunitas dan dampak',u:'Universitas Hasanuddin',h:10,t:['Pendekatan komunitas','Mitigasi risiko sosial','Formulasi komersialisasi','Analisis dampak'],edu:[],hi:[]},
+ {n:'Dr. Alpiani, S.Pi., M.Si.',i:'AL',g:'u',r:'Anggota peneliti',f:'Sosial ekonomi perikanan; kajian komunitas dan dampak',u:'FIKP Unhas',h:10,t:['Pendekatan komunitas','Mitigasi risiko sosial','Formulasi komersialisasi','Analisis dampak'],edu:[],hi:[]},
  {n:'Andi Haerul, S.Kel., M.Si.',i:'AH',g:'u',r:'Anggota peneliti',f:'Ilmu kelautan dan genetika',u:'Prodi Manajemen Sumberdaya Perairan, FIKP Unhas',h:10,t:['Isolasi RNA total','Optimasi ekstraksi','Kontrol kualitas genomik','Standardisasi sampel'],
   edu:['S1 Ilmu Kelautan, Universitas Hasanuddin (2011)','S2 Ilmu Kelautan, Institut Pertanian Bogor (2014)'],
   hi:['Data transkriptom gonad tilapia tumbuh cepat dan lambat (Data in Brief, 2026)','Studi genetik dan genomik induk unggul tilapia, Riset Kolaborasi Indonesia (2025)','Buku Iktiologi dan Bioindustri Kelautan (2025)','Pengampu Genetika Populasi serta Ilmu Tumbuhan Air dan Makro Alga']},
  {n:'dr. Andi Bunga Aqilah Juniyazaki',i:'AB',p:'img/bunga-aqilah-juniyazaki.jpg',g:'u',r:'Anggota peneliti',f:'Kedokteran dan aplikasi biomedis karaginan',u:'Dokter umum · Alumni Fakultas Kedokteran Unhas',h:10,t:['Telaah keamanan dan relevansi kesehatan karaginan untuk produk pangan dan farmasi','Kajian literatur klinis pemanfaatan karaginan sebagai hidrogel, pembalut luka, dan bahan penghantaran obat','Penyusunan prosedur keselamatan dan kesehatan kerja (K3) untuk sampling lapangan dan kerja laboratorium, termasuk penanganan nitrogen cair dan bahan kimia','Masukan arah hilirisasi biomedis kandidat biomarker dan kontribusi pada pembahasan artikel'],
   edu:['Pendidikan Dokter Umum, Fakultas Kedokteran Universitas Hasanuddin (2018–2022)','Profesi Dokter, Fakultas Kedokteran Universitas Hasanuddin (2022–2024)'],
   hi:['Skripsi: evaluasi potensi ekstrak alga hijau <i class="sp">Caulerpa racemosa</i> sebagai kandidat antivirus SARS-CoV-2','Sertifikat Hiperkes, Kemnaker RI (2025), dan sertifikat ACLS, PERKI (2025–2028)','Surat Tanda Registrasi, Konsil Kedokteran Indonesia (2025)','Dokter internship di RSUD dr. HLM Baharuddin, M.Kes, Raha: pelayanan IGD dan rawat inap (2025)','Dokter internship di Puskesmas Batalaiworu, Raha: pelayanan primer serta program KIA, imunisasi, TB, HIV, dan gizi (2024–2025)']},
+ {n:'Prof. Dr. Andi Dirpan, S.TP., M.Si.',i:'AD',g:'u',r:'Anggota TRG',f:'Teknologi pascapanen',u:'Fakultas Teknologi Pertanian Unhas',h:null,t:[],edu:[],hi:[]},
+ {n:'Dr. Sulfahri, S.Si., M.Si.',i:'SU',g:'u',r:'Anggota TRG',f:'Biologi dan bioteknologi umum',u:'FMIPA Unhas',h:null,t:[],edu:[],hi:[]},
+ {n:'Andi Muhammad Anshar, AN, S.Si., M.Si.',i:'AM',g:'u',r:'Anggota TRG',f:'Kimia fisika',u:'FMIPA Unhas',h:null,t:[],edu:[],hi:[]},
+ {n:'Dr. Ir. Zulkharnaim, S.Pt., M.Si., IPM.',i:'ZU',g:'u',r:'Anggota TRG',f:'Ilmu produksi ternak',u:'Fakultas Peternakan Unhas',h:null,t:[],edu:[],hi:[]},
+ {n:'Ulfi Karim',i:'UK',g:'m',r:'Mahasiswa S2',f:'Ilmu Perikanan',u:'Program Magister Ilmu Perikanan, FIKP Unhas',h:null,t:[],edu:[],hi:[]},
+ {n:'Surya Hidayat',i:'SH',g:'m',r:'Mahasiswa S2',f:'Ilmu Perikanan',u:'Program Magister Ilmu Perikanan, FIKP Unhas',h:null,t:[],edu:[],hi:[]},
+ {n:'Dr. St. Zaenab, S.Pi., M.Si.',i:'SZ',g:'n',r:'Mitra nasional',f:'Mitra kolaborasi TRG',u:'Universitas Cokroaminoto Makassar',h:null,t:[],edu:[],hi:[]},
+ {n:'Prof. Dr. Arham Rusli, S.Pi., M.Si.',i:'AR',g:'n',r:'Mitra nasional',f:'Mitra kolaborasi TRG',u:'Politeknik Pertanian Negeri Pangkajene Kepulauan',h:null,t:[],edu:[],hi:[]},
  {n:'Prof. Nicholas Paul',i:'NP',g:'p',r:'Mitra internasional',f:'Perencanaan lapangan dan desain eksperimen',u:'University of the Sunshine Coast, Queensland, Australia',h:10,t:['Memimpin sesi perencanaan kerja lapangan dan desain eksperimen','Workshop daring ekstraksi dan pemrosesan RNA','Workshop daring transkriptomik'],edu:[],hi:[]},
  {n:'Dr. Andrew Eamens',i:'AE',g:'p',r:'Mitra internasional',f:'Transkriptomik',u:'University of the Sunshine Coast, Queensland, Australia',h:10,t:['Memimpin workshop daring transkriptomik','Workshop daring ekstraksi dan pemrosesan RNA','Uji lapangan dan desain eksperimen'],edu:[],hi:[]},
  {n:'Prof. Scott Cummins',i:'SC',g:'p',r:'Mitra internasional',f:'Ekstraksi dan pemrosesan RNA',u:'University of the Sunshine Coast, Queensland, Australia',h:10,t:['Memimpin workshop daring ekstraksi dan pemrosesan RNA','Workshop daring transkriptomik','Uji lapangan dan desain eksperimen'],edu:[],hi:[]}];
-const AVC={u:'',p:' usc',m:' mhs'};
-const FIL=[['all','Semua'],['u','Peneliti Unhas'],['p','Mitra USC']];
+const AVC={u:'',p:' usc',m:' mhs',n:' nas'};
+const FIL=[['all','Semua'],['u','Peneliti Unhas'],['m','Mahasiswa'],['n','Mitra nasional'],['p','Mitra USC']];
 $('#tfil').innerHTML=FIL.map((x,i)=>`<button aria-pressed="${!i}" data-g="${x[0]}">${x[1]} <span class="muted">${x[0]==='all'?TEAM.length:TEAM.filter(t=>t.g===x[0]).length}</span></button>`).join('');
 function renderTeam(gr){const L=TEAM.map((t,i)=>({...t,ix:i})).filter(t=>gr==='all'||t.g===gr);
- $('#team').innerHTML=L.map(t=>`<article class="card mem${t.ix===0?' lead-c':''}"><div class="top2"><div class="av${AVC[t.g]}${t.p?' ph':''}">${t.p?`<img src="${t.p}" alt="Foto ${esc(t.n)}" loading="lazy">`:t.i}</div><div><div class="role">${t.r}</div><h3>${esc(t.n)}</h3></div></div><p class="fld">${t.f}<br><span class="small">${t.u}</span></p><div class="hb"><span><i style="width:${t.h/15*100}%"></i></span><span class="num">${t.h} jam/minggu</span></div><button class="more" data-ix="${t.ix}">Lihat profil <svg class="ico" style="width:18px;height:18px"><use href="#i-arr"/></svg></button></article>`).join('');
- const hrs=L.reduce((a,t)=>a+t.h,0);$('#hrs').textContent=hrs+' jam';}
+ $('#team').innerHTML=L.map(t=>`<article class="card mem${t.ix===0?' lead-c':''}"><div class="top2"><div class="av${AVC[t.g]}${t.p?' ph':''}">${t.p?`<img src="${t.p}" alt="Foto ${esc(t.n)}" loading="lazy">`:t.i}</div><div><div class="role">${t.r}</div><h3>${esc(t.n)}</h3></div></div><p class="fld">${t.f}<br><span class="small">${t.u}</span></p>${t.h?`<div class="hb"><span><i style="width:${t.h/15*100}%"></i></span><span class="num">${t.h} jam/minggu</span></div>`:`<p class="hb hn">Alokasi waktu belum dirinci</p>`}<button class="more" data-ix="${t.ix}">Lihat profil <svg class="ico" style="width:18px;height:18px"><use href="#i-arr"/></svg></button></article>`).join('');
+ const hrs=L.reduce((a,t)=>a+(t.h||0),0);$('#hrs').textContent=hrs+' jam';}
 $('#tfil').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$$('#tfil button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderTeam(b.dataset.g)});
 renderTeam('all');
 const dlg=$('#dlg');
 $('#team').addEventListener('click',e=>{const b=e.target.closest('.more');if(!b)return;const t=TEAM[+b.dataset.ix];
  const av=$('#dlgAv');av.className='av'+AVC[t.g]+(t.p?' ph':'');if(t.p)av.innerHTML=`<img src="${t.p}" alt="">`;else av.textContent=t.i;$('#dlgName').textContent=t.n;$('#dlgRole').textContent=`${t.r} · ${t.u}`;
- let h=`<h4>Peran dalam penelitian</h4><ul>${t.t.map(x=>`<li>${x}</li>`).join('')}</ul><p class="muted small" style="margin:10px 0 0">Alokasi waktu ${t.h} jam per minggu. Bidang: ${t.f}.</p>`;
+ let h=t.t.length?`<h4>Peran dalam penelitian</h4><ul>${t.t.map(x=>`<li>${x}</li>`).join('')}</ul><p class="muted small" style="margin:10px 0 0">Alokasi waktu ${t.h} jam per minggu. Bidang: ${t.f}.</p>`:`<h4>Keanggotaan</h4><p style="margin:0">Terdaftar di Aquatic Bioactive and Bioproduct Research Group sebagai ${t.r.toLowerCase().replace('trg','TRG')}. Bidang: ${t.f}. Peran dan alokasi waktu dalam penelitian ini belum dirinci.</p>`;
  if(t.edu.length)h+=`<h4>Pendidikan</h4><ul>${t.edu.map(x=>`<li>${x}</li>`).join('')}</ul>`;
  if(t.hi.length)h+=`<h4>Rekam jejak terpilih</h4><ul>${t.hi.map(x=>`<li>${x}</li>`).join('')}</ul>`;
  else if(t.g!=='m')h+=`<p class="note">Profil lengkap akan ditambahkan.</p>`;
