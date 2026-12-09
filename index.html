@@ -1,0 +1,1062 @@
+<!DOCTYPE html>
+<html lang="id">
+<head><!-- frame-runtime --><script>window.__FRAME_PREAMBLE={"v":1,"capabilities":{"artifact":"artifact._omekh2P.js","assets":"assets.Lh_eZRR-.js","call":"call.CVoYmyGP.js","comments":"comments.BxpFap1X.js","db":"db.BkcinTsV.js","desktop":"desktop.Dl1krkgH.js","dictation":"dictation.CVPpurMy.js","downloads":"downloads.B6FZP6_3.js","embed":"embed.DPyASfZi.js","endpoints":"endpoints.BklHYiLS.js","files":"files.C9J360vx.js","mcp":"mcp.CeJDsg18.js","network":"network.B5UA9Su4.js","paste":"paste.35ueCqM5.js","permissions":"permissions.DhDaWJDj.js","reads":"reads.Ce13JeG7.js","room":"room.BXlfyMgr.js","sample":"sample.D65_io2g.js","self":"artifact._omekh2P.js","server":"server.DVJeUp51.js","session":"session.CSSTi0vO.js","trace":"trace.BnoLEdT_.js","tts":"tts.qQVZyRWb.js","ui":"ui.C-q2mMEh.js","user":"user.CZIGrvYG.js"},"transforms":"_transforms.C6oubVnt.js","comments":"_comments.Ckp4Z6cm.js","translate":"_translate.B5VMzZBE.js"}                                               </script><script>(function(){"use strict";function hr(t){return t==="cookie"||t==="query"||t==="ticket"?t:void 0}function mr(t){return typeof t=="number"&&Number.isSafeInteger(t)&&t>0?t:void 0}var Zn=3e5;function vr(t,e){try{const r=t("navigation")[0],a=[r.responseStart,r.redirectEnd-r.redirectStart,r.domContentLoadedEventStart,e(),r.connectEnd-r.domainLookupStart,r.requestStart>0?r.responseStart-r.requestStart:-1,r.decodedBodySize>0?r.responseEnd-r.responseStart:-1,r.domContentLoadedEventStart-r.responseEnd];for(let n=0;n<a.length;n++)if(a[n]>=0&&a[n]<=3e5)a[n]=a[n]|0;else{if(n<4)return;a.length=n<6?4:n}return a}catch{return}}var yr=["light","dark","system"];function _r(t){if(t===null||typeof t!="object")return!1;const e=t.__frame_init;return e!==null&&typeof e=="object"}function gr(t){return t!==null&&typeof t=="object"&&t.__frame_size_poke===!0}function wr(t){if(t===null||typeof t!="object")return!1;const e=t.__frame_host_visible;return e!==null&&typeof e=="object"&&typeof e.visible=="boolean"}function br(t){if(t===null||typeof t!="object")return!1;const e=t.__frame_theme;if(e===null||typeof e!="object")return!1;const r=e.theme;return typeof r=="string"&&yr.includes(r)}function Er(t){if(t===null||typeof t!="object")return!1;const e=t.__frame_font;return e!==null&&typeof e=="object"}var Sr=["ok","empty","snapshot_error","snapshot_timeout","unclonable","oversize","unavailable","restore_error","withheld"],kr=["TypeError","RangeError","ReferenceError","SyntaxError","DataCloneError","QuotaExceededError","AbortError","TimeoutError","SecurityError","Error","other"];function Rr(t){return typeof t=="string"&&kr.includes(t)?t:"other"}var Tr=Object.freeze({until:null,now:!1}),Lr="__claude_hot",Ar="__claude_hot_in",Or=/^__claude_hot(?:_in)?(?::|$)/,at=/^[0-9a-z]{1,32}$/,it=t=>t===void 0?Lr:"__claude_hot:"+t,qe=t=>t===void 0?Ar:"__claude_hot_in:"+t;function Pr(t,e){const r=[];for(let a=0;a<t.length;a++){const n=t.key(a);n!==null&&n!==e&&Or.test(n)&&r.push(n)}for(const a of r)t.removeItem(a)}function Mr(t){try{const e=JSON.parse(t)?.tab;return typeof e=="string"&&at.test(e)?e:void 0}catch{return}}function Nr(t){let e=null;try{e=G(JSON.parse(t)?.hot)}catch{return null}return e===null||typeof e.k!="string"||!at.test(e.k)?null:Ee(e.g)?{k:e.k,g:e.g}:{k:e.k}}var eo=262144,Cr=5e3,Lt=/^[a-z0-9._:-]{1,64}$/,Fr=["none","hot-restart","hard-reload"],Ir=["asset","doc","added","removed"],Hr=1500,jr=/^[0-9a-f]{64}$/;function G(t){return t!==null&&typeof t=="object"?t:null}function Ee(t){return typeof t=="number"&&Number.isInteger(t)&&t>=0&&t<2**31}function At(t){return t===void 0||typeof t=="number"&&Number.isFinite(t)}function Dr(t){return t===void 0||typeof t=="string"&&Lt.test(t)}function Ot(t){const e=G(t);return e!==null&&(e.until===null||typeof e.until=="number"&&Number.isFinite(e.until))&&typeof e.now=="boolean"}function st(t){const e=G(t);return e!==null&&typeof e.ver=="string"&&e.ver.length<=128&&At(e.seq)&&typeof e.handoff=="string"&&Sr.includes(e.handoff)&&Dr(e.note)}function Pt(t){const e=G(t);return e!==null&&Ee(e.gen)&&(e.phase==="final"||e.phase==="pending")&&(e.from===null||st(e.from))}function qr(t){const e=G(t);return e!==null&&e.kv===1&&Ee(e.gen)&&st(e.from)&&Object.hasOwn(e,"data")}function Br(t){const e=G(t);return e!==null&&e.__frame_hot_snapshot===!0&&Ee(e.gen)&&typeof e.timeoutMs=="number"&&e.timeoutMs>=0&&e.timeoutMs<=6e4&&(e.handoff===void 0||typeof e.handoff=="boolean")&&(e.deadline===void 0||Ot(e.deadline))&&At(e.seq)&&(e.note===void 0||typeof e.note=="string")&&(e.key===void 0||typeof e.key=="string")}function xr(t){const e=G(t);return e!==null&&e.__frame_hot_start===!0&&Ee(e.gen)&&st(e.from)}function Ur(t){return typeof t=="string"&&t.length>=1&&t.length<=128}function Mt(t){return G(t)!==null&&!Array.isArray(t)}function Wr(t){const e=G(t);return e!==null&&e.__frame_cap_grant===!0&&typeof e.cap=="string"&&Ur(e.ver)&&(e.grant===void 0||Mt(e.grant))&&(e.budgets===void 0||Mt(e.budgets)&&Object.values(e.budgets).every(Number.isFinite))&&(e.brokerGen===void 0||Ee(e.brokerGen))}function Kr(t){const e=G(t);return e!==null&&e.__frame_cap_rewired===!0&&(e.caps===void 0||Array.isArray(e.caps)&&e.caps.every(r=>typeof r=="string"))&&(e.brokerGen===void 0||Ee(e.brokerGen))}function Ye(t){const e=G(t);return e!==null&&typeof e.ver=="string"&&e.ver.length<=128&&Number.isFinite(e.seq)}function Nt(t){if(t==null||typeof t=="string")return!0;const e=G(t);return e!==null&&typeof e.doc=="string"&&typeof e.profile=="string"}function zr(t){const e=G(t);return e!==null&&typeof e.path=="string"&&Ir.includes(e.kind)&&Nt(e.from)&&Nt(e.to)}function Gr(t){return t===null?null:Object.freeze(t.filter(zr))}function Vr(t){const e=G(t);return e!==null&&e.__frame_hot_update===!0&&Number.isFinite(e.id)&&Ye(e.from)&&Ye(e.to)&&(e.changed===null||Array.isArray(e.changed))&&Fr.includes(e.required)&&Ot(e.deadline)&&typeof e.verdictTimeoutMs=="number"&&e.verdictTimeoutMs>=0&&e.verdictTimeoutMs<=6e4&&(e.preflight===void 0||typeof e.preflight=="string"&&jr.test(e.preflight))}function $r(t){const e=G(t);return e!==null&&e.__frame_hot_readdress===!0&&Ye(e.from)&&Ye(e.to)}var Ct="light-dark(";function Yr(t,e){let r=t;for(let a=r.lastIndexOf(Ct);a>=0;a=a>0?r.lastIndexOf(Ct,a-1):-1){const n=a+11;let i=0,l=-1,u=n;for(;u<r.length&&(i>0||r[u]!==")");u++)r[u]==="("?i++:r[u]===")"?i--:r[u]===","&&i===0&&(l=u);if(l>=0&&u<r.length){const h=e?r.slice(l+1,u):r.slice(n,l);r=r.slice(0,a)+h.trim()+r.slice(u+1)}}return r}function Jr(t,e){let r=getComputedStyle(t).getPropertyValue("color-scheme");return r==="normal"&&(r=document.querySelector('meta[name="color-scheme"]')?.getAttribute("content")??""),r.includes("dark")&&(e.matches||!r.includes("light"))}function Xr(){try{const t=matchMedia("(prefers-color-scheme: dark)"),e=(n,i)=>{try{if(typeof n=="string"&&n.includes("light-dark(")){const l=i?.canvas,u=l?.isConnected?l:document.documentElement;return Yr(n,Jr(u,t))}}catch{}return n},r=CanvasGradient.prototype,{addColorStop:a}=r;r.addColorStop=function(...n){a.apply(this,n.map(i=>e(i)))};for(const n of[CanvasRenderingContext2D,window.OffscreenCanvasRenderingContext2D])for(const i of["fillStyle","strokeStyle","shadowColor"]){const l=Object.getOwnPropertyDescriptor(n.prototype,i);Object.defineProperty(n.prototype,i,{set(u){l.set.call(this,e(u,this))}})}}catch{}}var Oe=/^[\w.-]+\.js$/;function Qr(t,e,r){return r?"inert":typeof e=="string"&&Oe.test(e)?t?[e]:"inert":t?"inert":"framed"}var Ft=Object.freeze({[Symbol("claude.hot.restart")]:!0});function It(t,e){let r;try{r=t??sessionStorage}catch{return null}const a=it(e?.k),n=qe(e?.k);let i=null;try{i=r.getItem(a)}catch{}try{r.removeItem(a)}catch{}try{Pr(r,n)}catch{}let l=null;if(i!==null&&!(e!==null&&e.g===void 0))try{const u=JSON.parse(i);qr(u)&&(e===null||u.gen===e.g)&&(l=u)}catch{}if(l===null)try{r.removeItem(n)}catch{}return l}function Ht(){const t=/^\/_f\/([^/]{1,128})\//.exec(location.pathname);return t?t[1]:""}var Zr=/^[^/\\?#]{1,128}$/,lt=t=>Zr.test(t)&&t!=="."&&t!=="..";function jt(t,e,r){const a=new URL(t),n="/_f/"+e+"/";if(!e||!a.pathname.startsWith(n)||!lt(r))return null;const i=a.search.slice(1).split("&").filter(l=>!/^__frame_t(?:=|$)/.test(l)).join("&");return a.origin+"/_f/"+r+"/"+a.pathname.slice(n.length)+(i?"?"+i:"")+a.hash}var Je="{}";function Be(t){if(!t)return null;const e={ver:t.ver,handoff:t.handoff};return t.seq!==void 0&&(e.seq=t.seq),t.note!==void 0&&(e.note=t.note),e}function Dt(t,e){return t!==null&&t.note===void 0&&e?.note!==void 0?{...t,note:e.note}:t}function qt(t){const e=t?.k;return e!==null&&typeof e=="object"?e:void 0}function en(t,e,r,a=null){const n=setTimeout,i=clearTimeout,l=queueMicrotask,u=performance.now.bind(performance),h=new TextEncoder;let b=null,w=null;try{b=history,w=b.replaceState.bind(b)}catch{}const y=(...o)=>{try{console.warn(...o)}catch{}};let k=Ht(),S=null;try{S=sessionStorage}catch{}const R={storage:S,fetch:typeof fetch=="function"?fetch.bind(globalThis):null,entry:location.origin+location.pathname+location.search,ver:k,priors:[],key:a?.k};let H=a?.k;const D=typeof requestAnimationFrame=="function"?requestAnimationFrame:o=>n(()=>o(u()),16);let _=e?.data??{},oe=Be(e?.from),J=e?.gen??0,W=e!==null,V=!1,K=!1,j=null,ce=!1;const ae=new AbortController;let ge=null,B=null,Q=null,O=!1,F=()=>{};const x=new Promise(o=>{F=o});let $=!1,ie=!1,we=!1,se,U=null,Re=null,ue=!1,c=!1,p=!1,g=!1;const M=o=>{for(const f of[it(o),qe(o)])try{S?.removeItem(f)}catch{}},A=(o,f)=>{try{f!==null&&r.post(o,f)}catch{}},X=()=>p||=ue&&(B===null||c),q=()=>{const o={__frame_hot:!0,ready:B!==null,accept:Q!==null,demand:!0};g=!p,g&&(o.booting=!0),$&&(o.readData=!0),we&&(o.threw=!0),U?.assess&&(o.preflight=!0),A(o,j)};let Z=!1,fe=!1,de=!1,Te=0,tt=!1;const We=()=>{Z||!ce||de||(Z=!0,A({__frame_reveal_hold:!0},"*"))},Fe=()=>new Promise(o=>{let f,d=0;const E=N=>{if(f===void 0)f=N;else if(N!==f||++d>=8){o();return}try{D(E)}catch{o()}};try{D(E)}catch{o()}}),Ke=()=>{de||(Te=u()),de=!0,A({__frame_reveal_ready:!0},"*")},Ie=o=>{fe||(fe=!0,o.then(f=>{if(f===!1)return;let d=null;try{d=U?.settle?.()??null}catch{}return(d===null?Fe():new Promise(E=>{n(E,50),Promise.resolve(d).then(E,E)}).then(Fe)).then(Ke)}))},le=()=>{if(tt||!de)return;tt=!0;const o=()=>{try{U?.afterReveal?.()}catch{}};o(),Fe().then(()=>{o(),Ke()})},Le=(o=!1)=>{if(O||B===null||!W||!K)return;O=!0;const f=B,d=_;l(()=>{let E;try{E=f(d)}catch(C){throw F(!1),C}let N=!1;try{N=typeof E?.then=="function"}catch{}if(!N){F(!0);return}Promise.resolve(E).then(()=>F(!0),C=>{F(!1),l(()=>{throw C})})}),Ie(o?x:r.dcl.then(()=>x))},Ae=o=>typeof o=="string"&&Lt.test(o)?o:void 0,ze=o=>{const f={__frame_hot_restart:!0},d=Ae(o?.note);d!==void 0&&(f.note=d),o?.required==="hard-reload"&&(f.required="hard-reload"),A(f,j)},He=Object.freeze({get data(){return K||(ie=!0),!W&&!$&&($=!0,K&&q()),_},get from(){return oe},get gen(){return J},signal:ae.signal,snapshot(o){typeof o=="function"&&(ge=o)},ready(o){typeof o!="function"||B!==null||(B=o,We(),q(),V&&A({__frame_hot_ready:!0,gen:J},j),Le())},accept(o){typeof o=="function"&&(Q=o,q())},restart(o){const f={note:o?.note,required:o?.required};if(K){ze(f);return}const d=se;se={note:Ae(d?.note)??f.note,required:d?.required==="hard-reload"||f.required==="hard-reload"?"hard-reload":void 0}}}),Ge=()=>{if(Re===null||U===null||re>=0&&!s)return;const[o,f]=Re;Re=null;try{U.afterStart(o,f,de?u()-Te:void 0)}catch{}},Ve=(o,f,d)=>{o.then(E=>{E!==!1&&(Re=[f,d],Ge())})},rt=o=>{e!==null&&ie&&($=!0),_={},oe=null,J=0;try{S?.removeItem(qe(a?.k))}catch{}e!==null&&!o&&Ie(r.dcl.then(()=>B!==null?x:void 0))},St=()=>{Ie(r.dcl.then(()=>B!==null?x:void 0)),Ve(r.dcl,qt(e),!1)};try{addEventListener("error",()=>{we||B!==null||(we=!0,q())})}catch{}const pe=()=>{n(()=>{!p&&X()&&g&&q()},0)};try{ue=document.readyState==="complete",ue||addEventListener("load",()=>{ue=!0,pe()},{once:!0})}catch{ue=!0}X(),x.then(()=>{c=!0,pe()});let re=-1,je,$e,be=!0,s=!1,m,v=null;const T=o=>{const f=v===null;v=be&&o[0]!=="withheld"?o:["withheld",o[1],Je];let d=o[0];if(be&&d!=="withheld"){const N={ver:k,handoff:d};je!==void 0&&(N.seq=je),$e!==void 0&&(N.note=$e);try{if(S===null)throw new Error("no storage");S.setItem(it(H),'{"kv":1,"gen":'+re+',"from":'+JSON.stringify(N)+(m!==void 0?',"k":'+JSON.stringify(m):"")+',"data":'+(d==="ok"?o[2]:Je)+"}")}catch{d="unavailable"}}else{d="withheld",M(H);try{U?.release?.()}catch{}}const E={__frame_hot_snapshotted:!0,gen:re,handoff:d,bytes:o[1]};o[3]!==void 0&&(E.errName=o[3]),A(E,j),f&&(d==="snapshot_error"||d==="unclonable"||d==="oversize")&&y("claude.hot: snapshot",d,o[3])},Y=o=>{try{return Rr(o?.name)}catch{return"other"}},z=(o,f,d=0)=>T(f===void 0?[o,d,Je]:[o,d,Je,Y(f)]),he=o=>{if(o.gen<=re)return;const f=re>=0;if(re=o.gen,je=o.seq,$e=Ae(o.note),typeof o.key=="string"&&at.test(o.key)&&o.key!==H&&(M(H),H=o.key),be&&=o.handoff!==!1,f){v!==null?T(v):s&&A({__frame_hot_held:!0,gen:re},j);return}ae.abort();const d=Object.freeze({handoff:be,timeoutMs:o.timeoutMs,deadline:o.deadline??Tr}),E=ge,N=()=>{if(be)try{m=U?.capture()}catch{}if(E===null){z("empty");return}let P=!1;const ee=n(()=>{P||(P=!0,z("snapshot_timeout"))},Math.max(0,d.timeoutMs));Promise.resolve().then(()=>E(d)).then(De=>{if(P)return;P=!0,i(ee);let me;try{me=JSON.stringify(De)}catch(kt){z("unclonable",kt);return}if(typeof me!="string"){z("unclonable");return}let ve=me.length;try{ve=h.encode(me).length}catch{}if(ve>262144){z("oversize",void 0,ve);return}T(["ok",ve,me])},De=>{P||(P=!0,i(ee),z("snapshot_error",De))})};let C=null;try{C=U?.holdForIme()??null}catch{}if(C===null)N();else{s=!0,A({__frame_hot_held:!0,gen:re},j);const P=()=>{s=!1,N()};C.then(P,P)}},zn=o=>{if(!V||W||B===null||o.gen!==J)return;let f=null;try{f=It(S,a&&{k:a.k,g:o.gen})}catch{}if(f!==null&&f.gen!==o.gen){f=null;try{S?.removeItem(qe(a?.k))}catch{}}_=f?.data??{},oe=Dt(Be(f?.from??o.from),Be(o.from)),f!==null&&(J=f.gen),W=!0,V=!1,Ve(x,qt(f),!0),Le(!0)},ur=o=>{const f=k,d=R.entry;let E="",N,C=null;try{if(E=location.href,N=b.state,C=jt(E,f,o),C!==null)if(w(N,"",C),location.pathname.startsWith("/_f/"+o+"/"))C=location.href;else return{failed:"navigate event canceled"}}catch(P){return{failed:Y(P)}}k=R.ver=o,R.priors.push(f)>8&&R.priors.splice(1,1);try{R.entry=jt(d,f,o)??d}catch{}return[C,f,d,E,N]},Gn=({from:o,to:f})=>{let d,E;if(!lt(f.ver))d="adopt_failed",E="not a version path segment";else if(f.ver===k)d="adopted";else if(!k||o.ver!==k)d="stale";else{const C=ur(f.ver);"failed"in C?(d="adopt_failed",E=C.failed):d=C[0]===null?"adopt_skipped":"adopted"}E!==void 0&&y(`claude.hot: could not move this page's URL to its new version folder /_f/${f.ver}/ (${E})`);const N={__frame_hot_readdressed:!0,to:f.ver,at:k,outcome:d};A(N,j)};let nt=0;const Vn=o=>{const f=Q;if(f===null||o.id<=nt)return;nt=o.id;const d=U?.assess;if(o.preflight===void 0||d===void 0){fr(o,f);return}let E=!1;const N=ee=>{E||(E=!0,i(P),o.id===nt&&fr(o,f,ee))},C=()=>N(d.timeout(o)),P=n(C,Hr+100);d.run(o,window).then(N,C)},fr=(o,f,d)=>{let E,N=!1,C=!1,P,ee,De=null;const me=I=>{if(C)return!1;if(P!==void 0&&P!==I)return y(`claude.hot: u.${I}() ignored - u.${P}() was called first`),!1;const ye=P===void 0;return P=I,ye},ve=I=>{P="restart",y(`claude.hot: ${I} - restarting`)},kt=()=>{if(!me("adopt")||o.id!==nt)return;const I=o.to.ver;if(ot.required!=="none"){ve(`u.adopt() needs required 'none', it is '${ot.required}'`);return}if(!lt(I)){ve("u.adopt() cannot address this version");return}if(!k||I===k)return;const ye=ur(I);if("failed"in ye){ee="adopt_failed",ve(`adopt_failed ${ye.failed}; URL not changed`);return}const[ne,Tt,Jn,pr,Xn]=ye;ne===null?(ee="adopt_skipped",y(`claude.hot: adopt_skipped - page already left /_f/${Tt}/; URL not changed, update still applied`)):ee="adopted",De=()=>{if(k===I){if(ne!==null)try{if(location.href!==ne)y("claude.hot: adopt_revert_skipped - update not applied; URL left where the page navigated");else{if(w(Xn,"",pr),location.href!==pr){y("claude.hot: adopt_revert_failed navigate event canceled - URL still at the new version");return}ee="adopt_reverted",y("claude.hot: adopt_reverted - adopt() was called but the handler threw; URL restored")}}catch(Qn){y(`claude.hot: adopt_revert_failed ${Y(Qn)} - URL still at the new version`);return}k=R.ver=Tt,R.entry=Jn,R.priors[R.priors.length-1]===Tt&&R.priors.pop(),ne===null&&(ee=void 0)}}},ot=Object.freeze({from:{ver:o.from.ver,seq:o.from.seq},to:{ver:o.to.ver,seq:o.to.seq},changed:Gr(o.changed),required:o.required,deadline:o.deadline,adopt:kt,defer(){return me("defer")&&ot.deadline.now&&ve("u.defer() past the deadline"),Ft},restart(I){return me("restart"),P==="restart"&&!C&&(E??=Ae(I?.note),N||=I?.required==="hard-reload"),Ft},...d?.update}),$n=(I,ye)=>{C=!0,I==="threw"?(De?.(),E??=Y(ye).toLowerCase()):P===void 0&&y(I==="timeout"?"claude.hot: accept handler did not answer in time - restarting":"claude.hot: accept handler settled without defer/restart/adopt - restarting");const ne={__frame_hot_verdict:!0,id:o.id};ne.verdict=I==="threw"||P===void 0||P==="restart"?"restart":P==="adopt"?"applied":"deferred",ne.verdict==="restart"&&(N&&(ne.required="hard-reload"),E!==void 0&&(ne.note=E)),ee!==void 0&&(ne.verdict==="applied"||ee!=="adopted")&&(ne.adopt=ee),A(Object.assign(ne,d?.verdict),j)};let dr=!1;const Rt=(I,ye)=>dr?!1:(dr=!0,i(Yn),$n(I,ye),!0),Yn=n(()=>Rt("timeout"),o.verdictTimeoutMs);Promise.resolve().then(()=>f(ot)).then(()=>Rt("settled"),I=>{!Rt("threw",I)&&P==="adopt"&&ze({note:Y(I).toLowerCase()}),y("claude.hot: accept",Y(I))})};try{t.hot===void 0&&Object.defineProperty(t,"hot",{value:He,writable:!1,configurable:!1,enumerable:!1})}catch{}return{hot:He,boot:R,afterConnect(){ce=!0,(e!==null||B!==null)&&We()},onInit(o,f){j=f,K=!0;const d=Pt(o)?o:null;d?.phase==="final"&&e!==null&&e.gen===d.gen?(W=!0,oe=Dt(oe,Be(d.from)),St()):(V=d?.phase==="pending",rt(V),W=!V,J=d?.gen??0,oe=Be(d?.from)),q(),g&&n(()=>{p||(p=!0,q())},Cr),V&&B!==null&&A({__frame_hot_ready:!0,gen:J},f),se!==void 0&&(ze(se),se=void 0),Le()},onNoInit(){K=!0,rt(!1),W=!0,Le()},onShell(o){return o?.__frame_revealed===!0?(le(),!1):Br(o)?(he(o),!0):xr(o)?(zn(o),!0):Vr(o)?(Vn(o),!0):$r(o)?(Gn(o),!0):!1},attachExtras(o){U=o,Ge(),o.assess&&q()},inSlot:()=>qe(H)}}var tn=256;function ct(t,e,r){for(const a of t)r(a)&&t.delete(a);t.size>=tn&&!t.has(e)&&t.delete(t.values().next().value),t.add(e)}function Pe(t,e,r,a){try{const n=t[e];if(typeof n!="function")return;t[e]=function(...i){const l=i[0];if(a){let h;try{h=a(this,i)}catch{}if(h!==void 0)return h}const u=n.apply(this,i);try{r?.(this)}catch{}return u===i[0]?l:u}}catch{}}var rn=()=>{},ut;function nn(){if(ut)return ut;const t={media:new Set,contexts:new Set,outlets:new WeakMap,wakeLocks:new Set,gate:null,refuse:null,onStart:null,onStop:null};ut=t;const e=l=>t.gate?.(l),r=l=>{t.onStop?.(l)},a=window.HTMLMediaElement?.prototype;a&&(Pe(a,"play",l=>{ct(t.media,l,u=>u.paused),t.onStart?.(l)},e),Pe(a,"pause",r));const n=window.AudioContext,i=window.AudioNode?.prototype;if(n&&i){const{connect:l}=i,{createGain:u}=n.prototype,h=(b,w)=>{const y=b.context,k=w[0];if(y instanceof n&&k instanceof AudioDestinationNode&&k.context===y){let S=t.outlets.get(y);S||(S=u.call(y),l.call(S,k),t.outlets.set(y,S)),w[0]=S}};Pe(i,"connect",b=>{const w=b.context;w instanceof n&&(ct(t.contexts,w,y=>y.state==="closed"),t.onStart?.(w))},h),Pe(i,"disconnect",void 0,h),Pe(n.prototype,"resume",void 0,e),Pe(n.prototype,"suspend",r)}try{const l=window.WakeLock?.prototype,u=l?.request;l&&typeof u=="function"&&(l.request=function(...h){if(t.refuse)return t.refuse();const b=u.apply(this,h);return Promise.resolve(b).then(w=>{ct(t.wakeLocks,w,y=>y.released),t.onStart?.(w)},rn),b})}catch{}return t}function Bt(t,e){for(let r=0;r<8;r++){if(e(t))return!0;if(!t.parent||t.parent===t)break;t=t.parent}return!1}function on(){const t=parent;let e=null;const r=()=>e??t,a=n=>e?n===e:n!==window&&Bt(t,i=>i===n);return{post(n,i){if(e){r().postMessage(n,i);return}Bt(t,l=>{l.postMessage(n,i)})},on(n){const i=l=>{const u=l.source;a(u)&&n(l.data,l.origin,l.isTrusted,()=>{e??=u})};return addEventListener("message",i),()=>removeEventListener("message",i)},line(n,i){const l=n.map(()=>new MessageChannel);return l.forEach(({port1:u,port2:h},b)=>{u.onmessage=w=>i(w.data);try{t.postMessage({__frame_read_line:!0},n[b],[h])}catch{}}),u=>l.forEach(h=>h.port1.postMessage(u))},port:n=>({post(i,l){if(l?.activation){r().postMessage(i,{targetOrigin:n,includeUserActivation:!0,...l.transfer&&{transfer:l.transfer}});return}if(l?.transfer){r().postMessage(i,n,l.transfer);return}r().postMessage(i,n)},on(i,l){const u=h=>{a(h.source)&&h.origin===n&&i(h.data,h)};return addEventListener("message",u,l),()=>removeEventListener("message",u,l)}})}}function an(){const t={post:()=>{},on:()=>()=>{}};return{...t,line:()=>t.post,port:()=>t}}function sn(t){const e=[],r=t(n=>{const i=n.id-1;e[i]?.(n),e[i]=void 0}),a=n=>new Promise((i,l)=>r({...n,id:e.push(({blob:u,code:h="unavailable",bytes:b})=>u?i(u):l({code:h,bytes:b,message:"read failed"}))}));return{readAsset:async(n,i)=>a({asset:typeof n=="string"?n:"",max:Number(i?.maxBytes)}),readPhoto:n=>a({photo:n})}}var ln=500,cn=2e4,un="data-token-reads",fn="data-frame-refused-watch",dn="data-frame-unsupported",pn=/(?:^|\s)stylesheet(?:\s|$)/i;function hn(t,e){let r="";if(t instanceof HTMLScriptElement?r=t.src:t instanceof HTMLLinkElement&&pn.test(t.rel)&&(r=t.href),!r)return null;try{const a=new URL(r);return a.origin===location.origin&&a.pathname.startsWith(e)?a.origin+a.pathname:null}catch{return null}}function mn(t,e,r){if(!t||e!=="query")return;const a="/_f/"+t+"/";document.documentElement.setAttribute(fn,"");const n=location.href,i=fetch,l=setTimeout,u={method:"HEAD",cache:"no-store",credentials:"same-origin"},h=R=>R.ok||R.status===304;let b=!1,w=!1;const y=()=>removeEventListener("error",S,!0),k=async R=>{const H=await i(R,u);if(h(H))w=!0;else if(H.status===403){const D=await i(n,u);if(h(D)){const _=(await i(R,u)).status;_===403?(w=!0,document.documentElement.setAttribute(dn,""),r()):_<500&&(w=!0)}else D.status>=400&&D.status<500&&(w=!0)}},S=R=>{if(w||b)return;if(document.documentElement.hasAttribute(un)){w=!0,y();return}const H=hn(R.target,a);H&&(b=!0,l(()=>{k(H).catch(()=>{}).finally(()=>{b=!1,w&&y()})},ln))};addEventListener("error",S,!0),addEventListener("load",y,{once:!0}),l(y,cn)}var xt="__frame_scroll",Ut="__frame_scroll_framed",vn=150,yn=310,_n=160,gn=3e4,Wt="p,h1,h2,h3,h4,h5,h6,li,pre,blockquote,tr,dt,dd,figcaption,summary",Kt=()=>innerWidth<=yn&&innerHeight<=_n,zt=t=>{const e=document.createTreeWalker(t,NodeFilter.SHOW_TEXT);let r="";for(;r.length<600&&e.nextNode();)r+=e.currentNode.nodeValue.slice(0,600-r.length);const a=r.replace(/\s+/g," ").trim().slice(0,120);let n=2166136261;for(let i=0;i<a.length;i++)n=Math.imul(n^a.charCodeAt(i),16777619);return a.length>11?n>>>0||1:0},Gt=t=>{for(let e=t;e&&e!==document.scrollingElement;e=e.parentElement){const r=getComputedStyle(e).position;if(r==="fixed"||r==="sticky"||e!==t&&e.scrollTop)return!1}return!0},wn=()=>{const t=[],e=[];try{for(let r=0;r<16;r++){const a=document.elementFromPoint(innerWidth/(r%2?4:2),innerHeight*(r>>1)/8+1);let n=a?.closest(Wt)??a;for(;n&&!n.matches(Wt)&&![...n.childNodes].some(l=>l.nodeType===3&&l.nodeValue?.trim());)n=n.parentElement;const i=n&&!e.includes(n)?zt(n):0;i&&!t.some(l=>l[0]===i&&l[2]===n.tagName)&&Gt(n)&&(e.push(n),t.push([i,Math.round(n.getBoundingClientRect().top),n.tagName]))}}catch{}return t.sort((r,a)=>+(r[1]<0)-+(a[1]<0)),t.length?t.slice(0,3):void 0},bn=t=>{try{for(const[e,r,a]of t.a??[]){const n=document.getElementsByTagName(a);let i;for(let u=0;u<n.length&&n.length<5e3;u++)zt(n[u])===e&&(i=i===void 0||i?.contains(n[u])?n[u]:null);const l=i?.getBoundingClientRect();if(l?.height&&i.checkVisibility?.()!==!1&&Gt(i)&&isFinite(r))return Math.max(0,Math.round(scrollY+l.top-r))}}catch{}return t.y};function En(){try{const t=location.ancestorOrigins;return t&&(origin==="null"||t[0]!==origin)?{frame:null}:{frame:frameElement??null,nested:t&&t[1]===origin}}catch{return{frame:null}}}function Sn(t){const e=t===void 0?xt:xt+":"+t,{frame:r,nested:a}=En(),n=r!==null,i=()=>{try{return r.inert===!0||(a??!!r?.ownerDocument.defaultView?.frameElement)}catch{return!0}};let l;const u=()=>{if(l===void 0)try{l=location.pathname.replace(/^\/_f\/[^/]{1,128}\//,"")}catch{l=null}return l};let h;try{h=/^\/_f\/[^/]+\/(.*?)(index\.html)?$/.exec(location.pathname)?.[1]||void 0}catch{}let b=0,w=!1,y=!1,k=!1,S={y:0},R=null;const H=O=>{try{if(!n){sessionStorage.setItem(e,JSON.stringify({...O,p:h}));return}const F=u();F!==null&&!i()&&sessionStorage.setItem(Ut,JSON.stringify({...O,p:F}))}catch{}},D=O=>{if(clearTimeout(b),R===null)return;const F=R;R=null,H({y:F,a:O&&F>0?wn():void 0})},_=()=>(clearTimeout(b),b=setTimeout(D,vn,!0),R=scrollY),oe=()=>{if(w){w=!1;return}y=!0,_()};try{addEventListener("scroll",oe),addEventListener("frame-edit",()=>H({y:_()})),addEventListener("pagehide",()=>D())}catch{}let J=!1;const W=()=>{if(n&&i())return null;const O=n?Ut:e;let F;try{F=sessionStorage.getItem(O)}catch{return null}if(F===null)return null;let x;try{x=JSON.parse(F)}catch{x=null}const{y:$,a:ie,p:we}=x??{};if(!(typeof $=="number"&&Number.isFinite($)&&$>=0)){try{sessionStorage.removeItem(O)}catch{}return null}if(we!==(n?u():h))return J=!0,null;const se=U=>Array.isArray(U)&&typeof U[0]=="number"&&Number.isFinite(U[1])&&typeof U[2]=="string";return{y:$,a:Array.isArray(ie)&&ie.length<4&&ie.every(se)?ie:void 0}};let V=!1,K=-1;const j=O=>{try{const F=scrollY,x=bn(O);scrollTo({top:x,left:0,behavior:"instant"}),S=Kt()?O:{y:x,a:O.a},k=!0,clearTimeout(b),R=null,H(S),K=scrollY,K!==F&&(w=!0);const $=x!==O.y&&document.readyState!=="complete";(K!==x||$)&&!V&&(V=!0,addEventListener("load",()=>{try{scrollY===K&&j(W()??S)}catch{}},{once:!0}))}catch{}},ce=()=>{try{return!!location.hash}catch{return!0}};let ae=!1;const ge=()=>{try{if(ae||!Kt())return;ae=!0;const O=Date.now(),F=()=>{try{removeEventListener("resize",F)}catch{}Date.now()-O>gn||y||ce()||j(W()??S)};addEventListener("resize",F)}catch{}};let B=!1,Q=!1;return{short:()=>V,saved:()=>!!W()?.y,restore(){if(B)return;if(B=!0,!n&&!innerHeight&&addEventListener("resize",()=>document.readyState==="complete"&&document.querySelector(":target")?.scrollIntoView({behavior:"instant"}),{once:!0}),W()===null&&(n||J)){H({y:0});return}if(ce()||Q&&y)return;const O=W();O!==null&&(j(O),ge())},promoted(){if(Q||(Q=!0,ce()))return;const O=W();O!==null?(j(O),ge()):k&&j(S)}}}var Vt=37297,kn=2,Rn=12e4,Tn=["getProgramParameter","getProgramInfoLog","getAttribLocation","getUniformLocation","useProgram","validateProgram","detachShader"];function Ln(){const t=performance.now.bind(performance),e=new WeakSet;let r=Rn;for(const{prototype:a}of[WebGLRenderingContext,WebGL2RenderingContext]){const n=a,{linkProgram:i,getProgramParameter:l,getExtension:u}=n;a.linkProgram=function(h){const b=u.call(this,"KHR_parallel_shader_compile");i.call(this,h),b&&e.add(h)};for(const h of Tn){const b=n[h];n[h]=function(...w){const y=w[0];if(w[1]!==Vt&&e.delete(y)){const k=t()+r;let S=0;for(;t()<k;)if(t()>=S){if(l.call(this,y,Vt)!==!1)break;S=t()+kn}r=k-t()}return b.apply(this,w)}}}}function An(t,e,r,a){let n=null;try{n=window.trustedTypes?.createPolicy("frame-runtime",{createScriptURL:h=>h})??null}catch{}const i=window.Worker,l=i?.prototype,u=Object.freeze({Worker:i,workerOn:l?.addEventListener,workerPost:l?.postMessage,workerTerminate:l?.terminate,fetch:window.fetch.bind(window),preventDefault:Event.prototype.preventDefault,now:Date.now,policy:n,origins:e});r(t).then(h=>h?.bootTopLevel?h.bootTopLevel(u,a):a.settle()).catch(()=>a.settle())}var to="modulepreload",ro=function(t){return"/"+t},no={},oo=function(e){return e.pathname.endsWith(".css")},ao=function(e,r,a){if(r in e)return e[r];const n=a();if(!n){e[r]=void 0;return}const i=n.then(()=>{e[r]=void 0},l=>{throw e[r]=void 0,l});return e[r]=i,i},On=function(e,r,a){let n=Promise.resolve();function i(l){const u=new Event("vite:preloadError",{cancelable:!0});if(u.payload=l,window.dispatchEvent(u),!u.defaultPrevented)throw l}return n.then(l=>{for(const u of l||[])u.status==="rejected"&&i(u.reason);return e().catch(i)})},Pn=window===top,$t=Object.getOwnPropertyDescriptor(window,"claude"),Xe=Qr(Pn,window.__FRAME_PREAMBLE?.topLevel,$t?.writable===!1),ft=typeof Xe=="object"&&Xe[0],L=ft?an():on();(function(){const t=Object.defineProperty,e=globalThis,r=["RTCPeerConnection","webkitRTCPeerConnection","RTCDataChannel","RTCIceCandidate","RTCSessionDescription","RTCRtpSender","RTCRtpReceiver"];let a=0;for(let n=0;n<r.length;n++){const i=r[n];try{t(e,i,{value:void 0,writable:!1,configurable:!1})}catch{try{delete e[i]}catch{}try{t(e,i,{value:void 0,writable:!1,configurable:!0})}catch{}}typeof e[i]=="function"&&a++}if(a&&Xe==="framed")try{L.post({__frame_rtc_lockdown_failed:a},"*")}catch{}})();var Yt=1e4,Mn=30,Nn=35e3,Jt=2e3,dt=2e3,Cn=300,Qe=Object.freeze([...window.__FRAME_PREAMBLE?.origins??["https://claude.ai","https://preview.claude.ai"]]),Fn="https://*.";function Xt(t){for(const e of Qe)if(e.endsWith(":*"))try{const r=new URL(t);if(`${r.protocol}//${r.hostname}:*`===e)return!0}catch{}else if(e.startsWith(Fn)){if(In(e.slice(10),t))return!0}else if(t===e)return!0;return!1}function In(t,e){if(!/^[a-z0-9-]+(\.[a-z0-9-]+)+$/.test(t))return!1;let r;try{r=new URL(e)}catch{return!1}if(r.protocol!=="https:"||r.port!==""||r.origin!==e)return!1;const a=r.hostname;if(!a.endsWith(`.${t}`))return!1;const n=a.slice(0,a.length-t.length-1);return/^[a-z0-9-]+$/.test(n)}var xe=Object.freeze({...window.__FRAME_PREAMBLE?.capabilities}),Se=window.__FRAME_PREAMBLE?.transforms,pt=window.__FRAME_PREAMBLE?.comments,ht=window.__FRAME_PREAMBLE?.translate,Me=hr(window.__FRAME_PREAMBLE?.cred),Qt=(()=>{try{const[t]=performance.getEntriesByType("navigation"),e=t?.serverTiming?.find(r=>r.name==="frame-cred-exp");return e!==void 0&&/^\d{1,15}$/.test(e.description)?mr(Number(e.description)):void 0}catch{return}})();function Hn(t){return On(()=>import("/_runtime/"+t),void 0)}var mt=new Set;function Zt(t,e=t){return Hn(t).then(r=>{for(const a in r)return r;if(r)throw mt.add(e),new Error("empty");return r})}var Ze=new Set,er=setTimeout,jn=fetch,Dn=AbortController,qn=800+800*Math.random(),Bn=3e3,et=null,tr=new Map;function rr(t,e){let r=tr.get(t);return r||tr.set(t,r=xn(t,e)),r}function xn(t,e){if(et?.has(t))return Promise.resolve("csp");if(navigator.onLine===!1)return Promise.resolve("offline");const r=new Dn;let a=!1;return er(()=>{a=!0,r.abort()},Bn),jn("/_runtime/"+t,{cache:"reload",signal:r.signal}).then(n=>(r.abort(),n.ok?/javascript/i.test(n.headers.get("content-type")??"")?e instanceof Error&&/:\d+:\d+\)?$/m.test(e.stack??"")?"eval":"served":"mime":"http"),()=>a?"timeout":et?.has(t)?"csp":"net")}function Ne(t){if(!et){const e=et=new Set;try{document.addEventListener("securitypolicyviolation",r=>{const a=/\/_runtime\/([^/?#]+)/.exec(r.blockedURI);a&&r.disposition!=="report"&&e.add(a[1])})}catch{}}return Zt(t).catch(()=>new Promise(e=>er(e,mt.has(t)?0:qn)).then(()=>Zt(t+"?r=1",t)).then(e=>{if(e!==void 0){Ze.add(t);try{rr(t)}catch{}}return e}))}function nr(t,e,r){return{contract:t.contract,changes:new Set(t.changes??[]),flags:new Set(t.flags??[]),capabilities:t.capabilities??{},capBudgets:t.capBudgets??{},brokerGen:t.brokerGen,transforms:new Map,shellOrigin:e,shell:r,mount:Et,pipe:()=>({wrap:(a,n)=>(...i)=>{try{return n(...i)}catch(l){return Promise.reject(l)}}})}}var Ce=null,te=null,ke=[];function or(t,e,r){try{Object.defineProperty(t,e,{value:r,writable:!1,configurable:!1,enumerable:!0})}catch{try{Object.defineProperty(t,e,{value:r,writable:!1,configurable:!0,enumerable:!0})}catch{}}}var vt=!1,yt=!1;function ar(t){if(t.hostBackground===!0)return 0;const e=t.hostBackgroundPaceMs;return typeof e=="number"&&e>0&&e<1/0?e:void 0}function ir(t){const e=document.documentElement;t==="light"||t==="dark"?(e.dataset.theme=t,e.style.colorScheme=t,vt=!0):vt&&(delete e.dataset.theme,e.style.colorScheme="",vt=!1)}function sr(t){const e=document.documentElement.dataset;t==="anthropic"||t==="system"?(e.viewerFont=t,yt=!0):yt&&(delete e.viewerFont,yt=!1)}var _e=new Map,Un=(t,e)=>Array.isArray(t)&&t.includes(e),_t=null;function gt(){let t;const e={u:new Promise(r=>{t=r}),r:r=>{e.done=!0,t(r)},done:!1,nulled:!1};return e}function Ue(t,e){t.nulled=!0,t.ver=e,t.r(null)}function wt(t,e){for(const[r,a]of _e)a.done||(e&&a.asked?e(r,a):Ue(a,t))}function lr(){for(const t of _e.values())if(t.asked&&!t.done)return!0;return!1}var Wn=Object.freeze(Object.assign(Object.create(null),{call:Function.prototype.call,apply:Function.prototype.apply,bind:Function.prototype.bind})),bt=!1,Et=(t,e)=>{let r=_e.get(t);if(r?.nulled&&bt)r=gt(),_e.set(t,r);else if(!r||r.done){r?.nulled&&te&&L.post({__frame_cap_telemetry:{kind:"cap-load-error",cap:t,phase:"install"}},te);return}const a=typeof e=="function"?Object.setPrototypeOf(e,Wn):Object.assign(Object.create(null),e);typeof a.then=="function"&&delete a.then,r.want=void 0,r.r(Object.freeze(a))};function cr(){const t=$t?.value??{};or(window,"claude",t);for(const e of Object.keys(xe)){if(t[e]!==void 0){or(t,e,t[e]);continue}_e.set(e,gt())}if(t.use===void 0){const e=r=>{if(typeof r!="string"||!Object.hasOwn(xe,r))return Promise.resolve(null);let a=_e.get(r);return a?(_t&&(a.nulled||a.want!==void 0)&&(a=_t(r,a)),a.asked=!0,a.u):Promise.resolve(t[r]??null)};try{Object.defineProperty(t,"use",{value:e,writable:!0,configurable:!0,enumerable:!1})}catch{}}return t}function Kn(t){const e=performance.now()+Cn,r=t?"__frameWait":"__frameSize";(window[r]=()=>{(t?Math.abs(innerWidth-t)>1:!innerWidth)&&performance.now()<e&&document.write(`<script src=${URL.createObjectURL(new Blob(["document.currentScript.remove();",r,"()"]))}><\/script>`)})()}if(Xe==="framed"){let t;const e=Se&&Oe.test(Se)?Ne(Se).catch(c=>{t={f:Se,e:c}}):Promise.resolve(void 0),r=c=>{if(c.type==="auxclick"&&c.button!==1)return;const p=c.target,g=p&&p.closest?p.closest("a[href],area[href]"):null;if(!g)return;const M=g.getAttribute("href");if(!M)return;let A;try{A=new URL(M,document.baseURI)}catch{return}if((A.protocol==="http:"||A.protocol==="https:")&&A.origin!==location.origin){c.preventDefault();const X=(g.getAttribute("target")??"").toLowerCase(),q=c.type==="auxclick"||c.metaKey||c.ctrlKey||c.shiftKey||c.altKey||!["","_self","_top","_parent"].includes(X);L.post({__frame_nav:!0,url:A.href,newTab:q},"*")}};addEventListener("click",r,!0),addEventListener("auxclick",r,!0);const a={},n=c=>{c.isTrusted&&(a.pointer=!0)},i=c=>{c.isTrusted&&(a.click=!0)};addEventListener("pointermove",n,{capture:!0,passive:!0}),addEventListener("click",i,{capture:!0,passive:!0});const l={cb:null};addEventListener("keydown",c=>l.cb?.(c),!0);const u={cb:null};addEventListener("keydown",c=>u.cb?.(c));const h=nn();Xr(),e.then(c=>c?.installEscapeForward?.(l,p=>{te&&L.post(p,te)})),e.then(c=>{try{c?.installFocusKeep?.()}catch{}}),e.then(c=>{try{c?.installLightDark?.()}catch{}}),e.then(c=>{if(!c?.wireNav)return;const p=L.port("*");c.wireNav(p,()=>_&&Object.hasOwn(_,"nativeNewTab")?_.nativeNewTab:void 0),removeEventListener("click",r,!0),removeEventListener("auxclick",r,!0),removeEventListener("pointermove",n,!0),removeEventListener("click",i,!0),c.wireEngagement?.(a,p,h)});let b=null;try{b=Sn(Mr(window.name))}catch{}try{const{wide:c}=JSON.parse(window.name);c&&window.credentialless&&Ln(),(c||Me!=="ticket"&&!innerWidth)&&Kn(c)}catch{}const w=document.readyState==="loading"?new Promise(c=>document.addEventListener("DOMContentLoaded",()=>c(),{once:!0})):Promise.resolve();let y="dcl",k=!1;w.then(()=>{k=!0});let S=null,R=null;try{R=Nr(window.name),S=It(null,R)}catch{}const H=cr();let D=null;try{D=en(H,S,{post:(c,p)=>L.post(c,p),dcl:w},R)}catch{}e.then(c=>{try{D&&c?.installHotExtras?.(D)}catch{}});let _=null,oe=null,J=0;const W=L.on((c,p,g,M)=>{Xt(p)&&_r(c)&&(M(),_=c.__frame_init,te=p,W(),j(J),oe?.())});let V;if(Me==="ticket")try{const c=sn(p=>L.line(Qe.filter(g=>!g.includes("*")),p));V=c.readPhoto,Reflect.defineProperty(H,"readAsset",{value:c.readAsset})}catch{}if(Me){const c=Qt===void 0?{__frame_cred:Me}:{__frame_cred:Me,exp:Qt};for(const p of Qe)try{p.includes("*")||L.post(c,p)}catch{}}L.post({__frame_connect:!0},"*");try{D?.afterConnect()}catch{}const K=setTimeout,j=clearTimeout,ce=()=>new Promise(c=>K(c,0));let ae=()=>NaN,ge=()=>[];try{ae=performance.now.bind(performance),ge=performance.getEntriesByType.bind(performance)}catch{}let B=0,Q=null;const O=()=>{try{L.post({__frame_alive:!0},"*"),Q&&!_&&!k&&!lr()&&ae()<Nn&&(Q(),L.post({__frame_init_wait:!0},"*"))}catch{}B=K(O,Jt)},F=()=>j(B);addEventListener("load",F,{once:!0});const x=window.name.includes('"usable":['),$=new Promise(c=>{oe=c;const p=g=>{J=K(()=>{if(g>1){p(g-1);return}Q=null,W(),c()},x?Jt:Yt)};Q=()=>{j(J),p(x?Mn:1)},Q()});O();const ie=new WeakSet;addEventListener("error",c=>{c.target&&ie.add(c.target)},!0);const we=c=>{ke&&ke.length<20&&(ke[ke.length]=c)};addEventListener("error",we),addEventListener("unhandledrejection",we);try{mn(Ht(),Me,()=>{e.then(c=>{try{c?.drawRefusedNotice?.()}catch{}})})}catch{}const se=()=>{let c=[];try{c=[...document.querySelectorAll("link[rel~=stylesheet]:not([rel~=alternate])")].filter(g=>!g.sheet&&!g.disabled&&!ie.has(g)&&g.getAttribute("href")&&URL.canParse(g.href)&&(!g.media||matchMedia(g.media).matches))}catch{}let p=c.length;return p===0?Promise.resolve():new Promise(g=>{try{const M=dt-ae();M>0&&(y="sheets");const A=K(g,M>0?M<dt?M:dt:0),X=()=>{--p===0&&(j(A),g())};for(const q of c)q.addEventListener("load",X,{once:!0}),q.addEventListener("error",X,{once:!0})}catch{g()}})};w.then(()=>{try{b?.restore()}catch{}});const U=Promise.all([$,e]).then(c=>new Promise(p=>{_?.showWhileLoading&&!b?.saved()&&c[1]?.watchFirstView?.(p)})),Re=Promise.all([$,Promise.race([w,U]),e]).then(c=>{if(!_||!te)return;const p=ar(_),g=_.hostOverlays===!0;if(!g&&!p)return;const M=c[2],A=Z=>{try{return Z?.()===!0}catch{return!1}},X={cover:A(M?.declaresCover),..._.hostSides===!0&&{sides:A(M?.declaresSides)},...M?.answerLayoutCheck&&{checks:!0},...A(M?.declaresNoJump)&&{noJump:!0}};if(g&&L.post({__frame_layout:X},te),p===void 0)return;const q=te;return ce().then(se).then(()=>{try{M?.watchBackground?.(Z=>L.post({__frame_layout:{...X,background:Z}},q),p)}catch{}})}),ue={cb:null};L.on((c,p)=>{if(Xt(p)&&gr(c)){try{b?.promoted()}catch{}ue.seen=!0,ue.cb?.()}}),$.then(async()=>{if(!_||!te){ke=void 0,wt();try{D?.onNoInit()}catch{}return}ir(_.theme),sr(_.font),_.hostVisible===!1&&e.then(s=>s?.applyHostVisible?.(!1,h));const c=s=>{s!==void 0&&e.then(m=>m?.applyHostQuiet?.(s,h))};if(c(_.hostQuiet),_.hostKeys!==void 0){const s=te,m=_.hostKeys;e.then(v=>v?.installHostKeyForward?.(u,m,T=>L.post(T,s),L.port(s)))}try{D?.onInit(_.hot,te)}catch{}const p=te,g=L.port(p),M=(s,m)=>L.post({__frame_cap_telemetry:{kind:"cap-load-error",cap:s,phase:m}},p),A=(s,m)=>mt.has(s)?"empty":m,X=(s,m,v)=>{new Promise(T=>T(rr(m,v))).then(T=>M(s,A(m,T)),()=>M(s,A(m)))},q=(s,m)=>L.post({__frame_cap_recovered:{cap:s,phase:A(m)}},p);let Z=_.brokerGen;const fe=()=>D?.boot.ver??"",de=fe(),Te=(s,m)=>{const v=fe();j(m.t),m.sent=!0,m.want=v,m.t=K(()=>{m.done||(m.sent=!1,Ue(m,v))},Yt),L.post({__frame_cap_want:!0,cap:s,ver:v},p)},tt=(s,m)=>{const v=_e.get(s.cap),T=xe[s.cap];if(!m||!v||v.done||v.want!==s.ver||!Oe.test(T))return;if(j(v.t),v.want=void 0,Z=s.brokerGen??Z,s.ver!==fe()){Te(s.cap,v);return}if(!s.grant||s.cap==="network"){Ue(v,s.ver);return}const Y=Ce,z=Ce={...Y,capabilities:{...Y.capabilities,[s.cap]:s.grant},capBudgets:{...Y.capBudgets,[s.cap]:{...Y.capBudgets[s.cap],...s.budgets}}};Ne(T).then(he=>{Ze.has(T)&&q(s.cap,T),z.brokerGen=Z,bt=!0;try{he?.install?.(z)}catch{M(s.cap,"install")}finally{bt=!1}},he=>X(s.cap,T,he)).then(()=>{v.done||Ue(v,s.ver)})};let We=!1,Fe=!1;L.on((s,m,v)=>{if(m!==p)return;try{if(D?.onShell(s))return}catch{}if(br(s)&&ir(s.__frame_theme.theme),Er(s)&&sr(s.__frame_font.font),Wr(s)&&tt(s,v),v&&Kr(s)&&(Z=s.brokerGen??Z),wr(s)){const z=s.__frame_host_visible.visible;e.then(he=>he?.applyHostVisible?.(z,h))}v&&c(s?.__frame_host_quiet),s?.__frame_native_new_tab_off&&delete _?.nativeNewTab,s?.__frame_layout_check&&e.then(z=>z?.answerLayoutCheck?.(s,he=>L.post({__frame_layout_verdict:he},p)));const T=s?.__fc_mode;T&&typeof T=="object"&&!We&&pt&&Oe.test(pt)&&(We=!0,Ne(pt).then(z=>z.install?.(p,T.on===!0,g)).catch(()=>{}));const Y=s?.__ft_cmd;Y&&typeof Y=="object"&&!Fe&&ht&&Oe.test(ht)&&(Fe=!0,Ne(ht).then(z=>z.install?.(p,Y,g)).catch(()=>{}))});const Ke=Object.keys(_.capabilities??{}),Ie=Ke.filter(s=>Object.hasOwn(xe,s)).map(s=>[s,xe[s]]).filter(s=>typeof s[1]=="string"&&Oe.test(s[1])),le=p;let Le=!1,Ae=()=>{};const ze=new Promise(s=>{Ae=()=>{Le=!0,s()}}),He=()=>(Le||(y="caps"),ze),Ge=S!==null||Pt(_.hot)||_.hostVisible===!1||_.hostOverlays===!0;k&&(y="init");const Ve=ar(_)!==void 0;U.then(()=>Re).then(()=>k||L.post({__frame_first_view:!0},le));const rt=w.then(()=>(Ve&&He(),Ve?Re:void 0)).then(()=>Ge?He():ce()).then(se).then(()=>{let s=!0;try{s=Ge||lr()}catch{}return s?He():void 0}).then(()=>{F();const s=vr(ge,ae);let m=!1;try{m=!b?.short()&&!location.hash&&!document.querySelector("iframe,video,object,embed")&&![...document.querySelectorAll("script")].some(v=>v.src&&v.async)&&[...document.querySelectorAll("img")].every(v=>v.complete)}catch{}L.post(s?{__frame_ready:!0,nav:s,gate:y,steady:m}:{__frame_ready:!0,gate:y,steady:m},le),e.then(v=>{v?.installSizeReporter?.(le,ue,g),v?.installPaintReporter?.(g),v?.installDrawnReporter?.(g,_?.drawnAtRest===!0)}),e.then(v=>{try{v?.installTabStop?.(T=>L.post(T,le))}catch{}})}),St=await Promise.allSettled(Ie.map(([,s])=>Ne(s))),pe=await e;if(pe?.buildBoot||(t?X("_transforms",t.f,t.e):M("_transforms")),pe?.buildBoot)try{Ce=pe.buildBoot(_,pe.TRANSFORMS??{},{shellOrigin:le,mount:Et,shell:g,kept:ke},s=>L.post({__frame_cap_telemetry:s},le))}catch{M("_transforms","install"),Ce=nr(_,le,g)}else Ce=nr(_,le,g);ke=void 0,pe?.buildBoot&&Se&&Ze.has(Se)&&q("_transforms",Se);const re=Ce;re.brokerGen=Z;try{V&&(re.readPhoto=V)}catch{}try{pe?.installAnchorMirror?.(g)}catch{}St.forEach((s,m)=>{const[v,T]=Ie[m];if(s.status!=="fulfilled"){X(v,T,s.reason);return}Ze.has(T)&&q(v,T);try{s.value?.install?.(re)}catch{M(v,"install")}});const je=_.capWants===!0,$e=_.usable,be=s=>!!fe()&&Un($e,s)&&!Ke.includes(s);je&&(_t=(s,m)=>{const v=fe();if(!v)return m;if(!m.nulled)return m.want!==v&&Te(s,m),m;if(v===m.ver&&(m.sent||!be(s)))return m;const T=gt();return _e.set(s,T),Te(s,T),T}),wt(de,je?(s,m)=>fe()!==de||be(s)?Te(s,m):Ue(m,de):void 0),Ae(),await rt})}else ft&&(cr(),An(ft,Qe,Ne,{settle:wt,mount:Et}))})();</script><!-- /frame-runtime -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TRG Kappaphycus Unhas</title>
+<meta name="claude:search" content="Situs penelitian Thematic Research Group Universitas Hasanuddin 2026 tentang kajian transkriptomik kualitas karaginan pada rumput laut Kappaphycus di Takalar. Pengunjung membaca ringkasan, desain sampel interaktif, alur metode RNA-Seq dan microRNA, peta jalan, jadwal, anggaran, profil tim, luaran, glosarium, dan pustaka. Tampilan merah marun dan emas khas Unhas dengan panorama tali budidaya rumput laut. Mirip laman proyek riset universitas atau microsite laboratorium.">
+<meta name="description" content="Kajian Transkriptomik terhadap Kualitas Karaginan selama Siklus Budidaya Kappaphycus sp. di Perairan Kabupaten Takalar. Thematic Research Group Universitas Hasanuddin 2026.">
+<meta name="theme-color" content="#5E0914">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: formal and confident, a university research group that is proud of its sea
+   IDEA: one cultivation cycle read as a time series; six sampling points recur as a six-cell heat strip
+   PICTURE: panoramic longline in a maroon sea, six Kappaphycus clumps growing T1 to T6, candidate expression curves ending in an open question
+   COLOUR and TYPE: Unhas maroon leads, gold accents, sea green only for living things; Plus Jakarta Sans 800 and 400, mono only for tool names
+   LAYOUT: full-bleed hero with panorama and figures, alternating bands, sticky section nav above 900px, everything stacks below 600px */
+:root{color-scheme:light dark;
+--m9:#24030A;--m8:#3D0610;--m7:#5E0914;--m6:#7E0C18;--m5:#A3111E;--m4:#C8202D;
+--gold:#F2B705;--gold2:#FFD45C;--sea:#0F6B5F;--sea2:#2FB59C;
+--bg:light-dark(#FFFFFF,#13070A);--bg2:light-dark(#FAF2F1,#1A0A0E);--card:light-dark(#FFFFFF,#210D12);
+--ink:light-dark(#22090E,#F7ECEC);--ink2:light-dark(#5E474B,#CDB8BB);--line:light-dark(#EEDCDB,#3D1C23);
+--acc:light-dark(#8E0E1A,#FF7F88);--gtx:light-dark(#8A5F00,#F5C54F);--stx:light-dark(#0D6156,#62D4BC);
+--soft:light-dark(#F6E7E6,#2A1117);--sh:0 1px 2px rgb(60 5 12/.06),0 14px 34px -16px rgb(60 5 12/.28)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.62 "Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--acc)}
+i.sp,em{font-style:italic}
+h1,h2,h3,h4{margin:0;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(28px,3.3vw,44px);font-weight:800;letter-spacing:-.022em;max-width:24ch}
+h3{font-size:19px;font-weight:700;letter-spacing:-.01em;line-height:1.25}
+p{margin:0 0 14px}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(52px,6.5vw,104px) max(5vw,16px)}
+.alt{background:var(--bg2)}
+.lab{display:inline-flex;align-items:center;gap:10px;font-size:14.5px;font-weight:700;color:var(--acc);margin-bottom:14px}
+.lab::before,.strip{content:"";width:42px;height:8px;border-radius:2px;flex:none;background:linear-gradient(90deg,#FFD45C 0 16.6%,#F2B705 0 33.3%,#E8742A 0 50%,#C8202D 0 66.6%,#A3111E 0 83.3%,#5E0914 0)}
+.head{margin-bottom:clamp(28px,4vw,48px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);column-gap:clamp(24px,5vw,72px);align-items:end}
+.head>*{grid-column:1}.head .lab{justify-self:start}.head>.intro{grid-column:2;grid-row:1/3;margin:0;align-self:end;padding-bottom:4px}
+.intro{max-width:68ch;color:var(--ink2);font-size:17px;margin:16px 0 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,2.2vw,26px);box-shadow:var(--sh)}
+.grid{display:grid;gap:clamp(14px,2vw,22px)}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.ico{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.badge{display:inline-grid;place-items:center;width:46px;height:46px;border-radius:13px;color:#fff;background:linear-gradient(135deg,var(--m4),var(--m7));box-shadow:0 8px 18px -10px var(--m5);margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chip{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;font-size:14px;font-weight:600;background:var(--soft);color:var(--ink);border:1px solid var(--line)}
+.chip .ico{width:17px;height:17px;color:var(--acc)}
+.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,monospace;font-size:13.5px}
+.muted{color:var(--ink2)}.small{font-size:14px}.note{font-size:13.5px;color:var(--ink2);margin-top:14px}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 20px;border-radius:12px;font-weight:700;text-decoration:none;font-size:15.5px;border:0}
+.btn.gold{background:linear-gradient(135deg,#FFD45C,#F2B705 55%,#E09A00);color:#3D0610;box-shadow:0 12px 26px -12px rgba(242,183,5,.8)}
+.btn.ghost{color:#FFF3EE;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.06)}
+.btn:hover{filter:brightness(1.06)}
+.seg{display:inline-flex;padding:4px;border-radius:12px;background:var(--soft);border:1px solid var(--line);gap:4px}
+.seg button,.tog{min-height:40px;padding:0 14px;border-radius:9px;border:0;background:transparent;font-weight:700;font-size:14.5px;color:var(--ink2)}
+.seg button[aria-selected=true],.seg button[aria-pressed=true]{background:linear-gradient(135deg,var(--m4),var(--m7));color:#fff}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.tgs{display:flex;flex-wrap:wrap;gap:6px}
+.tgs button{min-height:40px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);font-weight:700;font-size:14.5px;color:var(--ink2)}
+.tgs button[aria-pressed=true]{background:linear-gradient(135deg,var(--m4),var(--m7));border-color:transparent;color:#fff}
+.tgs button[aria-pressed=true] .muted{color:rgba(255,255,255,.78)}
+
+/* header */
+.top{position:relative;z-index:60;background:linear-gradient(90deg,#3D0610,#5E0914 50%,#3D0610);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+.top .in{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:18px;padding:8px max(5vw,16px)}
+@media(min-width:1340px){.top .in{padding-inline:0}}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;flex:none}
+.brand img{width:30px;height:auto;display:block}
+.brand b{font-weight:800;font-size:15px;display:block;line-height:1.15}.brand small{font-size:12.5px;color:#F6C9C4;display:block;line-height:1.2}
+.top nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;flex:1;mask-image:linear-gradient(90deg,#000 92%,transparent)}
+.top nav::-webkit-scrollbar{display:none}
+.top nav a{flex:none;color:rgba(255,236,232,.8);text-decoration:none;font-size:14px;font-weight:600;padding:0 11px;border-radius:9px;min-height:40px;display:flex;align-items:center}
+.top nav a:hover{color:#fff;background:rgba(255,255,255,.06)}
+.top nav a[aria-current]{background:rgba(255,212,92,.16);color:#FFD45C}
+.prog{position:absolute;left:0;bottom:-1px;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,#FFD45C,#F2B705,#C8202D)}
+@media(min-width:901px){.top{position:sticky;top:0}}
+@media(max-width:900px){.top .in{flex-wrap:wrap;gap:6px 14px;padding-bottom:4px}.top nav{flex-basis:100%;margin-inline:calc(-1*max(5vw,16px));padding-inline:max(5vw,16px)}}
+
+/* hero */
+.hero{position:relative;color:#FFF4F0;padding:clamp(24px,3vw,44px) max(5vw,16px) 0;overflow:hidden;
+background:radial-gradient(1100px 520px at 88% -12%,rgba(242,183,5,.26),transparent 62%),radial-gradient(900px 640px at -5% 0%,rgba(200,32,45,.6),transparent 62%),linear-gradient(180deg,#7E0C18 0%,#5E0914 36%,#3D0610 68%,#24030A 100%)}
+.hg{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);column-gap:clamp(24px,4vw,56px);grid-template-areas:"t m" "b m" "p p" "c c" "s s"}
+.ht{grid-area:t}.hb2{grid-area:b}.hg .meta{grid-area:m;align-self:end}.hg .pano{grid-area:p}.hg .cap{grid-area:c}.hg .stats{grid-area:s}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;font-size:13.5px;font-weight:600;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);color:#FFE6B3}
+.hero h1{font-size:clamp(29px,3.3vw,46px);font-weight:800;letter-spacing:-.026em;line-height:1.06;max-width:28ch}
+.lead{font-size:clamp(16.5px,1.35vw,18.5px);max-width:64ch;color:rgba(255,240,235,.86);margin:16px 0 0}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.meta{margin:0;padding:22px;border-radius:18px;border:1px solid rgba(255,212,92,.28);background:linear-gradient(160deg,rgba(255,255,255,.1),rgba(255,255,255,.02));backdrop-filter:blur(6px);display:grid;gap:14px}
+.meta dt{font-size:13px;color:rgba(255,225,215,.7);font-weight:600}
+.meta dd{margin:2px 0 0;font-weight:700;font-size:15.5px;line-height:1.35}
+.pano{position:relative;height:clamp(250px,25vw,370px);margin:clamp(14px,2vw,24px) calc(50% - 50vw) 0}
+.pano svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.cap{font-size:13.5px;color:rgba(255,232,224,.72);margin:6px 0 0;max-width:80ch}
+.stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:clamp(22px,3vw,34px);border-top:1px solid rgba(255,255,255,.14)}
+.stat{padding:20px 18px 26px 0}
+.stat+.stat{padding-left:18px;border-left:1px solid rgba(255,255,255,.1)}
+.stat b{display:block;font-size:clamp(28px,3vw,40px);font-weight:800;letter-spacing:-.02em;line-height:1;color:#FFD45C;white-space:nowrap}
+.stat span{display:block;font-weight:700;margin-top:8px;font-size:15px}
+.stat small{display:block;color:rgba(255,226,216,.7);font-size:13.5px;margin-top:2px}
+.clump{transform-box:view-box}
+.anim .clump{animation:grow 1.7s cubic-bezier(.2,.75,.25,1) both}
+@keyframes grow{from{transform:scale(.06);opacity:0}to{transform:scale(1);opacity:1}}
+@media(prefers-reduced-motion:reduce){.anim .clump{animation:none}html{scroll-behavior:auto}}
+
+/* ringkasan */
+.sum{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.sum .txt p{font-size:17px}
+.nov{border:2px solid transparent;border-radius:20px;padding:clamp(20px,2.4vw,28px);background:linear-gradient(var(--card),var(--card)) padding-box,linear-gradient(135deg,#F2B705,#C8202D 55%,#5E0914) border-box;box-shadow:var(--sh)}
+.nov h3{margin-bottom:10px}
+.facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px;margin:20px 0 0;font-size:15px}
+.facts dt{color:var(--ink2);font-weight:600}.facts dd{margin:0;font-weight:700}
+
+/* latar */
+.prob .card p{margin:8px 0 0;color:var(--ink2)}
+.snap{margin-top:clamp(22px,3vw,32px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(18px,3vw,40px);align-items:center}
+.bars{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;align-items:end;height:220px;padding:0 4px;border-bottom:2px solid var(--line)}
+.bar{position:relative;height:100%;display:flex;align-items:flex-end;justify-content:center}
+.bar i{display:block;width:100%;max-width:46px;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,#F2B705,#C8202D 70%,#7E0C18);transition:height .5s ease,opacity .4s}
+.bar.off i{opacity:0}
+.bar.off::after{content:"?";position:absolute;bottom:8px;left:50%;translate:-50% 0;width:min(46px,100%);height:64px;border:2px dashed var(--line);border-radius:8px;display:grid;place-items:center;font-weight:800;color:var(--ink2)}
+.tl{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;text-align:center;font-weight:700;font-size:14px;margin-top:8px;color:var(--ink2)}
+.snapcap{min-height:4.8em;margin-top:14px}
+
+/* karaginan */
+.kap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(16px,2.5vw,26px)}
+.tax{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:12px 0 16px}
+.tax .t{padding:5px 11px;border-radius:8px;background:var(--soft);font-weight:700;font-size:14px}.tax .tg2{display:inline-flex;align-items:center;gap:6px}
+.tax .ico{width:16px;height:16px;color:var(--ink2)}
+.mini{float:right;width:120px;height:120px;margin:-6px -6px 6px 12px}
+.ktabs{margin:14px 0 6px}
+.chain{width:100%;height:auto;display:block;margin:10px 0 6px}
+.params{margin-top:clamp(18px,2.5vw,26px)}
+.param{position:relative;padding:18px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
+.param h4{font-size:16.5px;font-weight:700;margin-bottom:6px;display:flex;align-items:center;gap:8px}
+.param p{margin:0;font-size:14.5px;color:var(--ink2)}
+.param .tag{position:absolute;top:14px;right:14px;font-size:12.5px;font-weight:700;padding:3px 9px;border-radius:999px;background:light-dark(#E3F4EF,#0F2E29);color:var(--stx)}
+.param.key{background:linear-gradient(150deg,light-dark(#FFF8E6,#2A1C08),var(--card) 60%);border-color:light-dark(#F1D38A,#5A4413)}
+.ind{margin-top:22px;display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+
+/* tujuan */
+.obj .card{display:flex;flex-direction:column}
+.obj .card p{color:var(--ink2);margin:8px 0 16px}
+.obj .out{margin-top:auto;padding-top:12px;min-height:calc(12px + 4.7em);border-top:1px dashed var(--line);font-size:14px;color:var(--ink2)}
+.obj .out b{color:var(--ink);display:block}
+
+/* desain */
+.mx{display:grid;grid-template-columns:minmax(280px,340px) minmax(0,1fr);gap:clamp(18px,3vw,36px);align-items:start}
+.fgroup{margin-bottom:18px}
+.fgroup h4{font-size:14px;font-weight:700;color:var(--ink2);margin-bottom:8px}
+.count{font-size:clamp(40px,5vw,60px);font-weight:800;letter-spacing:-.03em;line-height:1;color:var(--acc)}
+.count small{font-size:16px;color:var(--ink2);font-weight:600;letter-spacing:0;margin-left:6px}
+.pick{margin-top:14px;padding:12px 14px;border-radius:12px;background:var(--soft);font-size:14.5px;min-height:3.2em}
+.locs{display:grid;gap:14px}
+.loc{padding:14px 16px 16px;border-radius:16px;border:1px solid var(--line);background:var(--card)}
+.loc h4{font-size:15px;font-weight:700;margin-bottom:10px;display:flex;justify-content:space-between;gap:10px}
+.loc h4 span{color:var(--ink2);font-weight:600}
+.cells{display:grid;grid-template-columns:62px repeat(6,minmax(0,1fr));gap:6px;align-items:center}
+.cells .hd{font-size:13px;font-weight:700;color:var(--ink2);text-align:center}
+.cells .rl{font-size:13.5px;font-weight:700}
+.cell{height:32px;border-radius:8px;border:0;padding:0;transition:opacity .25s,transform .2s;box-shadow:inset 0 -3px 0 rgba(0,0,0,.14)}
+.cell.dim{opacity:.16;filter:grayscale(1)}
+.cell:hover{transform:translateY(-2px)}
+.cell[aria-pressed=true]{outline:3px solid var(--ink);outline-offset:2px}
+.sub2{margin-top:clamp(20px,3vw,32px)}
+.steps{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:12px;counter-reset:s}
+.steps li{position:relative;padding-left:42px;min-height:30px;font-size:15px;padding-top:3px}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:13.5px;color:#3D0610;background:linear-gradient(135deg,#FFD45C,#F2B705)}
+
+/* metode */
+.stp{display:grid;grid-template-columns:minmax(220px,290px) minmax(0,1fr);gap:clamp(16px,2.5vw,28px);align-items:start}
+.stl{display:grid;gap:6px}
+.stl button{display:flex;align-items:center;gap:12px;text-align:left;min-height:48px;padding:8px 14px;border-radius:12px;border:1px solid transparent;background:transparent;font-weight:700;font-size:15px;color:var(--ink2)}
+.stl button i{font-style:normal;width:28px;height:28px;flex:none;border-radius:50%;display:grid;place-items:center;font-size:13px;background:var(--soft);color:var(--ink)}
+.stl button[aria-selected=true]{background:var(--card);border-color:var(--line);color:var(--ink);box-shadow:var(--sh)}
+.stl button[aria-selected=true] i{background:linear-gradient(135deg,var(--m4),var(--m7));color:#fff}
+.stpanel h3{font-size:clamp(22px,2.2vw,28px);margin-bottom:12px}
+.stpanel .outp{margin-top:18px;padding:14px 16px;border-radius:12px;background:linear-gradient(135deg,light-dark(#FFF6E0,#2A1C08),light-dark(#FDEDEC,#2A1015));font-size:15px}
+.stpanel .outp b{color:var(--acc)}
+.pipe{margin-top:clamp(22px,3vw,34px)}
+.flow{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch;margin-top:14px}
+.node{flex:1 1 120px;padding:12px 14px;border-radius:14px;background:var(--card);border:1px solid var(--line);position:relative}
+.node b{display:block;font-size:15px}
+.node span{display:block;font-size:13.5px;line-height:1.35;color:var(--ink2);margin-top:3px}
+.node.tool b{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:14px;color:var(--acc)}
+.crit{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;align-items:center}
+.crit .k{padding:8px 14px;border-radius:10px;background:linear-gradient(135deg,var(--m5),var(--m7));color:#fff;font-weight:700;font-size:14.5px}
+.tools2{margin-top:clamp(18px,2.5vw,26px)}
+.fig{position:relative;min-height:300px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.legend{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:14px;margin-top:10px}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.legend i{width:11px;height:11px;border-radius:50%;display:inline-block}
+.calc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}
+.calc label{display:grid;gap:5px;font-size:14px;font-weight:600;color:var(--ink2)}
+.calc input{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+.res{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;padding:16px;border-radius:14px;background:linear-gradient(135deg,var(--m6),var(--m8));color:#fff}
+.res b{font-size:clamp(34px,4vw,48px);font-weight:800;letter-spacing:-.02em;color:#FFD45C;line-height:1}
+.res span{font-size:15px}
+.res small{flex-basis:100%;font-size:13.5px;color:rgba(255,228,220,.8)}
+.formula{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:13.5px;padding:1px 7px;border-radius:6px;background:var(--soft);white-space:nowrap}
+
+/* roadmap */
+.dark{background:radial-gradient(900px 400px at 100% 0%,rgba(242,183,5,.18),transparent 60%),linear-gradient(160deg,#5E0914,#3D0610 55%,#24030A);color:#FFF2EE}
+.dark .lab{color:#FFD45C}.dark .intro,.dark .muted{color:rgba(255,232,224,.78)}
+.road{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,24px);padding-top:34px}
+.road::before{content:"";position:absolute;left:12px;right:12px;top:10px;height:4px;border-radius:4px;background:linear-gradient(90deg,#FFD45C,#F2B705 35%,#C8202D 70%,rgba(200,32,45,.3))}
+.stage{position:relative;padding:22px;border-radius:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14)}
+.stage::before{content:"";position:absolute;top:-30px;left:20px;width:16px;height:16px;border-radius:50%;background:#FFD45C;box-shadow:0 0 0 5px rgba(255,212,92,.2)}
+.stage.now{background:linear-gradient(160deg,rgba(255,212,92,.16),rgba(255,255,255,.04));border-color:rgba(255,212,92,.5)}
+.stage .yr{font-weight:800;font-size:15px;color:#FFD45C}
+.stage h3{margin:6px 0 12px;color:#fff}
+.stage ul{margin:0;padding-left:18px;font-size:15px;color:rgba(255,236,230,.88)}
+.stage li{margin-bottom:5px}
+.stage .res2{margin-top:14px;padding-top:12px;border-top:1px dashed rgba(255,255,255,.2);font-size:14.5px;color:rgba(255,236,230,.85)}
+.stage .now-tag{position:absolute;top:18px;right:18px;font-size:12.5px;font-weight:800;padding:4px 10px;border-radius:999px;background:#FFD45C;color:#3D0610}
+.align{margin-top:clamp(26px,3.5vw,40px)}
+.dark .chip{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.16);color:#FFF1EC}
+.dark .chip .ico{color:#FFD45C}
+
+/* jadwal */
+.gantt{min-width:780px;display:grid;grid-template-columns:minmax(220px,1.6fr) repeat(12,minmax(0,1fr));border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card)}
+.gantt>div{padding:10px 8px;border-bottom:1px solid var(--line);font-size:14px;display:flex;align-items:center}
+.gantt .gh{background:linear-gradient(90deg,var(--m7),var(--m5));color:#fff;font-weight:700;justify-content:center;font-size:13.5px}
+.gantt .gh:first-child{justify-content:flex-start;padding-left:16px}
+.gantt .gn{font-weight:600;padding-left:16px;line-height:1.35}
+.gantt .gc{justify-content:center;border-left:1px dashed var(--line);padding:10px 3px}
+.gantt .gb{align-self:center;height:20px;margin:0 6px;border-radius:999px;background:linear-gradient(90deg,#FFD45C,#F2B705 30%,#C8202D);box-shadow:0 6px 14px -8px #A3111E;z-index:1;padding:0;border:0;color:#3D0610;font-size:12px;font-weight:800;justify-content:flex-start;padding-left:10px;white-space:nowrap}
+.gantt .last{border-bottom:0}
+.next{margin-top:16px}
+.scroll{overflow-x:auto}
+
+/* anggaran */
+.bud{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(14px,2vw,22px);align-items:stretch}
+.btab{margin-top:clamp(14px,2vw,22px)}
+.top10{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:9px}
+.top10 li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;font-size:14.5px;align-items:center}
+.top10 li>span:first-child{font-weight:600}
+.top10 .m{grid-column:1/-1;height:8px;border-radius:9px;background:var(--soft);overflow:hidden}
+.top10 .m i{display:block;height:100%;border-radius:9px}
+td small.vu{display:none;color:var(--ink2);font-size:12.5px;margin-top:2px}
+.total{font-size:clamp(40px,5.4vw,66px);font-weight:800;letter-spacing:-.03em;line-height:1;color:var(--acc);white-space:nowrap}
+.stack-bar{display:flex;height:22px;border-radius:999px;overflow:hidden;margin:20px 0 16px;box-shadow:inset 0 0 0 1px var(--line)}
+.stack-bar i{display:block;height:100%}
+.leg{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.leg li{display:grid;grid-template-columns:14px minmax(0,1fr) auto auto;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+.leg li i{width:14px;height:14px;border-radius:4px}
+.leg li .p{color:var(--ink2);font-size:14px;min-width:4.2em;text-align:right}
+.insight{margin-top:18px;padding:16px;border-radius:14px;background:var(--soft);font-size:15px}
+.insight b{color:var(--acc)}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{padding:10px 10px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13.5px;color:var(--ink2);font-weight:700}
+td.r,th.r{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+tr.grp td{background:var(--soft);font-weight:800;color:var(--acc)}
+tr.tot td{font-weight:800;border-bottom:0}
+
+/* tim */
+.tf{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:20px}
+.hours{font-size:15px;color:var(--ink2)}.hours b{color:var(--ink);font-size:18px}
+.team{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.mem{display:flex;flex-direction:column;gap:12px}
+.mem .top2{display:flex;gap:14px;align-items:center}
+.mem.lead-c{border:2px solid transparent;background:linear-gradient(var(--card),var(--card)) padding-box,linear-gradient(135deg,#F2B705,#C8202D 55%,#5E0914) border-box}
+.av{width:54px;height:54px;flex:none;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:17px;color:#fff;background:linear-gradient(135deg,#C8202D,#5E0914);box-shadow:0 0 0 3px var(--card),0 0 0 5px #F2B705}
+.av.usc{background:linear-gradient(135deg,#2FB59C,#0F6B5F);box-shadow:0 0 0 3px var(--card),0 0 0 5px #2FB59C}
+.av.mhs{background:linear-gradient(135deg,#F2B705,#E8742A);color:#3D0610;box-shadow:0 0 0 3px var(--card),0 0 0 5px #E8742A}
+.mem h3{font-size:16.5px}
+.mem .role{font-size:13.5px;font-weight:700;color:var(--acc)}
+.mem .fld{font-size:14px;color:var(--ink2);margin:0}
+.mem .hb{margin-top:auto}
+.hb{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;font-size:13.5px;color:var(--ink2)}
+.hb>span:first-child{height:7px;border-radius:9px;background:var(--soft);overflow:hidden}
+.hb>span:first-child i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,#F2B705,#C8202D)}
+.mem .more{min-height:42px;border-radius:10px;border:1px solid var(--line);background:transparent;font-weight:700;font-size:14.5px;color:var(--acc);display:flex;align-items:center;justify-content:center;gap:8px}
+.mem .more:hover{background:var(--soft)}
+dialog{width:min(720px,calc(100vw - 24px));max-height:calc(100dvh - 24px);border:0;padding:0;border-radius:22px;background:var(--card);color:var(--ink);box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+dialog::backdrop{background:rgba(36,3,10,.6);backdrop-filter:blur(3px)}
+.dh{display:flex;gap:16px;align-items:center;padding:22px 22px 18px;background:linear-gradient(135deg,#7E0C18,#3D0610);color:#fff}
+.dh .av{box-shadow:0 0 0 3px #3D0610,0 0 0 5px #F2B705}
+.dh h3{font-size:20px;color:#fff}.dh p{margin:4px 0 0;font-size:14.5px;color:rgba(255,230,222,.85)}
+.dh .x{margin-left:auto;align-self:flex-start;width:44px;height:44px;flex:none;border-radius:12px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;display:grid;place-items:center}
+.db{padding:20px 22px 24px;overflow:auto;max-height:calc(100dvh - 160px)}
+.db h4{font-size:15px;font-weight:800;color:var(--acc);margin:18px 0 8px}
+.db h4:first-child{margin-top:0}
+.db ul{margin:0;padding-left:18px;font-size:15px}.db li{margin-bottom:6px}
+.collab{margin-top:clamp(28px,4vw,44px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(18px,3vw,36px);align-items:center}
+.arc{position:relative;height:190px}
+.arc svg{position:absolute;inset:0;width:100%;height:100%}
+
+/* fasilitas */
+.f2l{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;position:relative}
+.f2l .card{position:relative}
+.f2l .card h3{font-size:17px;margin-bottom:6px}
+.f2l .card p{font-size:14.5px;color:var(--ink2);margin:0}
+.f2l .card:not(:last-child)::after{content:"";position:absolute;right:-12px;top:50%;width:12px;height:2px;background:linear-gradient(90deg,#F2B705,#C8202D)}
+.eq{margin-top:clamp(18px,2.5vw,26px)}
+
+/* luaran */
+.must{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vw,22px)}
+.must .card{position:relative;overflow:hidden}
+.must .kind{display:inline-block;font-size:13px;font-weight:800;padding:4px 11px;border-radius:999px;margin-bottom:12px;color:#fff;background:linear-gradient(135deg,var(--m4),var(--m7))}
+.must .kind.t{background:linear-gradient(135deg,#F2B705,#E8742A);color:#3D0610}
+.must h3{font-size:clamp(19px,1.8vw,23px);margin-bottom:8px}
+.must p{color:var(--ink2);margin:0}
+.outs{margin-top:clamp(16px,2.4vw,24px);grid-template-columns:repeat(4,minmax(0,1fr))}
+.outs .card{display:flex;gap:12px;align-items:flex-start;padding:16px}
+.outs .card .ico{color:var(--acc);margin-top:2px}
+.outs .card span{font-weight:600;font-size:15px;line-height:1.4}
+.sdg{margin-top:clamp(22px,3vw,34px)}
+.sd{border-radius:18px;padding:20px;color:#fff;min-height:170px;display:flex;flex-direction:column}
+.sd b{font-size:44px;font-weight:800;line-height:1;letter-spacing:-.03em}
+.sd h4{font-size:17px;margin:8px 0 8px}
+.sd p{font-size:14.5px;margin:auto 0 0;color:rgba(255,255,255,.9)}
+
+/* glosarium & pustaka */
+.gs{display:flex;align-items:center;gap:10px;max-width:460px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);margin-bottom:18px}
+.gs .ico{color:var(--ink2)}
+.gs input{flex:1;font:inherit;font-size:16px;min-height:46px;border:0;background:transparent;color:var(--ink);outline:0}
+.gl{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+details{border:1px solid var(--line);border-radius:14px;background:var(--card)}
+summary{cursor:pointer;list-style:none;padding:14px 16px;font-weight:700;display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:20px;color:var(--acc);font-weight:600;line-height:1}
+details[open] summary::after{content:"−"}
+details p{padding:0 16px 14px;margin:0;color:var(--ink2);font-size:15px}
+.empty{padding:18px;border-radius:14px;border:1px dashed var(--line);color:var(--ink2)}
+.refs{list-style:none;margin:0;padding:0;display:grid;gap:10px;counter-reset:r}
+.refs li{display:grid;grid-template-columns:36px minmax(0,1fr) auto;gap:12px;align-items:start;padding:14px 16px;border-radius:14px;background:var(--card);border:1px solid var(--line);font-size:15px}
+.refs li::before{counter-increment:r;content:counter(r);width:32px;height:32px;border-radius:10px;display:grid;place-items:center;font-weight:800;font-size:14px;background:var(--soft);color:var(--acc)}
+.cp{min-height:40px;min-width:44px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:transparent;font-size:13.5px;font-weight:700;color:var(--ink2);display:flex;align-items:center;gap:6px}
+.cp .ico{width:16px;height:16px}
+
+/* footer */
+footer{background:linear-gradient(160deg,#3D0610,#24030A 70%);color:#FBE9E5;padding:clamp(44px,5vw,72px) max(5vw,16px) 28px}
+.fg{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(24px,4vw,48px)}
+.fb{display:flex;gap:14px;align-items:flex-start}
+.fb img{width:54px;height:auto}
+.fb b{display:block;font-size:17px;line-height:1.3}
+footer h4{font-size:14.5px;color:#FFD45C;margin-bottom:12px}
+footer p,footer li{font-size:14.5px;color:rgba(251,233,229,.82)}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+footer a{color:#FFE7C2}
+.fend{margin-top:36px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;font-size:13.5px;color:rgba(251,233,229,.6)}
+.totop{position:fixed;right:16px;bottom:16px;z-index:70;width:48px;height:48px;border-radius:14px;border:0;display:grid;place-items:center;color:#3D0610;background:linear-gradient(135deg,#FFD45C,#F2B705);box-shadow:0 12px 26px -10px rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .3s}
+.totop.on{opacity:1;pointer-events:auto}
+
+@media(max-width:1000px){.g4,.outs{grid-template-columns:repeat(2,minmax(0,1fr))}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}.stat:nth-child(4){border-left:0;padding-left:0}.f2l{grid-template-columns:repeat(2,minmax(0,1fr))}.f2l .card::after{display:none}}
+@media(max-width:900px){.hg{grid-template-columns:minmax(0,1fr);grid-template-areas:"t" "p" "c" "b" "m" "s"}.hg .meta{margin-top:24px}.hb2 .lead{margin-top:20px}
+.head{grid-template-columns:minmax(0,1fr)}.head>.intro{grid-column:1;grid-row:auto;margin-top:16px}
+.sum,.snap,.kap,.mx,.stp,.bud,.collab,.fg{grid-template-columns:minmax(0,1fr)}.g3,.road{grid-template-columns:minmax(0,1fr)}.road{padding-top:0;padding-left:30px}.road::before{left:8px;right:auto;top:8px;bottom:8px;width:4px;height:auto;background:linear-gradient(180deg,#FFD45C,#C8202D 70%,rgba(200,32,45,.3))}.stage::before{top:24px;left:-29px}
+.stl{display:flex;overflow-x:auto;gap:6px;padding-bottom:6px}.stl button{flex:none}.gl{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){body{font-size:16px}.g2,.g4,.must,.f2l,.calc,.outs{grid-template-columns:minmax(0,1fr)}.pill{font-size:12.5px;padding:5px 10px}.btab .c2,.btab .c3{display:none}td small.vu{display:block}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stat,.stat+.stat{padding:16px 10px 18px 0;border-left:0}.stat:nth-child(even){padding-left:14px;border-left:1px solid rgba(255,255,255,.1)}.stat:last-child{grid-column:1/-1}
+.mini{width:92px;height:92px}.cells{grid-template-columns:48px repeat(6,minmax(0,1fr));gap:4px}.cell{height:30px}.refs li{grid-template-columns:minmax(0,1fr)}.refs li::before{display:none}.refs .cp{justify-self:start;min-height:36px}.facts{grid-template-columns:minmax(0,1fr)}.facts dd{margin-bottom:6px}
+table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--ink2);font-weight:600}.stack td:empty{display:none}.stack tr.grp td,.stack tr.tot td{padding-inline-start:0}.stack tr.grp td::before,.stack tr.tot td::before{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-dna" viewBox="0 0 24 24"><path d="M8 3c0 5 8 4 8 9s-8 4-8 9M16 3c0 5-8 4-8 9s8 4 8 9M9.5 6.5h5M9.5 17.5h5M10.5 9.5h3M10.5 14.5h3"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+<symbol id="i-link" viewBox="0 0 24 24"><circle cx="6" cy="17" r="3"/><circle cx="18" cy="7" r="3"/><path d="M8.5 15l7-6M4 7h6M14 17h6"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></symbol>
+<symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5.2 9.2A2 2 0 0 0 6.5 21h11a2 2 0 0 0 1.7-2.8L14 9V3M7.2 15h9.6"/></symbol>
+<symbol id="i-thermo" viewBox="0 0 24 24"><path d="M14 14.5V5a2 2 0 0 0-4 0v9.5a4 4 0 1 0 4 0zM12 9v8"/></symbol>
+<symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/></symbol>
+<symbol id="i-beaker" viewBox="0 0 24 24"><path d="M5 3h14M7 3v15a3 3 0 0 0 3 3h4a3 3 0 0 0 3-3V3M7 12h10"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+<symbol id="i-bub" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4.5"/><circle cx="16.5" cy="8" r="3"/><circle cx="17" cy="17" r="1.8"/></symbol>
+<symbol id="i-wave" viewBox="0 0 24 24"><path d="M2 8c2.5-2.5 5 2.5 7.5 0S14.5 5.5 17 8s5 0 5 0M2 14c2.5-2.5 5 2.5 7.5 0s5-2.5 7.5 0 5 0 5 0M2 20c2.5-2.5 5 2.5 7.5 0s5-2.5 7.5 0 5 0 5 0"/></symbol>
+<symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-9 6-14 14-14 0 8-5 14-14 14zM5 19l8-8"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+<symbol id="i-arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6 7-12a7 7 0 0 0-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></symbol>
+<symbol id="i-lab" viewBox="0 0 24 24"><path d="M6 21h12M9 17h6M10 3h4v8h-4zM12 11v6M15.5 7.5a5.5 5.5 0 0 1 2.5 8.5"/></symbol>
+<symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5V5.5M20 18v3H6.5"/></symbol>
+<symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 21l5-3 5 3-1.5-7"/></symbol>
+<symbol id="i-doc" viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7zM14 3v5h5M10 13h6M10 17h6"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.3c3 0 5 2.2 5 5.2"/></symbol>
+<symbol id="i-gel" viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9zM12 12l8-4.5M12 12v9M12 12L4 7.5"/></symbol>
+<symbol id="i-visc" viewBox="0 0 24 24"><path d="M4 18c4 0 4-12 8-12s4 12 8 12M3 21h18"/></symbol>
+<symbol id="i-pct" viewBox="0 0 24 24"><path d="M19 5L5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></symbol>
+<symbol id="i-net" viewBox="0 0 24 24"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="5" r="2.5"/><circle cx="19" cy="19" r="2.5"/><circle cx="12" cy="12" r="2"/><path d="M7.5 12H10M14 11l3-4.5M14 13l3 4.5"/></symbol>
+<symbol id="i-weed" viewBox="0 0 24 24"><path d="M12 21v-8M12 13c0-4-4-5-4-9M12 15c0-3 4-4 4-8M12 17c-2-1-5-1-6-4M12 18c2-1 5-1 6-4"/></symbol>
+<symbol id="i-food" viewBox="0 0 24 24"><path d="M4 11h16a8 8 0 0 1-16 0zM9 7c0-2 2-2 2-4M13 7c0-2 2-2 2-4"/></symbol>
+<symbol id="i-pill" viewBox="0 0 24 24"><path d="M10.5 3.5a5 5 0 0 1 7 7l-7 7a5 5 0 0 1-7-7zM7 10l7 7"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></symbol>
+<symbol id="i-shirt" viewBox="0 0 24 24"><path d="M8 3L3 6l2 4 3-1v12h8V9l3 1 2-4-5-3c-1 2-2 2.5-4 2.5S9 5 8 3z"/></symbol>
+<symbol id="i-cell" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="10" cy="10" r="3"/><circle cx="16" cy="15" r="1.5"/><circle cx="8.5" cy="16.5" r="1"/></symbol>
+<symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+<symbol id="i-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol>
+<symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16zM13.5 6.5l4 4"/></symbol>
+<symbol id="i-cap" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3 2.5 9 2.5 12 0v-5M22 9v6"/></symbol>
+</svg>
+
+<header class="top" id="atas">
+ <div class="in">
+  <a class="brand" href="#atas"><img src="data:image/webp;base64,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" alt="Logo Universitas Hasanuddin" id="logo"><span><b>TRG Kappaphycus</b><small>Universitas Hasanuddin · 2026</small></span></a>
+  <nav class="scroll" id="nav" aria-label="Bagian halaman">
+   <a href="#ringkasan">Ringkasan</a><a href="#latar">Latar</a><a href="#karaginan">Karaginan</a><a href="#tujuan">Tujuan</a><a href="#desain">Desain</a><a href="#metode">Metode</a><a href="#roadmap">Roadmap</a><a href="#jadwal">Jadwal</a><a href="#anggaran">Anggaran</a><a href="#tim">Tim</a><a href="#fasilitas">Fasilitas</a><a href="#luaran">Luaran</a><a href="#glosarium">Glosarium</a><a href="#pustaka">Pustaka</a>
+  </nav>
+ </div>
+ <span class="prog" id="prog"></span>
+</header>
+
+<main>
+<section class="hero">
+ <div class="wrap hg">
+  <div class="ht">
+   <div class="pills"><span class="pill">Thematic Research Group 2026</span><span class="pill">Kemaritiman, Kelautan, dan Perikanan</span><span class="pill">Bioteknologi Tropis</span></div>
+   <h1>Kajian Transkriptomik terhadap Kualitas Karaginan selama Siklus Budidaya <i class="sp">Kappaphycus</i> sp. di Perairan Kabupaten Takalar</h1>
+  </div>
+  <div class="hb2">
+   <p class="lead">Tiga line rumput laut di tiga lokasi budidaya Takalar dicuplik setiap 10 hari sepanjang siklus ±50–60 hari, lalu transkriptom dan microRNA-nya dibaca. Pertanyaannya mudah diucapkan dan sulit dijawab: kapan, dan lewat gen yang mana, karaginan bermutu tinggi terbentuk.</p>
+   <div class="ctas"><a class="btn gold" href="#desain">Lihat desain sampel <svg class="ico"><use href="#i-arr"/></svg></a><a class="btn ghost" href="#tim">Kenali tim peneliti</a></div>
+  </div>
+  <dl class="meta">
+    <div><dt>Ketua peneliti</dt><dd>Asmi Citra Malina, S.Pi., M.Agr., Ph.D.</dd></div>
+    <div><dt>Unit pelaksana</dt><dd>Aquatic Bioactive dan Bioproduct Research Centre, Fakultas Ilmu Kelautan dan Perikanan</dd></div>
+    <div><dt>Mitra internasional</dt><dd>University of the Sunshine Coast, Queensland, Australia</dd></div>
+    <div><dt>Periode pelaksanaan</dt><dd>Maret – Desember 2026</dd></div>
+   </dl>
+  <figure class="pano" id="pano" role="img" aria-label="Ilustrasi tali budidaya rumput laut dengan enam rumpun Kappaphycus yang makin besar dari titik cuplik T1 sampai T6, dan beberapa kemungkinan kurva ekspresi gen yang puncaknya belum diketahui."><svg id="panosvg"></svg></figure>
+  <p class="cap">Ilustrasi: enam titik cuplik pada satu tali budidaya. Garis putus-putus adalah kemungkinan pola ekspresi gen pembentuk karaginan; pola mana yang benar adalah pertanyaan inti penelitian ini.</p>
+  <div class="stats">
+   <div class="stat"><b>54</b><span>sampel transkriptom</span><small>6 waktu × 3 lokasi × 3 line</small></div>
+   <div class="stat"><b>10 hari</b><span>interval pencuplikan</span><small>enam titik dalam satu siklus</small></div>
+   <div class="stat"><b>2 lapis</b><span>data molekuler</span><small>RNA-Seq dan small RNA-seq</small></div>
+   <div class="stat"><b>Rp60 jt</b><span>anggaran 2026</span><small>skema TRG Unhas</small></div>
+   <div class="stat"><b>11</b><span>personel</span><small>Unhas dan USC Australia</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="ringkasan">
+ <div class="wrap sum">
+  <div class="txt">
+   <div class="lab">Ringkasan</div>
+   <h2>Satu siklus budidaya, dibaca gen demi gen</h2>
+   <p class="intro" style="margin-bottom:18px">Rumput laut <i class="sp">Kappaphycus</i> adalah sumber utama karaginan bagi industri pangan, farmasi, kosmetik, biomaterial, dan bioteknologi. Takalar termasuk sentra budidaya nasional, tetapi mutu dan rendemen karaginannya masih berfluktuasi karena mekanisme molekuler pembentukannya selama siklus budidaya belum dipahami.</p>
+   <p>Penelitian ini memakai pendekatan <em>time-series transcriptomics</em> dan analisis microRNA. Setiap sampel melewati ekstraksi RNA, preparasi pustaka dengan <em>multiplex barcoding</em>, sekuensing transkriptom, analisis bioinformatika diferensial ekspresi gen, analisis microRNA, dan validasi kandidat gen dengan qPCR.</p>
+   <p>Hasil yang diharapkan berupa informasi baru tentang dinamika regulasi ekspresi gen, kandidat biomarker molekuler mutu karaginan, dan database awal transkriptom <i class="sp">Kappaphycus</i> asal Sulawesi Selatan. Semua itu menjadi fondasi <em>molecular breeding</em> dan <em>precision seaweed aquaculture</em> untuk industri rumput laut Indonesia.</p>
+  </div>
+  <aside class="nov">
+   <span class="badge"><svg class="ico"><use href="#i-spark"/></svg></span>
+   <h3>Letak kebaruannya</h3>
+   <p class="muted">Integrasi <em>time-series transcriptomics</em> dan analisis microRNA sepanjang siklus budidaya rumput laut tropis Indonesia. Kajian sebelumnya umumnya hanya memotret satu fase pertumbuhan, sehingga perubahan aktivitas gen dari waktu ke waktu tidak terekam.</p>
+   <dl class="facts">
+    <dt>Skema</dt><dd>Thematic Research Group (TRG) Unhas 2026</dd>
+    <dt>Bidang fokus</dt><dd>Kemaritiman, Kelautan, dan Perikanan / Bioteknologi Tropis</dd>
+    <dt>Lokasi lapangan</dt><dd>Kabupaten Takalar dan pesisir Sulawesi Selatan</dd>
+    <dt>Laboratorium</dt><dd>Lab. Bioteknologi Kelautan dan Lab. Molekuler FIKP Unhas</dd>
+   </dl>
+  </aside>
+ </div>
+</section>
+
+<section class="band alt" id="latar">
+ <div class="wrap">
+  <div class="head"><div class="lab">Latar belakang</div><h2>Mutu karaginan masih naik turun, dan waktu panen masih ditentukan kalender</h2><p class="intro">Kabupaten Takalar menopang produksi <i class="sp">Kappaphycus</i> nasional dengan produktivitas yang relatif tinggi. Persoalannya bukan jumlah panen, melainkan mutu yang belum bisa dikendalikan.</p></div>
+  <div class="grid g3 prob">
+   <div class="card"><span class="badge"><svg class="ico"><use href="#i-gel"/></svg></span><h3>Mutu hasil panen tidak seragam</h3><p>Nilai <em>gel strength</em>, rendemen, dan stabilitas produk berfluktuasi. Akibatnya nilai ekonomi rumput laut dan daya saing industri karaginan Indonesia ikut tertekan.</p></div>
+   <div class="card"><span class="badge"><svg class="ico"><use href="#i-cal"/></svg></span><h3>Panen tanpa penanda biologis</h3><p>Waktu panen umumnya ditetapkan dari umur budidaya, tanpa informasi tentang fase pertumbuhan ketika karaginan bermutu tinggi terbentuk paling optimum.</p></div>
+   <div class="card"><span class="badge"><svg class="ico"><use href="#i-dna"/></svg></span><h3>Data molekuler masih berupa potret</h3><p>Riset transkriptomik <i class="sp">Kappaphycus</i> di Indonesia masih terbatas dan kebanyakan memakai <em>snapshot analysis</em>. Kajian yang memadukan <em>time-series</em> dan microRNA hampir belum pernah dilakukan.</p></div>
+  </div>
+  <div class="card snap">
+   <div>
+    <h3>Potret satu hari dibanding rekaman satu siklus</h3>
+    <p class="muted small" style="margin-top:8px">Biosintesis karaginan adalah proses metabolik yang berubah sepanjang pertumbuhan. Pilih cara pencuplikan untuk melihat apa yang hilang.</p>
+    <div class="seg" role="tablist" aria-label="Cara pencuplikan"><button role="tab" aria-selected="false" data-m="snap">Snapshot</button><button role="tab" aria-selected="true" data-m="ts">Time-series</button></div>
+    <p class="snapcap" id="snapcap"></p>
+   </div>
+   <div>
+    <div class="bars" id="bars"></div>
+    <div class="tl"><span>T1</span><span>T2</span><span>T3</span><span>T4</span><span>T5</span><span>T6</span></div>
+    <p class="note">Tinggi batang bersifat skematik, bukan data.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="karaginan">
+ <div class="wrap">
+  <div class="head"><div class="lab">Objek kajian</div><h2><i class="sp">Kappaphycus</i> dan karaginan yang dihasilkannya</h2><p class="intro">Karaginan dipakai sebagai pembentuk gel, pengental, penstabil, dan pengemulsi. Mutunya dipengaruhi kondisi perairan, umur panen, kualitas bibit, serta regulasi fisiologis dan metabolisme selama pertumbuhan.</p></div>
+  <div class="kap">
+   <div class="card">
+    <svg class="mini" id="mini" viewBox="0 0 120 120" aria-hidden="true"></svg>
+    <h3>Mengenal <i class="sp">Kappaphycus</i></h3>
+    <div class="tax"><span class="t">Rhodophyta</span><span class="tg2"><svg class="ico"><use href="#i-arr"/></svg><span class="t">Solieriaceae</span></span><span class="tg2"><svg class="ico"><use href="#i-arr"/></svg><span class="t"><i class="sp">Kappaphycus</i></span></span></div>
+    <p class="muted">Genus alga merah bernilai ekonomi tinggi yang banyak dibudidayakan di wilayah tropis karena tumbuh relatif cepat dan tekniknya sederhana. Spesies yang umum dibudidayakan, <i class="sp">K. alvarezii</i> dan <i class="sp">K. striatus</i>, dikenal sebagai penghasil κ-karaginan dengan <em>gel strength</em> tinggi.</p>
+    <p class="muted">Talusnya bercabang dengan bentuk yang dipengaruhi faktor genetik dan lingkungan. Siklus budidaya umumnya 45–60 hari, dipengaruhi suhu, salinitas, arus, intensitas cahaya, nutrien, dan kualitas substrat.</p>
+    <ul class="chips" style="margin-top:6px"><li class="chip"><svg class="ico"><use href="#i-clock"/></svg>Siklus 45–60 hari</li><li class="chip"><svg class="ico"><use href="#i-pin"/></svg>Sentra: Sulawesi Selatan</li></ul>
+   </div>
+   <div class="card">
+    <h3>Tiga tipe karaginan</h3>
+    <p class="muted small" style="margin-top:8px">Karaginan adalah polisakarida sulfat dari unit galaktosa dan 3,6-anhidrogalaktosa pada dinding sel alga merah. Jumlah gugus sulfat menentukan sifat gelnya.</p>
+    <div class="seg ktabs" role="tablist" aria-label="Tipe karaginan"><button role="tab" aria-selected="true" data-k="0">Kappa (κ)</button><button role="tab" aria-selected="false" data-k="1">Iota (ι)</button><button role="tab" aria-selected="false" data-k="2">Lambda (λ)</button></div>
+    <svg class="chain" id="chain" viewBox="0 0 520 120" role="img" aria-label="Skema rantai disakarida karaginan"></svg>
+    <p id="kdesc" style="margin:0"></p>
+    <p class="note">Skema disederhanakan. G: galaktosa, AG: 3,6-anhidrogalaktosa, titik emas: gugus sulfat.</p>
+   </div>
+  </div>
+  <div class="params">
+   <h3 style="margin-bottom:14px">Parameter mutu karaginan</h3>
+   <div class="grid g4" id="params"></div>
+  </div>
+  <div class="ind"><b style="margin-right:4px">Dipakai oleh industri:</b>
+   <ul class="chips"><li class="chip"><svg class="ico"><use href="#i-food"/></svg>Pangan</li><li class="chip"><svg class="ico"><use href="#i-pill"/></svg>Farmasi</li><li class="chip"><svg class="ico"><use href="#i-spark"/></svg>Kosmetik</li><li class="chip"><svg class="ico"><use href="#i-shirt"/></svg>Tekstil</li><li class="chip"><svg class="ico"><use href="#i-gel"/></svg>Biomaterial</li><li class="chip"><svg class="ico"><use href="#i-cell"/></svg>Bioteknologi</li></ul>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="tujuan">
+ <div class="wrap">
+  <div class="head"><div class="lab">Tujuan penelitian</div><h2>Empat hal yang ingin dijawab</h2><p class="intro">Tujuan umumnya mengkaji dinamika ekspresi gen yang berkaitan dengan kualitas karaginan selama siklus budidaya, lewat <em>time-series transcriptomics</em> dan analisis microRNA.</p></div>
+  <div class="grid g4 obj">
+   <div class="card"><span class="badge"><svg class="ico"><use href="#i-dna"/></svg></span><h3>Pola ekspresi gen</h3><p>Mengidentifikasi pola ekspresi gen selama siklus budidaya <i class="sp">Kappaphycus</i> sp.</p><div class="out"><b>Bentuk jawaban</b>Profil transkriptom per titik waktu</div></div>
+   <div class="card"><span class="badge"><svg class="ico"><use href="#i-clock"/></svg></span><h3>Fase aktif</h3><p>Menentukan fase aktif gen-gen yang berkaitan dengan pembentukan karaginan berkualitas tinggi.</p><div class="out"><b>Bentuk jawaban</b>Fase pertumbuhan optimum pembentukan karaginan</div></div>
+   <div class="card"><span class="badge"><svg class="ico"><use href="#i-link"/></svg></span><h3>Gen dan mutu</h3><p>Menganalisis hubungan antara ekspresi gen dan kualitas karaginan yang dihasilkan.</p><div class="out"><b>Bentuk jawaban</b>Korelasi ekspresi gen dengan parameter mutu</div></div>
+   <div class="card"><span class="badge"><svg class="ico"><use href="#i-target"/></svg></span><h3>Biomarker</h3><p>Mengidentifikasi kandidat gen dan microRNA yang berpotensi menjadi biomarker molekuler untuk <em>precision seaweed aquaculture</em>.</p><div class="out"><b>Bentuk jawaban</b>Kandidat gen dan microRNA biomarker</div></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="desain">
+ <div class="wrap">
+  <div class="head"><div class="lab">Desain penelitian</div><h2>54 sampel dari enam titik waktu, tiga lokasi, dan tiga line</h2><p class="intro">Sampel diambil setiap 10 hari selama siklus budidaya ±50–60 hari. Pilih kombinasi lokasi, line, dan waktu untuk melihat bagian matriks sampel yang terlibat; ketuk satu sel untuk melihat posisinya.</p></div>
+  <div class="mx">
+   <div class="card">
+    <div class="fgroup"><h4>Lokasi budidaya</h4><div class="tgs" id="fLoc"></div></div>
+    <div class="fgroup"><h4>Line Kappaphycus</h4><div class="tgs" id="fLine"></div></div>
+    <div class="fgroup"><h4>Titik waktu</h4><div class="tgs" id="fT"></div></div>
+    <div class="count"><span id="cnt">54</span><small>dari 54 sampel</small></div>
+    <p class="muted small" id="formula" style="margin:6px 0 0">6 waktu × 3 lokasi × 3 line</p>
+    <div class="pick" id="pick">Ketuk sel pada matriks untuk melihat detail sampel.</div>
+   </div>
+   <div class="locs" id="locs"></div>
+  </div>
+  <p class="note">Penamaan lokasi dan line pada matriks bersifat umum; nama lokasi lapangan ditetapkan tim saat preparasi plot budidaya.</p>
+  <div class="grid g2 sub2">
+   <div class="card"><span class="badge"><svg class="ico"><use href="#i-weed"/></svg></span><h3>Penanganan sampel</h3>
+    <ol class="steps"><li>Pilih jaringan dari talus yang sehat dan bermorfologi normal.</li><li>Bilas dengan air steril untuk membuang kotoran dan organisme epifit.</li><li>Simpan dalam larutan preservasi RNA.</li><li>Jaga pada suhu rendah sampai tahap ekstraksi RNA.</li></ol></div>
+   <div class="card"><span class="badge"><svg class="ico"><use href="#i-wave"/></svg></span><h3>Parameter lingkungan perairan</h3>
+    <p class="muted small" style="margin:8px 0 12px">Diukur bersamaan dengan pencuplikan, sebagai data pendukung untuk membaca hubungan kondisi budidaya dengan dinamika ekspresi gen.</p>
+    <ul class="chips"><li class="chip"><svg class="ico"><use href="#i-thermo"/></svg>Suhu</li><li class="chip"><svg class="ico"><use href="#i-drop"/></svg>Salinitas</li><li class="chip"><svg class="ico"><use href="#i-beaker"/></svg>pH</li><li class="chip"><svg class="ico"><use href="#i-sun"/></svg>Intensitas cahaya</li><li class="chip"><svg class="ico"><use href="#i-bub"/></svg>Oksigen terlarut (DO)</li><li class="chip"><svg class="ico"><use href="#i-wave"/></svg>Arus</li><li class="chip"><svg class="ico"><use href="#i-leaf"/></svg>Nutrien perairan</li></ul>
+    <p class="note">Alat: termometer digital, refraktometer, pH meter, DO meter.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="metode">
+ <div class="wrap">
+  <div class="head"><div class="lab">Metode</div><h2>Dari tali budidaya ke tabel ekspresi gen</h2><p class="intro">Sembilan tahap kerja, dari lapangan di Takalar sampai analisis statistik. Pilih satu tahap untuk melihat rinciannya.</p></div>
+  <div class="stp">
+   <div class="stl" role="tablist" aria-label="Tahap metode" id="stl"></div>
+   <div class="card stpanel" role="tabpanel" id="stpanel" aria-live="polite"></div>
+  </div>
+  <div class="pipe card">
+   <h3>Pipeline bioinformatika</h3>
+   <div class="flow" id="flow"></div>
+   <div class="crit"><span class="muted small">Gen ditetapkan sebagai <em>differentially expressed genes</em> (DEG) bila</span><span class="k">FDR &lt; 0,05</span><span class="muted">dan</span><span class="k">|log2FC| &gt; 1</span></div>
+   <div class="crit"><span class="muted small">Visualisasi:</span><ul class="chips"><li class="chip">Heatmap</li><li class="chip">Volcano plot</li><li class="chip">PCA</li><li class="chip">Network analysis</li><li class="chip">Pathway enrichment</li></ul></div>
+  </div>
+  <div class="grid g2 tools2">
+   <div class="card">
+    <h3>Cara membaca kriteria DEG</h3>
+    <p class="muted small" style="margin:8px 0 6px">Setiap titik adalah satu gen. Gen di luar garis putus-putus, dan di atas ambang FDR, lolos sebagai DEG.</p>
+    <div class="fig" id="volc" role="img" aria-label="Skema volcano plot dengan ambang log2 fold change plus minus satu dan FDR 0,05"><svg id="volcsvg"></svg></div>
+    <div class="legend"><span><i style="background:#C8202D"></i>Naik (DEG up)</span><span><i style="background:#1F9C88"></i>Turun (DEG down)</span><span><i style="background:#B9A7AA"></i>Tidak signifikan</span></div>
+    <p class="note">Skema dengan titik acak untuk menjelaskan kriteria, bukan hasil penelitian.</p>
+   </div>
+   <div class="card">
+    <h3>Kalkulator ekspresi relatif qPCR</h3>
+    <p class="muted small" style="margin:8px 0 10px">Ekspresi relatif kandidat gen dihitung dengan metode <span class="formula">2<sup>−ΔΔCt</sup></span>. Masukkan nilai Ct untuk mencobanya.</p>
+    <form class="calc" id="calc">
+     <label>Ct gen target, sampel<input type="number" step="0.01" id="cTs" value="24.10" inputmode="decimal"></label>
+     <label>Ct gen referensi, sampel<input type="number" step="0.01" id="cRs" value="18.30" inputmode="decimal"></label>
+     <label>Ct gen target, kalibrator<input type="number" step="0.01" id="cTc" value="26.00" inputmode="decimal"></label>
+     <label>Ct gen referensi, kalibrator<input type="number" step="0.01" id="cRc" value="18.40" inputmode="decimal"></label>
+    </form>
+    <div class="res" id="res"></div>
+    <p class="note">Nilai awal adalah contoh. ΔCt = Ct target − Ct referensi; ΔΔCt = ΔCt sampel − ΔCt kalibrator.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band dark" id="roadmap">
+ <div class="wrap">
+  <div class="head"><div class="lab">Peta jalan 2026–2030</div><h2>Tahap pertama menuju precision seaweed aquaculture</h2><p class="intro">Peta jalan disusun bertahap: dari penguatan riset dasar, ke pengembangan biomarker molekuler, sampai hilirisasi budidaya berbasis <em>molecular profiling</em>.</p></div>
+  <div class="road">
+   <div class="stage now"><span class="now-tag">Usulan ini</span><div class="yr">Tahap 1 · 2026</div><h3>Profiling transkriptom dan microRNA</h3>
+    <ul><li>Pola ekspresi gen selama siklus pertumbuhan</li><li>Kandidat gen pembentuk karaginan berkualitas tinggi</li><li>Hubungan ekspresi gen dan kualitas karaginan</li><li>Kandidat microRNA regulator</li><li>Database awal transkriptom <i class="sp">Kappaphycus</i> sp.</li><li>Kandidat biomarker molekuler kualitas karaginan</li></ul>
+    <div class="res2">Luaran: publikasi Scopus minimal Q2, database transkriptom awal, jejaring kolaborasi internasional.</div></div>
+   <div class="stage"><div class="yr">Tahap 2 · 2027–2028</div><h3>Validasi molekuler dan molecular marker</h3>
+    <ul><li>Validasi kandidat gen dengan qPCR</li><li>Molecular marker kualitas karaginan</li><li>Hubungan ekspresi gen dan faktor lingkungan budidaya</li><li>Model <em>molecular-based cultivation management</em></li><li>Database <em>molecular profiling</em> rumput laut tropis</li></ul>
+    <div class="res2">Harapan: biomarker untuk memprediksi kualitas karaginan dan menentukan fase panen optimum secara lebih presisi.</div></div>
+   <div class="stage"><div class="yr">Tahap 3 · 2029–2030</div><h3>Molecular breeding dan precision seaweed aquaculture</h3>
+    <ul><li>Strain unggul berbasis <em>molecular selection</em></li><li>Optimasi waktu panen berbasis biomarker</li><li>Integrasi data molekuler dan lingkungan budidaya</li><li>Precision seaweed aquaculture</li><li>Hilirisasi inovasi molecular marine biotechnology</li></ul>
+    <div class="res2">Harapan: sistem budidaya berbasis <em>molecular profiling</em> yang meningkatkan kualitas dan produktivitas karaginan secara berkelanjutan.</div></div>
+  </div>
+  <div class="grid g2 align">
+   <div><h3 style="color:#fff;margin-bottom:12px">Selaras dengan Renstra Penelitian Unhas</h3>
+    <ul class="chips"><li class="chip"><svg class="ico"><use href="#i-gel"/></svg>Biomaterial berbasis sumber daya laut</li><li class="chip"><svg class="ico"><use href="#i-dna"/></svg>Marine biotechnology</li><li class="chip"><svg class="ico"><use href="#i-pin"/></svg>Pengelolaan pesisir berbasis inovasi</li><li class="chip"><svg class="ico"><use href="#i-globe"/></svg>International research network</li><li class="chip"><svg class="ico"><use href="#i-doc"/></svg>Publikasi internasional bereputasi</li></ul></div>
+   <div><h3 style="color:#fff;margin-bottom:12px">Bidang yang dilibatkan</h3>
+    <ul class="chips"><li class="chip">Budidaya perairan</li><li class="chip">Bioteknologi kelautan</li><li class="chip">Genetika molekuler</li><li class="chip">Bioinformatika</li><li class="chip">Ekologi pesisir</li><li class="chip">Pengolahan hasil perikanan</li><li class="chip">Kedokteran dan biomedis</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="jadwal">
+ <div class="wrap">
+  <div class="head"><div class="lab">Jadwal</div><h2>Pekerjaan lapangan dan laboratorium dalam satu tahun anggaran</h2><p class="intro">Penelitian berjalan Maret hingga Desember 2026. Bagan berikut menyalin jadwal kegiatan pada dokumen usulan, dihitung per bulan pelaksanaan.</p></div>
+  <div class="scroll"><div class="gantt" id="gantt"></div></div>
+  <div class="card next"><h3 style="margin-bottom:10px">Tahap sesudahnya dalam periode yang sama</h3>
+   <ul class="chips"><li class="chip"><svg class="ico"><use href="#i-dna"/></svg>Preparasi pustaka dan sekuensing</li><li class="chip"><svg class="ico"><use href="#i-chip"/></svg>Analisis bioinformatika dan microRNA</li><li class="chip"><svg class="ico"><use href="#i-check"/></svg>Validasi kandidat gen dengan qPCR</li><li class="chip"><svg class="ico"><use href="#i-pen"/></svg>Penyusunan publikasi ilmiah</li></ul></div>
+ </div>
+</section>
+
+<section class="band alt" id="anggaran">
+ <div class="wrap">
+  <div class="head"><div class="lab">Anggaran</div><h2>Hampir tiga perempat dana mengalir ke pekerjaan laboratorium</h2><p class="intro">Anggaran mengacu pada PMK tentang Standar Biaya Masukan dan Standar Biaya Unhas. Ringkasan berikut menampilkan alokasi dana per kelompok belanja.</p></div>
+  <div class="card bud">
+   <div>
+    <p class="muted" style="margin:0 0 6px;font-weight:600">Total anggaran yang diperlukan</p>
+    <div class="total">Rp60.000.000</div>
+    <div class="stack-bar" id="sbar" aria-hidden="true"></div>
+    <div class="insight">Kelompok bahan habis pakai dan peralatan menyerap <b>73,17%</b> anggaran, terutama untuk analisis sekuensing. Teknik <em>multiplex barcoding</em> dipilih agar biaya per sampel tetap efisien tanpa menurunkan mutu data transkriptom.</div>
+   </div>
+   <div>
+    <h3 style="margin-bottom:6px">Rangkuman per kelompok belanja</h3>
+    <ul class="leg" id="leg"></ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="tim">
+ <div class="wrap">
+  <div class="head"><div class="lab">Tim peneliti</div><h2>Tim lintas disiplin Unhas, bersama mitra dari Australia</h2><p class="intro">Delapan peneliti Unhas dari budidaya perairan, ekologi laut, genetika, farmasi, kedokteran, dan ilmu kelautan, bersama tiga mitra dari University of the Sunshine Coast.</p></div>
+  <div class="tf">
+   <div class="tgs" id="tfil" role="group" aria-label="Saring anggota tim"></div>
+   <div class="hours">Alokasi waktu tim: <b class="num" id="hrs">115 jam</b> per minggu</div>
+  </div>
+  <div class="grid team" id="team"></div>
+  <div class="collab card">
+   <div class="arc" id="arc" role="img" aria-label="Garis kolaborasi antara Makassar, Indonesia dan Sunshine Coast, Queensland, Australia"><svg id="arcsvg"></svg></div>
+   <div>
+    <h3 style="margin-bottom:10px">Kolaborasi dengan University of the Sunshine Coast</h3>
+    <ul class="chips"><li class="chip"><svg class="ico"><use href="#i-pin"/></svg>Perencanaan kerja lapangan dan desain eksperimen</li><li class="chip"><svg class="ico"><use href="#i-flask"/></svg>Workshop daring ekstraksi dan pemrosesan RNA</li><li class="chip"><svg class="ico"><use href="#i-dna"/></svg>Workshop daring transkriptomik</li><li class="chip"><svg class="ico"><use href="#i-chip"/></svg>Pengolahan data bioinformatika dan konsultasi analisis molekuler</li><li class="chip"><svg class="ico"><use href="#i-doc"/></svg>Joint publication</li></ul>
+    <p class="note">Bila fasilitas sekuensing belum tersedia penuh di Unhas, sekuensing dilakukan melalui laboratorium mitra atau jasa sekuensing profesional berfasilitas NGS.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<dialog id="dlg" aria-labelledby="dlgName"><div class="dh"><div class="av" id="dlgAv"></div><div><h3 id="dlgName"></h3><p id="dlgRole"></p></div><button class="x" id="dlgX" aria-label="Tutup profil"><svg class="ico"><use href="#i-x"/></svg></button></div><div class="db" id="dlgBody"></div></dialog>
+
+<section class="band alt" id="fasilitas">
+ <div class="wrap">
+  <div class="head"><div class="lab">Fasilitas dan lokasi</div><h2>Lapangan di Takalar, laboratorium di Tamalanrea</h2><p class="intro">Pekerjaan lapangan bergantung pada akses ke lokasi budidaya untuk pencuplikan berkala. Pekerjaan molekuler bertumpu pada laboratorium FIKP, dengan dukungan mitra untuk sekuensing.</p></div>
+  <div class="f2l">
+   <div class="card"><span class="badge"><svg class="ico"><use href="#i-pin"/></svg></span><h3>Lokasi budidaya</h3><p>Tiga lokasi budidaya <i class="sp">Kappaphycus</i> di Kabupaten Takalar dan pesisir Sulawesi Selatan.</p></div>
+   <div class="card"><span class="badge"><svg class="ico"><use href="#i-wave"/></svg></span><h3>Perjalanan sampel</h3><p>20 perjalanan pulang pergi Makassar–Takalar untuk pemeliharaan dan pencuplikan berkala.</p></div>
+   <div class="card"><span class="badge"><svg class="ico"><use href="#i-lab"/></svg></span><h3>Laboratorium FIKP</h3><p>Lab. Bioteknologi Kelautan dan Lab. Molekuler, Kampus Unhas Tamalanrea, Makassar.</p></div>
+   <div class="card"><span class="badge"><svg class="ico"><use href="#i-chip"/></svg></span><h3>Sekuensing dan analisis</h3><p>NGS melalui mitra, lalu analisis bioinformatika dengan perangkat lunak open-source.</p></div>
+  </div>
+  <div class="grid g2 eq">
+   <div class="card"><h3 style="margin-bottom:12px">Peralatan laboratorium</h3>
+    <ul class="chips"><li class="chip">PCR thermal cycler</li><li class="chip">Mini centrifuge</li><li class="chip">Microcentrifuge</li><li class="chip">Vortex mixer</li><li class="chip">Micropipette set</li><li class="chip">Refrigerator dan freezer sampel</li><li class="chip">Electrophoresis system</li><li class="chip">Gel documentation system</li><li class="chip">Water bath</li><li class="chip">Analytical balance</li><li class="chip">Spektrofotometer NanoDrop</li><li class="chip">Komputer bioinformatika</li></ul></div>
+   <div class="card"><h3 style="margin-bottom:12px">Alasan pemilihan lokasi</h3>
+    <ol class="steps"><li>Aktivitas budidaya <i class="sp">Kappaphycus</i> sp. yang tinggi.</li><li>Mewakili kondisi budidaya rumput laut tropis.</li><li>Mudah diakses untuk pencuplikan berkala.</li><li>Berpotensi untuk pengembangan riset marine biotechnology.</li></ol></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="luaran">
+ <div class="wrap">
+  <div class="head"><div class="lab">Luaran</div><h2>Yang ditinggalkan penelitian ini</h2><p class="intro">Satu luaran wajib, satu luaran tambahan berupa kekayaan intelektual, dan sederet hasil yang menjadi bekal tahap kedua peta jalan.</p></div>
+  <div class="must">
+   <div class="card"><span class="kind">Luaran wajib</span><h3>Artikel ilmiah di jurnal internasional bereputasi terindeks Scopus minimal Q2</h3><p>Ketua peneliti sebagai penulis utama, dengan melibatkan kolaborator internasional.</p></div>
+   <div class="card"><span class="kind t">Luaran tambahan</span><h3>Hak Cipta: Dokumen Peta Profil Transkriptomik Dinamis <i class="sp">Kappaphycus</i></h3><p>Kekayaan intelektual atas peta perubahan profil transkriptom sepanjang siklus budidaya.</p></div>
+  </div>
+  <div class="grid outs">
+   <div class="card"><svg class="ico"><use href="#i-dna"/></svg><span>Profil transkriptom <i class="sp">Kappaphycus</i> sp.</span></div>
+   <div class="card"><svg class="ico"><use href="#i-gel"/></svg><span>Kandidat gen pembentuk karaginan</span></div>
+   <div class="card"><svg class="ico"><use href="#i-target"/></svg><span>Kandidat biomarker molekuler kualitas karaginan</span></div>
+   <div class="card"><svg class="ico"><use href="#i-db"/></svg><span>Database transkriptom rumput laut tropis</span></div>
+   <div class="card"><svg class="ico"><use href="#i-book"/></svg><span>Bahan ajar berbasis hasil penelitian</span></div>
+   <div class="card"><svg class="ico"><use href="#i-globe"/></svg><span>Jejaring kolaborasi internasional molecular marine biotechnology</span></div>
+   <div class="card"><svg class="ico"><use href="#i-leaf"/></svg><span>Dasar molecular breeding rumput laut tropis</span></div>
+   <div class="card"><svg class="ico"><use href="#i-users"/></svg><span>Kapasitas riset omics marine biotechnology di Unhas</span></div>
+  </div>
+  <div class="grid g3 sdg">
+   <div class="sd" style="background:linear-gradient(150deg,#0A97D9,#06628E)"><b>14</b><h4>Life Below Water</h4><p>Pengelolaan sumber daya laut secara berkelanjutan.</p></div>
+   <div class="sd" style="background:linear-gradient(150deg,#A21942,#6B0F2B)"><b>8</b><h4>Decent Work and Economic Growth</h4><p>Peningkatan produktivitas dan nilai ekonomi rumput laut.</p></div>
+   <div class="sd" style="background:linear-gradient(150deg,#FD6925,#B8420E)"><b>9</b><h4>Industry, Innovation and Infrastructure</h4><p>Inovasi bioteknologi kelautan berbasis molecular science.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="glosarium">
+ <div class="wrap">
+  <div class="head"><div class="lab">Glosarium</div><h2>Istilah yang sering muncul di halaman ini</h2><p class="intro">Penjelasan singkat untuk pembaca di luar biologi molekuler. Ketik kata kunci untuk menyaring daftar.</p></div>
+  <label class="gs"><svg class="ico"><use href="#i-search"/></svg><input type="search" id="gq" placeholder="Cari istilah, misalnya qPCR" aria-label="Cari istilah"></label>
+  <div class="grid gl" id="gl"></div>
+ </div>
+</section>
+
+<section class="band" id="pustaka">
+ <div class="wrap">
+  <div class="head"><div class="lab">Daftar pustaka</div><h2>Rujukan utama usulan</h2><p class="intro">Sepuluh rujukan yang menjadi dasar tinjauan pustaka. Tombol Salin menyalin satu rujukan utuh.</p></div>
+  <ol class="refs" id="refs"></ol>
+ </div>
+</section>
+</main>
+
+<footer id="kontak">
+ <div class="wrap">
+  <div class="fg">
+   <div class="fb"><img src="data:image/webp;base64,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" alt="" id="flogo"><div><b>Aquatic Bioactive dan Bioproduct Research Centre</b><p style="margin:6px 0 0">Fakultas Ilmu Kelautan dan Perikanan<br>Universitas Hasanuddin</p></div></div>
+   <div><h4>Kontak</h4><ul><li>Jl. Perintis Kemerdekaan Km. 10, Tamalanrea, Makassar 90245</li><li>Telepon <a class="num" href="tel:+62811412480">+62-811-412-480</a></li><li>Surel <a href="mailto:citra@unhas.ac.id">citra@unhas.ac.id</a></li><li><a href="https://www.unhas.ac.id" rel="noopener">www.unhas.ac.id</a></li></ul></div>
+  </div>
+  <div class="fend"><span>© 2026 Tim TRG Kappaphycus, Universitas Hasanuddin</span><span>Mitra: University of the Sunshine Coast, Queensland, Australia</span></div>
+ </div>
+</footer>
+<button class="totop" id="totop" aria-label="Kembali ke atas"><svg class="ico"><use href="#i-up"/></svg></button>
+
+<script>
+{
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const f=n=>Math.round(n*10)/10;
+const rng=seed=>()=>{seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const rp=n=>'Rp'+n.toLocaleString('id-ID');
+
+/* favicon from logo */
+try{const l=document.querySelector('link[rel=icon]');l.href=$('#logo').src}catch(e){}
+
+/* ---------- seaweed generator ---------- */
+const COLS=['#B8232F','#D23A3B','#E65A43','#F27F4C','#F9A857'];
+function weed(seed,x,y,len,w,maxD,kx,mains){
+ const R=rng(seed),lv=[...Array(maxD+1)].map(()=>[]),tips=[];let maxY=y,minX=x,maxX=x;
+ const br=(x0,y0,a,l,ww,d)=>{
+  const a2=a+(R()-.5)*.55,ex=x0+Math.cos(a2)*l*kx,ey=y0+Math.sin(a2)*l;
+  const cx=x0+(Math.cos(a)*l*.55+(R()-.5)*l*.22)*kx,cy=y0+Math.sin(a)*l*.55+(R()-.5)*l*.22;
+  lv[d].push(`M${f(x0)} ${f(y0)}Q${f(cx)} ${f(cy)} ${f(ex)} ${f(ey)}`);
+  maxY=Math.max(maxY,ey,cy);minX=Math.min(minX,ex,cx);maxX=Math.max(maxX,ex,cx);
+  if(d<maxD){const n=R()<.55?2:3;for(let i=0;i<n;i++)br(ex,ey,a2+(i-(n-1)/2)*(.42+R()*.32)+(R()-.5)*.2,l*(.66+R()*.12),ww*.72,d+1)}
+  else tips.push([ex,ey,ww]);
+ };
+ for(let i=0;i<mains;i++){const a=Math.PI/2+((i/(mains-1))-.5)*2.25+(R()-.5)*.22;br(x,y,a,len*(.78+R()*.26),w,0)}
+ return{lv,tips,maxY,minX,maxX};
+}
+function weedSvg(o,w,cls,style){
+ let s=`<g class="${cls||''}" style="${style||''}" fill="none" stroke-linecap="round" stroke-linejoin="round">`;
+ o.lv.forEach((p,d)=>{if(p.length)s+=`<path d="${p.join('')}" stroke="#2A0208" stroke-opacity=".5" stroke-width="${f(w*Math.pow(.72,d)+2.2)}" transform="translate(1.6 2.2)"/>`});
+ o.lv.forEach((p,d)=>{if(p.length)s+=`<path d="${p.join('')}" stroke="${COLS[Math.min(d,4)]}" stroke-width="${f(w*Math.pow(.72,d))}"/>`});
+ o.lv.forEach((p,d)=>{if(p.length)s+=`<path d="${p.join('')}" stroke="#FFE2BC" stroke-opacity=".42" stroke-width="${f(Math.max(.7,w*Math.pow(.72,d)*.28))}" transform="translate(-.7 -.9)"/>`});
+ s+=o.tips.map(t=>`<circle cx="${f(t[0])}" cy="${f(t[1])}" r="${f(Math.max(1.4,t[2]*.62))}" fill="#FFC86A"/>`).join('');
+ return s+'</g>';
+}
+
+/* ---------- hero panorama ---------- */
+const psvg=$('#panosvg'),T0=performance.now();
+function drawPano(){
+ const W=psvg.clientWidth,H=psvg.clientHeight;if(!W||!H)return;
+ const narrow=W<560,R=rng(7);
+ const surf=H*.17,rope=surf+6,bandTop=H*.72,axis=H*.9;
+ const m=Math.max(28,W*.07),sp=(W-2*m)/5,xs=[0,1,2,3,4,5].map(i=>m+i*sp);
+ const maxReach=bandTop-rope-12;
+ let s=`<defs><linearGradient id="wg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0004" stop-opacity="0"/><stop offset="1" stop-color="#140003" stop-opacity=".5"/></linearGradient><linearGradient id="ray" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD45C" stop-opacity=".2"/><stop offset="1" stop-color="#FFD45C" stop-opacity="0"/></linearGradient><linearGradient id="cv" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFD45C"/><stop offset="1" stop-color="#F2B705"/></linearGradient></defs>`;
+ s+=`<rect x="0" y="${f(surf)}" width="${W}" height="${f(H-surf)}" fill="url(#wg)"/>`;
+ for(let i=0;i<6;i++){const x=W*(.08+i*.17)+R()*40,w=30+R()*60,dx=60+R()*80;s+=`<path d="M${f(x)} ${f(surf)}h${f(w)}l${f(dx)} ${f(H-surf)}h${f(-w*2.2)}z" fill="url(#ray)" opacity=".7"/>`}
+ for(let i=0;i<(narrow?22:48);i++)s+=`<circle cx="${f(R()*W)}" cy="${f(surf+12+R()*(H-surf-20))}" r="${f(.6+R()*1.4)}" fill="#FFD9A0" opacity="${f(.12+R()*.25)}"/>`;
+ let wv=`M0 ${f(surf)}`;for(let x=0;x<=W+20;x+=20)wv+=`Q${f(x+10)} ${f(surf+(x/20%2?2.4:-2.4))} ${f(x+20)} ${f(surf)}`;
+ s+=`<path d="${wv}" fill="none" stroke="#FFDCCF" stroke-opacity=".38" stroke-width="1.5"/>`;
+ s+=`<path d="M0 ${f(surf+9)}H${W}" stroke="#FFDCCF" stroke-opacity=".1" stroke-width="1"/>`;
+ /* seaweed clumps */
+ let g='';
+ xs.forEach((x,i)=>{
+  const sc=.36+i*.128,mains=narrow?4+Math.round(sc*2):5+Math.round(sc*3),md=sc<.5?2:3;
+  const allowX=sp*.8,len0=maxReach*sc/2.7,w0=Math.max(2,Math.min(8,7*sc*(H/380)));
+  let kx=1,o=weed(101+i*17,x,rope,len0,w0,md,kx,mains);
+  const ry=(o.maxY-rope)/(maxReach*sc+1);let len=len0;
+  if(ry>1){len=len0/ry;o=weed(101+i*17,x,rope,len,w0,md,kx,mains)}
+  const hw=Math.max(x-o.minX,o.maxX-x);if(hw>allowX){kx=allowX/hw;o=weed(101+i*17,x,rope,len,w0,md,kx,mains)}
+  g+=weedSvg(o,w0,'clump',`transform-origin:${f(x)}px ${f(rope)}px;animation-delay:${(i*.16).toFixed(2)}s`);
+ });
+ /* rope and floats */
+ s+=`<path d="M0 ${f(rope+1.5)}H${W}" stroke="#2A0208" stroke-opacity=".5" stroke-width="3"/>`;
+ s+=g;
+ s+=`<path d="M0 ${f(rope)}H${W}" stroke="#E9C88A" stroke-width="2.2"/>`;
+ xs.forEach(x=>{s+=`<circle cx="${f(x)}" cy="${f(rope)}" r="3" fill="#E9C88A" stroke="#3D0610" stroke-width="1"/>`});
+ const fl=[xs[0]-sp/2,...xs.map(x=>x+sp/2)];
+ fl.forEach(x=>{if(x<8||x>W-8)return;s+=`<rect x="${f(x-9)}" y="${f(rope-8)}" width="18" height="10" rx="5" fill="#F5ECE4" stroke="#2A0208" stroke-opacity=".35"/><rect x="${f(x-6)}" y="${f(rope-6.5)}" width="7" height="2.4" rx="1.2" fill="#fff" opacity=".9"/>`});
+ /* candidate expression curves */
+ const A=axis-12-bandTop,t2x=t=>xs[0]+t*sp;
+ [2,3,4].forEach((pk,j)=>{let d='';for(let k=0;k<=60;k++){const t=k/60*5,y=axis-12-A*Math.exp(-((t-pk)**2)/(2*1.05**2));d+=(k?'L':'M')+f(t2x(t))+' '+f(y)}
+  s+=`<path d="${d}" fill="none" stroke="url(#cv)" stroke-width="${narrow?1.6:2}" stroke-dasharray="5 6" opacity="${[.55,.8,.55][j]}"/>`});
+ const qx=t2x(3),qy=bandTop-4,qr=narrow?10:12;
+ s+=`<circle cx="${f(qx)}" cy="${f(qy)}" r="${qr}" fill="#3D0610" stroke="#FFD45C" stroke-width="1.6"/><text x="${f(qx)}" y="${f(qy+ (narrow?4.5:5.2))}" text-anchor="middle" font-size="${narrow?13:15}" font-weight="800" fill="#FFD45C" font-family="Plus Jakarta Sans,system-ui,sans-serif">?</text>`;
+ s+=`<path d="M${f(xs[0]-16)} ${f(axis)}H${f(xs[5]+16)}" stroke="#FFDCCF" stroke-opacity=".35" stroke-width="1.2"/>`;
+ xs.forEach((x,i)=>{s+=`<circle cx="${f(x)}" cy="${f(axis)}" r="5" fill="#FFD45C" stroke="#3D0610" stroke-width="2"/><text x="${f(x)}" y="${f(axis+19)}" text-anchor="middle" font-size="${narrow?11.5:12.5}" font-weight="700" fill="#FFEDE6" font-family="Plus Jakarta Sans,system-ui,sans-serif">T${i+1}</text>`});
+ psvg.innerHTML=s;
+ psvg.classList.toggle('anim',performance.now()-T0<1200);
+}
+const roPano=new ResizeObserver(drawPano);roPano.observe(psvg);
+
+/* mini seaweed in karaginan card */
+{const o=weed(23,60,8,34,4.2,3,1,6);$('#mini').innerHTML=`<rect width="120" height="120" rx="20" fill="#3D0610"/><path d="M0 8H120" stroke="#E9C88A" stroke-width="2"/>`+weedSvg(o,4.2)}
+
+/* ---------- snapshot vs time-series ---------- */
+const BV=[22,38,64,90,72,48];
+$('#bars').innerHTML=BV.map(v=>`<div class="bar"><i style="height:${v}%"></i></div>`).join('');
+const SNAP={snap:'Satu kali cuplik hanya menunjukkan gen yang aktif pada hari itu. Kapan gen mulai aktif dan kapan mencapai puncak tidak terlihat.',ts:'Enam kali cuplik dengan jarak 10 hari memperlihatkan arah perubahan, sehingga fase aktif gen pembentuk karaginan bisa ditentukan.'};
+function setSnap(m){$$('#latar [data-m]').forEach(b=>b.setAttribute('aria-selected',b.dataset.m===m));$$('#bars .bar').forEach((b,i)=>b.classList.toggle('off',m==='snap'&&i!==2));$('#snapcap').textContent=SNAP[m]}
+$$('#latar [data-m]').forEach(b=>b.addEventListener('click',()=>setSnap(b.dataset.m)));setSnap('ts');
+
+/* ---------- carrageenan types ---------- */
+const KT=[
+ {s:[1,0],ag:true,d:'κ-karaginan memiliki satu gugus sulfat per unit disakarida. Ia membentuk gel kuat dan kaku, terutama bersama ion kalium. Jenis inilah yang terutama dihasilkan <i class="sp">Kappaphycus</i>.'},
+ {s:[1,1],ag:true,d:'ι-karaginan memiliki dua gugus sulfat per unit disakarida dan membentuk gel lunak yang elastis bersama ion kalsium. Banyak diperoleh dari <i class="sp">Eucheuma denticulatum</i>.'},
+ {s:[1,2],ag:false,d:'λ-karaginan memiliki tiga gugus sulfat per unit disakarida dan tidak membentuk gel, sehingga dipakai sebagai pengental.'}];
+const hex=(cx,cy,r)=>{let p='';for(let i=0;i<6;i++){const a=Math.PI/3*i+Math.PI/6;p+=(i?'L':'M')+f(cx+r*Math.cos(a))+' '+f(cy+r*Math.sin(a))}return p+'Z'};
+function setK(k){
+ $$('.ktabs [data-k]').forEach(b=>b.setAttribute('aria-selected',+b.dataset.k===k));
+ const t=KT[k];let s='';const r=20,cy=66;
+ s+=`<path d="M8 ${cy}H512" stroke="currentColor" stroke-opacity=".25" stroke-width="2"/>`;
+ for(let u=0;u<3;u++){const x0=40+u*165;[0,1].forEach(j=>{const cx=x0+j*62,an=j===1&&t.ag;
+   s+=`<path d="${hex(cx,cy,r)}" fill="${j?'#FDE7C4':'#F9D3D1'}" stroke="#8E0E1A" stroke-width="2"/>`;
+   if(an)s+=`<path d="M${cx-10} ${cy-4}Q${cx} ${cy-17} ${cx+10} ${cy-4}" fill="none" stroke="#8E0E1A" stroke-width="2"/>`;
+   s+=`<text x="${cx}" y="${cy+(an?9:5)}" text-anchor="middle" font-size="${an?10.5:12}" font-weight="800" fill="#5E0914" font-family="Plus Jakarta Sans,system-ui,sans-serif">${j&&t.ag?'AG':'G'}</text>`;
+   for(let q=0;q<t.s[j];q++)s+=`<circle cx="${cx-8+q*16+(t.s[j]===1?8:0)}" cy="${cy-r-14}" r="7" fill="#F2B705" stroke="#8E0E1A" stroke-width="1.5"/><text x="${cx-8+q*16+(t.s[j]===1?8:0)}" y="${cy-r-10.5}" text-anchor="middle" font-size="8.5" font-weight="800" fill="#3D0610" font-family="Plus Jakarta Sans,system-ui,sans-serif">S</text>`;
+  })}
+ $('#chain').innerHTML=s;$('#kdesc').innerHTML=t.d;
+}
+$$('.ktabs [data-k]').forEach(b=>b.addEventListener('click',()=>setK(+b.dataset.k)));setK(0);
+
+/* ---------- quality parameters ---------- */
+const PAR=[
+ ['i-gel','Gel strength','Kekuatan gel. Indikator utama mutu karena menentukan nilai komersial karaginan.',1,1],
+ ['i-visc','Viskositas','Kekentalan larutan karaginan, diukur dengan viskometer.',1],
+ ['i-pct','Rendemen','Jumlah karaginan yang berhasil diekstraksi dari rumput laut.',1],
+ ['i-beaker','Kadar sulfat','Dianalisis dengan metode kimiawi; berkaitan dengan tipe dan sifat gel.',1],
+ ['i-drop','Kadar air','Kandungan air pada tepung karaginan hasil ekstraksi.',1],
+ ['i-cell','3,6-anhidrogalaktosa','Unit gula pada rantai karaginan yang berperan dalam pembentukan gel.',0],
+ ['i-check','Stabilitas fisik dan kimia','Ketahanan mutu produk selama penyimpanan dan pengolahan.',0]];
+$('#params').innerHTML=PAR.map(p=>`<div class="param${p[4]?' key':''}">${p[3]?'<span class="tag">Diukur</span>':''}<h4><svg class="ico"><use href="#${p[0]}"/></svg>${p[1]}</h4><p>${p[2]}</p></div>`).join('')+`<div class="param"><h4>Lima diukur</h4><p>Penelitian ini mengukur rendemen, gel strength, viskositas, kadar sulfat, dan kadar air pada setiap titik waktu.</p></div>`;
+
+/* ---------- sample matrix ---------- */
+const HEAT=['#FFD45C','#F2B705','#E8742A','#C8202D','#A3111E','#5E0914'];
+const st={loc:new Set([0,1,2]),line:new Set([0,1,2]),t:new Set([0,1,2,3,4,5]),pick:null};
+const LN=['A','B','C'];
+function chips(id,key,labels){const el=$(id);el.innerHTML=labels.map((l,i)=>`<button aria-pressed="true" data-i="${i}">${l}</button>`).join('');
+ el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i,S=st[key];
+  if(S.has(i)){if(S.size===1)return;S.delete(i)}else S.add(i);b.setAttribute('aria-pressed',S.has(i));renderMx()})}
+chips('#fLoc','loc',['Lokasi 1','Lokasi 2','Lokasi 3']);chips('#fLine','line',['Line A','Line B','Line C']);chips('#fT','t',['T1','T2','T3','T4','T5','T6']);
+function renderMx(){
+ let h='';for(let L=0;L<3;L++){h+=`<div class="loc"><h4>Lokasi ${L+1}<span>18 sampel</span></h4><div class="cells"><span></span>${[1,2,3,4,5,6].map(t=>`<span class="hd">T${t}</span>`).join('')}`;
+  for(let l=0;l<3;l++){h+=`<span class="rl">Line ${LN[l]}</span>`;for(let t=0;t<6;t++){const on=st.loc.has(L)&&st.line.has(l)&&st.t.has(t),id=`${L}-${l}-${t}`;
+   h+=`<button class="cell${on?'':' dim'}" style="background:${HEAT[t]}" data-id="${id}" aria-pressed="${st.pick===id}" aria-label="Lokasi ${L+1}, line ${LN[l]}, titik waktu T${t+1}"></button>`}}
+  h+='</div></div>'}
+ $('#locs').innerHTML=h;
+ const n=st.loc.size*st.line.size*st.t.size;$('#cnt').textContent=n;
+ $('#formula').textContent=`${st.t.size} waktu × ${st.loc.size} lokasi × ${st.line.size} line`;
+}
+$('#locs').addEventListener('click',e=>{const c=e.target.closest('.cell');if(!c)return;const[L,l,t]=c.dataset.id.split('-').map(Number);st.pick=c.dataset.id;
+ $('#pick').innerHTML=`<b>Lokasi ${L+1} · Line ${LN[l]} · T${t+1}</b><br>Cuplikan ke-${t+1} dari 6, dengan interval 10 hari. Kode ilustratif: <span class="mono">L${L+1}${LN[l]}-T${t+1}</span>`;renderMx()});
+renderMx();
+
+/* ---------- method steps ---------- */
+const STEPS=[
+ ['Sampling lapangan','Jaringan talus sehat bermorfologi normal diambil dari setiap lokasi dan line setiap 10 hari. Sampel dibilas air steril, disimpan dalam larutan preservasi RNA, dan dijaga pada suhu rendah. Parameter lingkungan diukur pada saat yang sama.',['3 lokasi','3 line','6 titik waktu','Larutan preservasi RNA','7 parameter lingkungan'],'54 sampel jaringan beserta data lingkungan'],
+ ['Uji mutu karaginan','Karaginan diekstraksi dengan metode alkali sesuai prosedur standar. Gel strength dan viskositas diukur dengan alat uji tekstur dan viskometer, sedangkan kadar sulfat dianalisis secara kimiawi.',['Ekstraksi alkali','Rendemen','Gel strength','Viskositas','Kadar sulfat','Kadar air'],'Profil mutu karaginan untuk setiap titik waktu'],
+ ['Ekstraksi RNA','RNA total diisolasi dari jaringan apikal dengan protokol khusus jaringan rumput laut yang kaya polisakarida dan senyawa fenolik. Kualitas dan konsentrasinya diperiksa dengan spektrofotometer NanoDrop dan elektroforesis gel agarosa.',['Jaringan apikal','Algae RNA Extraction Kit','NanoDrop','Gel agarosa','Kontrol mutu RIN'],'RNA total dengan integritas yang memadai'],
+ ['Preparasi pustaka','RNA yang memenuhi standar mutu disiapkan menjadi pustaka RNA dengan barcode indexing, sehingga beberapa sampel dapat dianalisis bersamaan dalam satu sequencing lane.',['Barcode indexing','Multiplex','Efisiensi biaya'],'Pustaka RNA berindeks yang siap disekuensing'],
+ ['RNA-Seq','Transkriptom disekuensing dengan teknologi next-generation sequencing untuk mengidentifikasi transkrip yang terekspresi, mengevaluasi diferensial ekspresi gen, dan menemukan jalur metabolisme biosintesis karaginan.',['NGS','Multiplex sequencing','Transkrip terekspresi','Jalur biosintesis'],'Data bacaan transkriptom setiap sampel'],
+ ['Analisis microRNA','Small RNA sequencing dan analisis bioinformatika dipakai untuk menemukan microRNA yang terkait regulasi kandidat gen pembentuk karaginan, lalu menghubungkannya dengan gen targetnya.',['Small RNA sequencing','Regulasi pascatranskripsi','miRNA dan gen target'],'Jaringan regulasi molekuler microRNA dan gen target'],
+ ['Bioinformatika','Data diolah melalui kontrol mutu, trimming, pemetaan dan perakitan transkrip, analisis DEG, anotasi fungsional, serta pengayaan GO dan KEGG. Hasilnya dibaca sebagai pola klaster ekspresi, jalur biosintesis karaginan, dan kandidat biomarker.',['FastQC','Trimmomatic','HISAT2','StringTie','DESeq2','GO','KEGG'],'Daftar DEG, klaster ekspresi, dan kandidat biomarker'],
+ ['Validasi qPCR','Kandidat gen yang berkaitan dengan biosintesis karaginan, metabolisme polisakarida, dan kualitas gel divalidasi dengan quantitative PCR untuk memastikan pola ekspresinya konsisten dengan RNA-Seq.',['qPCR','Metode 2^−ΔΔCt','Gen biosintesis karaginan','Metabolisme polisakarida'],'Kandidat gen yang tervalidasi'],
+ ['Analisis statistik','Perbedaan mutu karaginan antarwaktu, antarlokasi, dan antarline diuji dengan ANOVA dan uji lanjut Tukey pada taraf kepercayaan 95%. Analisis korelasi menghubungkan parameter mutu dengan ekspresi kandidat gen.',['ANOVA','Uji Tukey 95%','Analisis korelasi'],'Hubungan ekspresi gen dan kualitas karaginan']];
+$('#stl').innerHTML=STEPS.map((s,i)=>`<button role="tab" id="tb${i}" aria-controls="stpanel" aria-selected="${!i}" tabindex="${i?-1:0}" data-i="${i}"><i>${i+1}</i>${s[0]}</button>`).join('');
+function setStep(i,focus){const s=STEPS[i];$$('#stl button').forEach((b,j)=>{b.setAttribute('aria-selected',j===i);b.tabIndex=j===i?0:-1});
+ $('#stpanel').setAttribute('aria-labelledby','tb'+i);
+ $('#stpanel').innerHTML=`<p class="muted small" style="margin:0 0 6px;font-weight:700">Tahap ${i+1} dari ${STEPS.length}</p><h3>${s[0]}</h3><p>${s[1]}</p><ul class="chips">${s[2].map(t=>`<li class="chip">${t}</li>`).join('')}</ul><div class="outp"><b>Keluaran tahap:</b> ${s[3]}</div>`;
+ if(focus){const b=$('#tb'+i);b.focus();b.scrollIntoView({block:'nearest',inline:'nearest'})}}
+$('#stl').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setStep(+b.dataset.i)});
+$('#stl').addEventListener('keydown',e=>{const cur=$$('#stl button').findIndex(b=>b.getAttribute('aria-selected')==='true');let n=null;
+ if(['ArrowDown','ArrowRight'].includes(e.key))n=(cur+1)%STEPS.length;if(['ArrowUp','ArrowLeft'].includes(e.key))n=(cur-1+STEPS.length)%STEPS.length;
+ if(n!==null){e.preventDefault();setStep(n,true)}});
+setStep(0);
+
+const FLOW=[['FastQC','kontrol mutu bacaan',1],['Trimmomatic','pemangkasan bacaan',1],['HISAT2','pemetaan bacaan',1],['StringTie','perakitan transkrip',1],['DESeq2','analisis DEG',1],['Anotasi','fungsi gen',0],['GO','pengayaan ontologi gen',0],['KEGG','analisis jalur metabolisme',0]];
+$('#flow').innerHTML=FLOW.map(x=>`<div class="node${x[2]?' tool':''}"><b>${x[0]}</b><span>${x[1]}</span></div>`).join('');
+
+/* ---------- volcano schematic ---------- */
+const vsvg=$('#volcsvg');const VR=rng(42);const VP=[];
+const gauss=()=>{let u=0,v=0;while(!u)u=VR();while(!v)v=VR();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v)};
+for(let i=0;i<300;i++){const x=gauss()*1.35;let y=Math.abs(x)*1.15+VR()*1.5*Math.abs(x)+Math.abs(gauss())*.45;VP.push([Math.max(-4.8,Math.min(4.8,x)),Math.min(7.8,y)])}
+function drawVolc(){const W=vsvg.clientWidth,H=vsvg.clientHeight;if(!W||!H)return;const sm=W<520;
+ const l=sm?30:46,r=10,t=10,b=sm?30:40,X=v=>l+(v+5)/10*(W-l-r),Y=v=>t+(1-v/8)*(H-t-b);
+ let s=`<rect x="${l}" y="${t}" width="${W-l-r}" height="${H-t-b}" fill="none" stroke="currentColor" stroke-opacity=".15"/>`;
+ if(!sm){[-4,-2,0,2,4].forEach(v=>s+=`<text x="${f(X(v))}" y="${H-b+16}" text-anchor="middle" font-size="12" fill="currentColor" fill-opacity=".65">${v}</text>`);[0,2,4,6,8].forEach(v=>s+=`<text x="${l-8}" y="${f(Y(v)+4)}" text-anchor="end" font-size="12" fill="currentColor" fill-opacity=".65">${v}</text>`)}
+ const th=-Math.log10(.05);
+ VP.forEach(([x,y])=>{const sig=y>th&&Math.abs(x)>1,c=sig?(x>0?'#C8202D':'#1F9C88'):'#B9A7AA';s+=`<circle cx="${f(X(x))}" cy="${f(Y(y))}" r="${sm?2.2:2.8}" fill="${c}" fill-opacity="${sig?.85:.55}"/>`});
+ s+=`<path d="M${f(X(-1))} ${t}V${H-b}M${f(X(1))} ${t}V${H-b}M${l} ${f(Y(th))}H${W-r}" stroke="currentColor" stroke-opacity=".55" stroke-dasharray="4 4" stroke-width="1.3"/>`;
+ s+=`<text x="${f(l+(W-l-r)/2)}" y="${H-6}" text-anchor="middle" font-size="12.5" font-weight="700" fill="currentColor">log2 fold change</text>`;
+ s+=`<text transform="translate(${sm?11:13} ${f(t+(H-t-b)/2)}) rotate(-90)" text-anchor="middle" font-size="12.5" font-weight="700" fill="currentColor">−log10(FDR)</text>`;
+ vsvg.innerHTML=s}
+const roVolc=new ResizeObserver(drawVolc);roVolc.observe(vsvg);
+
+/* ---------- ddCt calculator ---------- */
+const nf=(n,d=2)=>n.toLocaleString('id-ID',{minimumFractionDigits:d,maximumFractionDigits:d});
+function calc(){const g=id=>parseFloat($(id).value);const a=g('#cTs'),b=g('#cRs'),c=g('#cTc'),d=g('#cRc');
+ if([a,b,c,d].some(isNaN)){$('#res').innerHTML='<span>Isi keempat nilai Ct untuk menghitung.</span>';return}
+ const dS=a-b,dC=c-d,dd=dS-dC,fc=Math.pow(2,-dd);
+ $('#res').innerHTML=`<b>${nf(fc)}×</b><span>${fc>=1?'lebih tinggi':'lebih rendah'} dibanding kalibrator</span><small>ΔCt sampel ${nf(dS)} · ΔCt kalibrator ${nf(dC)} · ΔΔCt ${nf(dd)}</small>`}
+$('#calc').addEventListener('input',calc);$('#calc').addEventListener('submit',e=>e.preventDefault());calc();
+
+/* ---------- gantt ---------- */
+const GT=[['Koordinasi tim, perizinan, dan preparasi plot budidaya',1,2],['Pemeliharaan lapangan dan sampling temporal di 3 lokasi',3,5],['Ekstraksi alkali tepung karaginan dan uji mutu fisikokimia',4,6],['Isolasi RNA total jaringan apikal dan kontrol kualitas RIN',5,7]];
+let gh='<div class="gh" style="grid-row:1;grid-column:1">Kegiatan</div>'+[...Array(12)].map((_,i)=>`<div class="gh" style="grid-row:1;grid-column:${i+2}">${i+1}</div>`).join('');
+GT.forEach((r,ri)=>{const last=ri===GT.length-1?' last':'',row=ri+2;gh+=`<div class="gn${last}" style="grid-row:${row};grid-column:1">${r[0]}</div>`;for(let m=1;m<=12;m++)gh+=`<div class="gc${last}" style="grid-row:${row};grid-column:${m+1}"></div>`;
+ gh+=`<div class="gb" style="grid-row:${row};grid-column:${r[1]+1}/${r[2]+2}">Bulan ${r[1]}–${r[2]}</div>`});
+$('#gantt').innerHTML=gh;$('#gantt').setAttribute('role','img');$('#gantt').setAttribute('aria-label','Bagan jadwal: koordinasi bulan 1 sampai 2, sampling bulan 3 sampai 5, uji mutu karaginan bulan 4 sampai 6, isolasi RNA bulan 5 sampai 7.');
+
+/* ---------- budget ---------- */
+const BUD=[
+ {k:'Bahan habis pakai dan peralatan',c:'linear-gradient(90deg,#C8202D,#7E0C18)',dot:'#A3111E',items:[['Biaya analisis sequencing','80 sampel',400000,32000000],['Algae RNA Extraction Kit','2 kit',3500000,7000000],['Microtube 1,5 mL RNase-free','2 boks',800000,1600000],['Isopropanol absolut (pro analisis)','4 liter',450000,1800000],['Nitrogen cair','15 liter',100000,1500000]]},
+ {k:'Perjalanan',c:'linear-gradient(90deg,#2FB59C,#0F6B5F)',dot:'#1F9C88',items:[['Transportasi Makassar–Takalar pulang pergi','20 kali',150000,3000000],['Uang harian perjalanan dinas dalam daerah','20 hari',160000,3200000]]},
+ {k:'Honorarium',c:'linear-gradient(90deg,#FFD45C,#F2B705)',dot:'#F2B705',items:[['Pelaksana 1: ekstraksi dan analisis molekuler','60 jam',50000,3000000],['Pelaksana 2: analisis mutu gel karaginan','60 jam',50000,3000000]]},
+ {k:'Lain-lain',c:'linear-gradient(90deg,#D9A3A8,#A9767C)',dot:'#B98A90',items:[['Jasa translate dan proofreading, penggandaan dan penjilidan laporan akhir','',null,3900000]]}];
+const TOT=60000000;
+BUD.forEach(g=>g.sum=g.items.reduce((a,i)=>a+i[3],0));
+const pct=v=>(v/TOT*100).toLocaleString('id-ID',{maximumFractionDigits:2})+'%';
+$('#sbar').innerHTML=BUD.map(g=>`<i style="width:${g.sum/TOT*100}%;background:${g.c}"></i>`).join('');
+$('#leg').innerHTML=BUD.map(g=>`<li><i style="background:${g.c}"></i><span>${g.k}</span><span class="num">${rp(g.sum)}</span><span class="p num">${pct(g.sum)}</span></li>`).join('');
+
+
+/* ---------- team ---------- */
+const TEAM=[
+ {n:'Asmi Citra Malina, S.Pi., M.Agr., Ph.D.',i:'AC',g:'u',r:'Ketua peneliti',f:'Biologi molekuler dan bioteknologi kelautan',u:'Prodi Budidaya Perairan, FIKP Unhas · Lektor Kepala',h:15,t:['Manajemen dan koordinasi','Analisis bioinformatika lanjutan','Validasi','Hilirisasi, publikasi, dan pelaporan'],
+  edu:['S1 Ilmu Perikanan, Universitas Hasanuddin (1996)','S2 Biologi dan Bioteknologi Umum, Miyazaki University, Jepang (2002)','S3 Budidaya Perairan, Kagoshima University, Jepang (2005)'],
+  hi:['Produksi biosugar dari <i class="sp">Kappaphycus alvarezii</i> melalui hidrolisis asam (2021) dan dengan fungi <i class="sp">Trichoderma harzianum</i> (2020)','Identifikasi potensi bakteri simbion pendegradasi karaginan pada alga merah <i class="sp">K. alvarezii</i> (2021)','Komponen alga hijau <i class="sp">Caulerpa racemosa</i> sebagai kandidat antivirus SARS-CoV-2 (2023)','Anggota kajian kemitraan Indonesia–Australia untuk peluang pertumbuhan industri rumput laut Indonesia (2023)','Tiga hak cipta nasional 2023, termasuk Masker Rumput Laut dan kajian senyawa bioaktif rumput laut terhadap protein VP26 virus WSSV']},
+ {n:'Prof. Dr. Ir. Jamaluddin Jompa, M.Sc.',i:'JJ',g:'u',r:'Anggota peneliti',f:'Ekologi laut dan biologi kelautan',u:'FIKP Unhas · Guru Besar',h:10,t:['Identifikasi taksonomi','Karakterisasi ekologis','Justifikasi ilmiah','Supervisi senior'],
+  edu:['S1 Budidaya Laut, Universitas Hasanuddin','S2 Marine Ecology and Management, McMaster University (1996)','S3 Marine Biology, James Cook University (2003)'],
+  hi:['30 artikel jurnal dalam lima tahun terakhir, antara lain di PNAS, BioScience, Scientific Reports, Restoration Ecology, dan Biodiversity and Conservation','Sarwono Memorial Lecture, BRIN (2023)','Encouragement award, Hitachi Global Foundation Asia Innovation Award (2021)','Pew Fellowship Award (2019) dan Outstanding Alumni JCU Chancellor Award (2018)','Riset 4D Reef Consortium (Marie Skłodowska-Curie) dan konektivitas genetik terumbu karang Coral Triangle dengan e-DNA']},
+ {n:'Dr. Irmawati, S.Pi., M.Si.',i:'IR',g:'u',r:'Anggota peneliti',f:'Genetika ikan dan bioteknologi',u:'FIKP Unhas · Lektor Kepala · Kapuslitbang Bioteknologi LPPM Unhas',h:10,t:['Pengolahan data transkriptomik','Analisis DGE temporal','Komputasi bioinformatika','Identifikasi gen kunci'],
+  edu:['S1 Biologi Perikanan, Institut Pertanian Bogor (1994)','S2 Genetika Ikan, Institut Pertanian Bogor (2003)','S3 Genetika Ikan, Institut Pertanian Bogor (2013)'],
+  hi:['Silver Winner Anugerah DIKTISAINTEK 2024, Prioritas Nasional Bidang Ekonomi Biru','Pelatihan RNA-Seq dan Microarray untuk analisis big data, INBIO (2025)','Presentasi RAPD primer screening dan analisis filogenetik strain karagenofit yang dibudidayakan di Sulawesi Selatan (2024)','Ketua riset karakteristik molekuler spesies Eucheumatoid di Teluk Bone dan Luwu Utara (2022–2023)','22 artikel dalam lima tahun terakhir dan 14 hak cipta; h-index Scopus 5']},
+ {n:'Prof. Dr. apt. Gemini Alam, M.Si.',i:'GA',g:'u',r:'Anggota peneliti',f:'Farmasi bahan alam',u:'Fakultas Farmasi Unhas',h:10,t:['Ekstraksi bahan','Standardisasi mutu','Pengujian fisik','Integrasi data'],
+  edu:['S1 Farmasi, Universitas Hasanuddin (1989)','S2 Farmasi, Universitas Gadjah Mada (1996)','S3 Farmasi, Universitas Gadjah Mada (2005)'],
+  hi:['Optimasi ekstraksi karaginan dari <i class="sp">Kappaphycus alvarezii</i> dengan microwave assisted extraction (2023)','Paten granted komposisi obat mukolitik dari ekstrak tanaman (2018)','Indonesian Top 5.000 Scientist, AD Scientific Index (2022)','100 Apoteker Terbaik Indonesia, Ikatan Apoteker Indonesia (2021)','Terlibat dalam penyusunan Farmakope Herbal Indonesia, Kementerian Kesehatan RI (2013)']},
+ {n:'Jamaluddin Fitrah Alam, S.Pi., M.Si., Ph.D.',i:'JF',g:'u',r:'Anggota peneliti',f:'Ekologi perairan dan pemodelan',u:'FIKP Unhas · Lektor',h:10,t:['Manajemen lapangan','Monitoring pertumbuhan','Sampling temporal','Logistik sampel'],
+  edu:['S1 Manajemen Sumber Daya Perairan, Universitas Hasanuddin (2012)','S2 Ilmu Perikanan, Universitas Hasanuddin dan Ehime University (2015)','S3 Environmental Dynamics and Management, Hiroshima University (2020)'],
+  hi:['Pemodelan dinamika nutrien di area budidaya rumput laut (2025)','Dampak program bantuan bibit rumput laut terhadap produktivitas dan kesejahteraan petani di Takalar (2023)','Potensi serapan karbon budidaya rumput laut di Kabupaten Takalar (International Journal of Agriculture and Biology, 2024)','Pupuk organik lepas lambat untuk <i class="sp">Kappaphycus alvarezii</i> di perairan rendah nutrien (2025)','Rantai nilai industri rumput laut Indonesia (2023)']},
+ {n:'Dr. Alpiani, S.Pi., M.Si.',i:'AL',g:'u',r:'Anggota peneliti',f:'Kajian komunitas dan dampak',u:'Universitas Hasanuddin',h:10,t:['Pendekatan komunitas','Mitigasi risiko sosial','Formulasi komersialisasi','Analisis dampak'],edu:[],hi:[]},
+ {n:'Andi Haerul, S.Kel., M.Si.',i:'AH',g:'u',r:'Anggota peneliti',f:'Ilmu kelautan dan genetika',u:'Prodi Manajemen Sumberdaya Perairan, FIKP Unhas',h:10,t:['Isolasi RNA total','Optimasi ekstraksi','Kontrol kualitas genomik','Standardisasi sampel'],
+  edu:['S1 Ilmu Kelautan, Universitas Hasanuddin (2011)','S2 Ilmu Kelautan, Institut Pertanian Bogor (2014)'],
+  hi:['Data transkriptom gonad tilapia tumbuh cepat dan lambat (Data in Brief, 2026)','Studi genetik dan genomik induk unggul tilapia, Riset Kolaborasi Indonesia (2025)','Buku Iktiologi dan Bioindustri Kelautan (2025)','Pengampu Genetika Populasi serta Ilmu Tumbuhan Air dan Makro Alga']},
+ {n:'dr. Andi Bunga Aqilah Juniyazaki',i:'AB',g:'u',r:'Anggota peneliti',f:'Kedokteran dan aplikasi biomedis karaginan',u:'Universitas Hasanuddin',h:10,t:['Telaah keamanan dan relevansi kesehatan karaginan untuk produk pangan dan farmasi','Kajian literatur klinis pemanfaatan karaginan sebagai hidrogel, pembalut luka, dan bahan penghantaran obat','Penyusunan prosedur keselamatan dan kesehatan kerja (K3) untuk sampling lapangan dan kerja laboratorium, termasuk penanganan nitrogen cair dan bahan kimia','Masukan arah hilirisasi biomedis kandidat biomarker dan kontribusi pada pembahasan artikel']},
+ {n:'Prof. Nicholas Paul',i:'NP',g:'p',r:'Mitra internasional',f:'Perencanaan lapangan dan desain eksperimen',u:'University of the Sunshine Coast, Queensland, Australia',h:10,t:['Memimpin sesi perencanaan kerja lapangan dan desain eksperimen','Workshop daring ekstraksi dan pemrosesan RNA','Workshop daring transkriptomik'],edu:[],hi:[]},
+ {n:'Dr. Andrew Eamens',i:'AE',g:'p',r:'Mitra internasional',f:'Transkriptomik',u:'University of the Sunshine Coast, Queensland, Australia',h:10,t:['Memimpin workshop daring transkriptomik','Workshop daring ekstraksi dan pemrosesan RNA','Uji lapangan dan desain eksperimen'],edu:[],hi:[]},
+ {n:'Prof. Scott Cummins',i:'SC',g:'p',r:'Mitra internasional',f:'Ekstraksi dan pemrosesan RNA',u:'University of the Sunshine Coast, Queensland, Australia',h:10,t:['Memimpin workshop daring ekstraksi dan pemrosesan RNA','Workshop daring transkriptomik','Uji lapangan dan desain eksperimen'],edu:[],hi:[]}];
+const AVC={u:'',p:' usc',m:' mhs'};
+const FIL=[['all','Semua'],['u','Peneliti Unhas'],['p','Mitra USC']];
+$('#tfil').innerHTML=FIL.map((x,i)=>`<button aria-pressed="${!i}" data-g="${x[0]}">${x[1]} <span class="muted">${x[0]==='all'?TEAM.length:TEAM.filter(t=>t.g===x[0]).length}</span></button>`).join('');
+function renderTeam(gr){const L=TEAM.map((t,i)=>({...t,ix:i})).filter(t=>gr==='all'||t.g===gr);
+ $('#team').innerHTML=L.map(t=>`<article class="card mem${t.ix===0?' lead-c':''}"><div class="top2"><div class="av${AVC[t.g]}">${t.i}</div><div><div class="role">${t.r}</div><h3>${esc(t.n)}</h3></div></div><p class="fld">${t.f}<br><span class="small">${t.u}</span></p><div class="hb"><span><i style="width:${t.h/15*100}%"></i></span><span class="num">${t.h} jam/minggu</span></div><button class="more" data-ix="${t.ix}">Lihat profil <svg class="ico" style="width:18px;height:18px"><use href="#i-arr"/></svg></button></article>`).join('');
+ const hrs=L.reduce((a,t)=>a+t.h,0);$('#hrs').textContent=hrs+' jam';}
+$('#tfil').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$$('#tfil button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderTeam(b.dataset.g)});
+renderTeam('all');
+const dlg=$('#dlg');
+$('#team').addEventListener('click',e=>{const b=e.target.closest('.more');if(!b)return;const t=TEAM[+b.dataset.ix];
+ const av=$('#dlgAv');av.className='av'+AVC[t.g];av.textContent=t.i;$('#dlgName').textContent=t.n;$('#dlgRole').textContent=`${t.r} · ${t.u}`;
+ let h=`<h4>Peran dalam penelitian</h4><ul>${t.t.map(x=>`<li>${x}</li>`).join('')}</ul><p class="muted small" style="margin:10px 0 0">Alokasi waktu ${t.h} jam per minggu. Bidang: ${t.f}.</p>`;
+ if(t.edu.length)h+=`<h4>Pendidikan</h4><ul>${t.edu.map(x=>`<li>${x}</li>`).join('')}</ul>`;
+ if(t.hi.length)h+=`<h4>Rekam jejak terpilih</h4><ul>${t.hi.map(x=>`<li>${x}</li>`).join('')}</ul>`;
+ else if(t.g!=='m')h+=`<p class="note">Profil lengkap akan ditambahkan.</p>`;
+ $('#dlgBody').innerHTML=h;
+ try{dlg.showModal()}catch(err){dlg.setAttribute('open','')}});
+$('#dlgX').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+
+/* collaboration arc */
+const asvg=$('#arcsvg');
+function drawArc(){const W=asvg.clientWidth,H=asvg.clientHeight;if(!W||!H)return;const ax=Math.max(62,W*.16),bx=W-ax,y=H*.72,top=H*.12;
+ const cs=getComputedStyle(document.body).color;
+ asvg.innerHTML=`<defs><linearGradient id="ag" x1="0" x2="1"><stop offset="0" stop-color="#C8202D"/><stop offset=".5" stop-color="#F2B705"/><stop offset="1" stop-color="#2FB59C"/></linearGradient></defs>
+ <path d="M${f(ax)} ${f(y)}Q${f(W/2)} ${f(top-H*.35)} ${f(bx)} ${f(y)}" fill="none" stroke="url(#ag)" stroke-width="3" stroke-dasharray="7 7"/>
+ <circle cx="${f(ax)}" cy="${f(y)}" r="9" fill="#C8202D" stroke="${cs}" stroke-opacity=".2" stroke-width="5"/><circle cx="${f(bx)}" cy="${f(y)}" r="9" fill="#2FB59C" stroke="${cs}" stroke-opacity=".2" stroke-width="5"/>
+ <text x="${f(ax)}" y="${f(y+28)}" text-anchor="middle" font-size="13.5" font-weight="800" fill="currentColor">Makassar</text><text x="${f(ax)}" y="${f(y+45)}" text-anchor="middle" font-size="12" fill="currentColor" fill-opacity=".7">Indonesia</text>
+ <text x="${f(bx)}" y="${f(y+28)}" text-anchor="middle" font-size="13.5" font-weight="800" fill="currentColor">Sunshine Coast</text><text x="${f(bx)}" y="${f(y+45)}" text-anchor="middle" font-size="12" fill="currentColor" fill-opacity=".7">Queensland</text>`}
+const roArc=new ResizeObserver(drawArc);roArc.observe(asvg);
+
+/* ---------- glossary ---------- */
+const GL=[
+ ['Transkriptomik','Kajian terhadap seluruh transkrip RNA yang diekspresikan organisme pada kondisi tertentu. Dari sini terlihat gen mana yang aktif dan seberapa kuat.'],
+ ['Time-series transcriptomics','Pengukuran transkriptom berulang pada beberapa titik waktu, sehingga perubahan ekspresi gen dapat diikuti sepanjang pertumbuhan.'],
+ ['Snapshot analysis','Analisis pada satu waktu cuplik saja. Hanya menggambarkan kondisi sesaat, tanpa arah perubahan.'],
+ ['RNA-Seq','Sekuensing RNA berbasis next-generation sequencing yang mengukur ekspresi ribuan gen secara simultan dengan sensitivitas dan akurasi tinggi.'],
+ ['microRNA (miRNA)','RNA kecil non-coding berukuran sekitar 18–24 nukleotida yang mengontrol ekspresi gen dengan menghambat translasi atau mendegradasi mRNA target.'],
+ ['Regulasi pascatranskripsi','Pengaturan ekspresi gen setelah mRNA terbentuk, misalnya oleh microRNA.'],
+ ['DEG','Differentially expressed genes: gen yang ekspresinya berbeda nyata antarkondisi. Di sini ditetapkan dengan FDR < 0,05 dan |log2FC| > 1.'],
+ ['log2 fold change','Logaritma basis 2 dari rasio ekspresi. Nilai 1 berarti ekspresi dua kali lipat; nilai −1 berarti separuhnya.'],
+ ['FDR','False discovery rate: koreksi uji berganda yang mengendalikan proporsi temuan positif palsu di antara hasil yang dinyatakan signifikan.'],
+ ['Multiplex barcoding','Penandaan setiap pustaka RNA dengan indeks unik sehingga banyak sampel dapat disekuensing bersamaan dalam satu lane.'],
+ ['RIN','RNA Integrity Number: skor 1 sampai 10 yang menggambarkan keutuhan RNA sebelum dipakai untuk pustaka.'],
+ ['qPCR','Quantitative PCR: teknik mengukur jumlah transkrip gen tertentu secara kuantitatif, dipakai untuk memvalidasi hasil RNA-Seq.'],
+ ['2^−ΔΔCt','Metode menghitung ekspresi relatif gen target terhadap gen referensi dan sampel kalibrator dari nilai Ct qPCR.'],
+ ['GO dan KEGG','Gene Ontology mengelompokkan fungsi gen; KEGG memetakan gen ke jalur metabolisme, termasuk jalur yang terkait biosintesis polisakarida.'],
+ ['Gel strength','Kekuatan gel karaginan dan indikator utama mutunya. Makin tinggi nilainya, makin tinggi nilai komersialnya.'],
+ ['κ-karaginan','Tipe karaginan dengan satu gugus sulfat per unit disakarida yang membentuk gel kuat; dihasilkan terutama oleh Kappaphycus.'],
+ ['Biomarker molekuler','Gen atau microRNA yang pola ekspresinya dapat dipakai untuk memprediksi sifat tertentu, misalnya mutu karaginan atau fase panen optimum.'],
+ ['Precision seaweed aquaculture','Budidaya rumput laut yang memanfaatkan informasi biologis, molekuler, dan lingkungan untuk meningkatkan efisiensi produksi dan kualitas hasil.'],
+ ['Molecular breeding','Pemuliaan yang memakai penanda molekuler untuk memilih strain unggul.']];
+function renderGl(q){q=(q||'').trim().toLowerCase();const L=GL.filter(g=>!q||(g[0]+' '+g[1]).toLowerCase().includes(q));
+ $('#gl').innerHTML=L.length?L.map(g=>`<details><summary>${esc(g[0])}</summary><p>${esc(g[1])}</p></details>`).join(''):`<div class="empty">Istilah tidak ditemukan. Coba kata lain, misalnya "gen" atau "karaginan".</div>`}
+$('#gq').addEventListener('input',e=>renderGl(e.target.value));renderGl('');
+
+/* ---------- references ---------- */
+const REF=[
+ 'Rupert R, Rodrigues KF, Thien VY, Yong WTL. Carrageenan From Kappaphycus alvarezii (Rhodophyta, Solieriaceae): Metabolism, Structure, Production, and Application. Frontiers in Plant Science. 2022;13.',
+ 'Mykhalevych O, Stapelfeldt H, Marini F, Bro R. Chemometric insights into milk-carrageenan breaking and gel strength. Food Hydrocolloids. 2025;158:110544.',
+ 'Zhao S, He P. Molecular identification based on ITS sequences for Kappaphycus and Eucheuma cultivated in China. Chinese Journal of Oceanology and Limnology. 2011;29(6):1287-96.',
+ 'Sunarpi S, Ghazali M, Nikmatullah A, Lim P-E, Phang S-M. Diversity and Distribution of Natural Populations of Eucheuma J. Agardh and Kappaphycus Doty In Nusa Tenggara Barat, Indonesia. Malaysian Journal of Science. 2013;32:127-40.',
+ 'Galera JJM, Turong JA, Bara AS, Serag-Endonila KJB, Halun SZB. Wild Kappaphycus cf. striatus Growing in a Mangrove Stand in Siasi, Sulu, Philippines. Philippine Journal of Science. 2023;152(2).',
+ 'Collén J, Porcel B, Carré W, Ball S, Chaparro C, Tonon T, et al. Chondrus crispus genome illuminates red algal evolution and adaptation to stress. Proc Natl Acad Sci U S A. 2013;110(13):5247-5252.',
+ 'Bixler HJ, Porse H. A decade of change in the seaweed hydrocolloid industry. J Appl Phycol. 2011;23(3):321-335.',
+ 'Ficko-Blean E, Préchoux A, Thomas F, Rochas C, Larocque R, Zhu Y, et al. Carrageenan biosynthesis in red algae: a review. J Appl Phycol. 2015;27(1):511-529.',
+ 'Grabherr MG, Haas BJ, Yassour M, Levin JZ, Thompson DA, Amit I, et al. Full-length transcriptome assembly from RNA-Seq data without a reference genome. Nat Biotechnol. 2011;29(7):644-652.',
+ 'Robinson MD, McCarthy DJ, Smyth GK. edgeR: a Bioconductor package for differential expression analysis of digital gene expression data. Bioinformatics. 2010;26(1):139-140.'];
+$('#refs').innerHTML=REF.map((r,i)=>`<li><span>${esc(r)}</span><button class="cp" data-i="${i}" aria-label="Salin rujukan ${i+1}"><svg class="ico"><use href="#i-copy"/></svg><span>Salin</span></button></li>`).join('');
+$('#refs').addEventListener('click',async e=>{const b=e.target.closest('.cp');if(!b)return;const sp=b.querySelector('span');
+ try{await navigator.clipboard.writeText(REF[+b.dataset.i]);sp.textContent='Tersalin'}catch(err){sp.textContent='Gagal'}
+ setTimeout(()=>sp.textContent='Salin',1600)});
+
+/* ---------- nav, progress, back to top ---------- */
+const links=$$('#nav a'),prog=$('#prog'),tt=$('#totop');
+const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){links.forEach(a=>{const on=a.getAttribute('href')==='#'+en.target.id;if(on){a.setAttribute('aria-current','true');const n=$('#nav');n.scrollTo({left:a.offsetLeft-n.clientWidth/2+a.clientWidth/2,behavior:'smooth'})}else a.removeAttribute('aria-current')})}})},{rootMargin:'-45% 0px -50% 0px'});
+links.forEach(a=>{const s=document.querySelector(a.getAttribute('href'));if(s)io.observe(s)});
+let tk=false;addEventListener('scroll',()=>{if(tk)return;tk=true;requestAnimationFrame(()=>{const h=document.documentElement,p=h.scrollTop/((h.scrollHeight-h.clientHeight)||1);prog.style.transform=`scaleX(${Math.min(1,p)})`;tt.classList.toggle('on',h.scrollTop>900);tk=false})},{passive:true});
+tt.addEventListener('click',()=>scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}));
+}
+</script>
+</body>
+</html>
